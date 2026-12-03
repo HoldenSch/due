@@ -1,0 +1,22 @@
+{
+ "n": 1308,
+ "wrong": 88,
+ "schedule_wrong": 40,
+ "silent": 22,
+ "thresholds": [
+  {
+   "t": 1,
+   "flagged": 20,
+   "schedule_wrong_caught": 3,
+   "wrong_caught": 5,
+   "silent_caught": 2
+  },
+  {
+   "t": 2,
+   "flagged": 4,
+   "schedule_wrong_caught": 1,
+   "wrong_caught": 1,
+   "silent_caught": 1
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+input,stratum,kind,category,date,time,duration_min,reminders_min,should_ask,ask_reason,answer_if_asked,repeat,title
+take meds every night 9pm,recurring,timed,Personal,2026-11-29,21:00,,default,0,,,daily,Take meds
+stretch each morning 7am,recurring,timed,Personal,2026-11-30,07:00,,default,0,,,daily,Stretch
+m/w/f lifting 6am,recurring,timed,Personal,2026-11-30,06:00,60,default,0,,,mon-wed-fri,Lifting
+weds team standup 9:30,recurring,timed,Personal,2026-12-02,09:30,15,default,0,,,weekly,Team standup
+weekdays check fridge temp log 8am,recurring,timed,Personal,2026-11-30,08:00,,default,0,,,weekdays,Check fridge temp log
+tuesdays 5pm lesson w/ maya,recurring,timed,Personal,2026-12-01,17:00,30,default,0,,,weekly,Lesson with Maya
+thursday nights band rehearsal 7:30,recurring,timed,Personal,2026-12-03,19:30,120,default,0,,,weekly,Band rehearsal
+every other week 1on1 w dev fri 2pm,recurring,timed,Personal,2026-12-04,14:00,30,default,0,,,biweekly,1on1 with Dev
+every 3 wks change furnace filter,recurring,date_only,Personal,2026-12-05,,,default,1,no start day,this saturday,every-3-weeks,Change furnace filter
+collect rent the 1st,recurring,date_only,Personal,2026-12-01,,,default,0,,,monthly,Collect rent
+pay water bill the 15th,recurring,date_only,Personal,2026-12-15,,,default,0,,,monthly,Pay water bill
+1st & 15th contractor payroll,recurring,date_only,Personal,2026-12-01,,,default,0,,,twice-monthly,Contractor payroll
+every 2nd thursday grad seminar 4pm,recurring,timed,CS2680,2026-12-10,16:00,60,default,0,,,monthly-second-thursday,Grad seminar
+last fri of the month team retro 3pm,recurring,timed,Personal,2026-12-25,15:00,60,default,0,,,monthly-last-friday,Team retro
+dad's bday every dec 14,recurring,date_only,Personal,2026-12-14,,,default,0,,,yearly,Dad's birthday
+q-ly estimated taxes due jan 15,recurring,date_only,Personal,2027-01-15,,,default,0,,,quarterly,Estimated taxes
+wkly lab mtg mondays 11am until the 18th,recurring,timed,CS2680,2026-11-30,11:00,60,default,0,,,weekly-until-2026-12-18,Lab meeting
+daily writing block 9am-11am thru dec 12,recurring,timed,CS2680,2026-11-30,09:00,120,default,0,,,daily-until-2026-12-12,Writing block
+tue/thu 6am practice,recurring,timed,Personal,2026-12-01,06:00,90,default,0,,,tue-thu,Practice
+film review sundays 8pm,recurring,timed,Personal,2026-11-29,20:00,60,default,0,,,weekly,Film review
+every night take creatine,recurring,date_only,Personal,2026-11-29,,,default,0,,,daily,Take creatine
+wkly refill pill box sun,recurring,date_only,Personal,2026-11-29,,,default,0,,,weekly,Refill pill box
+quarterly insurance premium on the 10th,recurring,date_only,Personal,2026-12-10,,,default,0,,,quarterly,Insurance premium
+weekly 1:1 w advisor,recurring,timed,CS2680,2026-12-02,14:00,30,default,1,no weekday or time,wednesdays 2pm,weekly,1:1 with advisor
+every other tues staff mtg 10am,recurring,timed,Personal,2026-12-01,10:00,60,default,0,,,biweekly,Staff meeting
+renew lease paperwork every july 1,recurring,date_only,Personal,2027-07-01,,,default,0,,,yearly,Renew lease paperwork
+wkly team sync m/th 1pm,recurring,timed,Personal,2026-11-30,13:00,30,default,0,,,mon-thu,Team sync
+first monday each month budget review,recurring,date_only,Personal,2026-12-07,,,default,0,,,monthly-first-monday,Budget review
+each morning check inquiries inbox,recurring,date_only,Personal,2026-11-30,,,default,0,,,daily,Check inquiries inbox
+monthly send newsletter,recurring,date_only,Personal,2026-12-01,,,default,1,no day of month,the 1st,monthly,Send newsletter
+every weekday pharmacy huddle 9:15,recurring,timed,Personal,2026-11-30,09:15,15,default,0,,,weekdays,Pharmacy huddle
+recital fee invoices the 20th monthly,recurring,date_only,Personal,2026-12-20,,,default,0,,,monthly,Recital fee invoices
+monthly stats report due thursday,explicit,date_only,CS2680,2026-12-03,,,default,0,,,none,Stats report
+"the daily huddle notes are in the doc, read by 3",explicit,timed,Personal,2026-11-29,15:00,,default,0,,,none,Read huddle notes
+weekly pill organizer: buy one at cvs,explicit,ongoing,Personal,,,,default,0,,,none,Buy pill organizer
+"sundays are for rest, but I must finish the lesson plan sunday",explicit,date_only,Personal,2026-11-29,,,default,1,sunday: today or next sunday,today,none,Finish lesson plan
+"yearly physical results came back, call dr tomorrow 10am",explicit,timed,Personal,2026-11-30,10:00,,default,0,,,none,Call doctor
+"daily med refill ready at pharmacy, pick up before 6 tonight",explicit,timed,Personal,2026-11-29,18:00,,default,0,,,none,Pick up refill
+weekly planning doc needs my comments by wed noon,explicit,timed,CS2680,2026-12-02,12:00,,default,0,,,none,Comment on planning doc
+buy a monthly bus pass at the station thursday,explicit,date_only,Personal,2026-12-03,,,default,0,,,none,Buy bus pass
+"tuesdays class got moved, room change mtg this tuesday 4pm",explicit,timed,CS2680,2026-12-01,16:00,30,default,0,,,none,Room change meeting
+quarterly report draft due dec 14,explicit,date_only,CS2680,2026-12-14,,,default,0,,,none,Quarterly report draft
+"every tech needs the new badge, get mine thurs",explicit,date_only,Personal,2026-12-03,,,default,0,,,none,Get new badge
+biweekly paycheck deposited? check acct tmrw,explicit,date_only,Personal,2026-11-30,,,default,0,,,none,Check paycheck deposit
+"weekends are packed, book the practice room sat 2pm",explicit,timed,Personal,2026-12-05,14:00,60,default,0,,,none,Practice room
+annual leave form hr wants by dec 11,explicit,date_only,Personal,2026-12-11,,,default,0,,,none,Annual leave form
+"nightly build broke, tell ravi at standup tmrw 9:30",explicit,timed,CS2680,2026-11-30,09:30,15,default,0,,,none,Tell Ravi build broke
+"wkly rent ledger template, find a better one",explicit,ongoing,Personal,,,,default,0,,,none,Find rent ledger template
+mondays suck. dentist mon 8:15am tho,explicit,timed,Personal,2026-11-30,08:15,60,default,0,,,none,Dentist
+"daily affirmations app trial ends dec 5, cancel before",explicit,date_only,Personal,2026-12-05,,,default,0,,,none,Cancel app trial
+return key to tenant in 4b sat 11am,explicit,timed,Personal,2026-12-05,11:00,30,default,0,,,none,Return key to tenant
+defense slides to committee by dec 9,explicit,date_only,CS2680,2026-12-09,,,default,0,,,none,Defense slides
+oil change dec 8 9am,explicit,timed,Personal,2026-12-08,09:00,60,default,0,,,none,Oil change
+buy reeds,explicit,ongoing,Personal,,,,default,0,,,none,Buy reeds
+pharmacy license renewal due dec 31,explicit,date_only,Personal,2026-12-31,,,default,0,,,none,Pharmacy license renewal
+scrimmage tmrw 4pm,explicit,timed,Personal,2026-11-30,16:00,120,default,0,,,none,Scrimmage
+call plumber about 2b leak today 2pm,explicit,timed,Personal,2026-11-29,14:00,,default,0,,,none,Call plumber
+sprint planning thu 10am 90 min,explicit,timed,Personal,2026-12-03,10:00,90,default,0,,,none,Sprint planning
+recital program printing dec 12,explicit,date_only,Personal,2026-12-12,,,default,0,,,none,Recital program printing
+send jordan the final contract by fri,explicit,date_only,Personal,2026-12-04,,,default,0,,,none,Send final contract

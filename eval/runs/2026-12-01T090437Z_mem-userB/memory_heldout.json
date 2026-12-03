@@ -1,0 +1,26 @@
+{
+  "n" : 40,
+  "off" : {
+    "category" : 35,
+    "cost" : 0.001377224,
+    "duration" : 21,
+    "exact" : 13,
+    "reminders" : 14
+  },
+  "on" : {
+    "category" : 39,
+    "cost" : 0.0015724960000000003,
+    "duration" : 34,
+    "exact" : 33,
+    "reminders" : 37
+  },
+  "rules" : [
+    "Personal events: remind 30 min before",
+    "CS2680 events: remind 15 min before",
+    "Personal events: remind 2 hours before",
+    "Personal events last 50 min",
+    "Recruiting events: remind 1 day before",
+    "Personal events last 90 min",
+    "Recruiting events last 120 min"
+  ]
+}

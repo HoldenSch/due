@@ -1,0 +1,63 @@
+{
+  "askPrecision" : 0.5,
+  "askRecall" : 0.875,
+  "byStratum" : {
+    "ambiguous_phrase" : [
+      5,
+      6
+    ],
+    "category_tricky" : [
+      3,
+      6
+    ],
+    "date_only" : [
+      3,
+      8
+    ],
+    "explicit" : [
+      12,
+      12
+    ],
+    "explicit_reminder" : [
+      3,
+      4
+    ],
+    "missing_date" : [
+      1,
+      2
+    ],
+    "ongoing" : [
+      7,
+      8
+    ],
+    "relative_day" : [
+      4,
+      5
+    ],
+    "weekday" : [
+      8,
+      9
+    ]
+  },
+  "categoryAccuracy" : 0.7833333333333333,
+  "costPerItemUSD" : 6.327906666666668e-05,
+  "dateAccuracy" : 0.85,
+  "errors" : 0,
+  "escalationRate" : 0.03333333333333333,
+  "finalAccuracy" : 0.7666666666666667,
+  "finalCI95" : [
+    0.6456348865960799,
+    0.8556056838156892
+  ],
+  "kindAccuracy" : 0.85,
+  "label" : "askmore-r3_highschool_agent",
+  "latencyP50" : 0.5209100246429443,
+  "latencyP95" : 0.8734160661697388,
+  "n" : 60,
+  "questionsPerItem" : 0.23333333333333334,
+  "silentErrorRate" : 0,
+  "strictAccuracy" : 0.75,
+  "timeAccuracy" : 0.8666666666666667,
+  "totalCostUSD" : 0.003796744000000001,
+  "unnecessaryAskRate" : 0.1346153846153846
+}

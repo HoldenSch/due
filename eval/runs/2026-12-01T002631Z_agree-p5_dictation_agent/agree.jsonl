@@ -1,0 +1,60 @@
+{"input":"remind me to get a haircut on december third at three thirty in the afternoon","ref":"timed|2026-12-03|15:30|Personal","samples":["timed|2026-12-03|15:30|Personal","timed|2026-12-03|15:30|Personal"]}
+{"input":"add dentist appointment december eleventh at ten a m","ref":"timed|2026-12-11|10:00|Personal","samples":["timed|2026-12-11|10:00|Personal","timed|2026-12-11|10:00|Personal"]}
+{"samples":["timed|2026-12-09|14:00|Recruiting","timed|2026-12-09|14:00|Recruiting"],"input":"schedule a call with the recruiter at stripe on december ninth at two pm","ref":"timed|2026-12-09|14:00|Recruiting"}
+{"input":"um put on my calendar cs two six eight zero final project demo december fifteenth at quarter past four","ref":"timed|2026-12-15|16:15|CS2680","samples":["timed|2026-12-15|16:15|CS2680","timed|2026-12-15|16:15|CS2680"]}
+{"ref":"timed|2026-12-21|18:30|Personal","input":"set a reminder to call grandma on the twenty first at six thirty pm","samples":["timed|2026-12-21|18:30|Personal","timed|2026-12-21|18:30|Personal"]}
+{"samples":["timed|2027-01-01|05:40|Personal","timed|2027-01-01|05:40|Personal"],"input":"hey add flight to boston the first of january at twenty to six in the morning","ref":"timed|2027-01-01|05:40|Personal"}
+{"input":"remind me to pick up the package on december twelfth at noon","ref":"timed|2026-12-12|12:00|Personal","samples":["timed|2026-12-12|12:00|Personal","timed|2026-12-12|12:00|Personal"]}
+{"input":"schedule cs two six eight zero office hours on december second at four thirty p m","samples":["timed|2026-12-02|16:30|CS2680","timed|2026-12-02|16:30|CS2680"],"ref":"timed|2026-12-02|16:30|CS2680"}
+{"samples":["timed|2026-12-04|10:00|Recruiting","timed|2026-12-04|10:00|Recruiting"],"input":"career fair at the science center december fourth at ten a m","ref":"timed|2026-12-04|10:00|Recruiting"}
+{"input":"add movie night with roommates on december nineteenth at seven forty five pm","ref":"timed|2026-12-19|19:45|Personal","samples":["timed|2026-12-19|19:45|Personal","timed|2026-12-19|19:45|Personal"]}
+{"input":"put on my calendar the summer internship info session january fourteenth twenty twenty seven at one pm","samples":["timed|2027-01-14|13:00|Recruiting","timed|2027-01-14|13:00|Recruiting"],"ref":"timed|2027-01-14|13:00|Recruiting"}
+{"input":"dinner with my parents on december twentieth at ate pm","ref":"timed|2026-12-20|20:00|Personal","samples":["timed|2026-12-20|20:00|Personal","timed|2026-12-20|20:00|Personal"]}
+{"input":"remind me to call mom tonight at half past seven","samples":["timed|2026-11-29|19:30|Personal","timed|2026-11-29|19:30|Personal"],"ref":"timed|2026-11-29|19:30|Personal"}
+{"samples":["timed|2026-11-30|10:00|Personal","timed|2026-11-30|10:00|Personal"],"input":"to morrow at ten a m go to the gym","ref":"timed|2026-11-30|10:00|Personal"}
+{"input":"the cs two six eight zero project proposal is due the day after tomorrow at five pm","samples":["timed|2026-12-01|17:00|CS2680","timed|2026-12-01|17:00|CS2680"],"ref":"timed|2026-12-01|17:00|CS2680"}
+{"input":"in forty five minutes check the laundry","ref":"timed|2026-11-29|11:27|Personal","samples":["timed|2026-11-29|11:27|Personal","timed|2026-11-29|11:27|Personal"]}
+{"input":"a week from friday lunch with my cousin at noon","ref":"timed|2026-12-11|12:00|Personal","samples":["timed|2026-12-11|12:00|Personal","timed|2026-12-11|12:00|Personal"]}
+{"ref":"timed|2026-12-14|09:30|Personal","input":"two weeks from monday dentist cleaning at nine thirty am","samples":["timed|2026-12-14|09:30|Personal","timed|2026-12-14|09:30|Personal"]}
+{"input":"set a reminder to email the recruiter tomorrow at nine a m","ref":"timed|2026-11-30|09:00|Recruiting","samples":["timed|2026-11-30|09:00|Recruiting","timed|2026-11-30|09:00|Recruiting"]}
+{"input":"remind me this friday to buy a birthday gift for my sister","ref":"date_only|2026-12-04|-|Personal","samples":["date_only|2026-12-04|-|Personal","date_only|2026-12-04|-|Personal"]}
+{"samples":["timed|2026-12-01|18:00|CS2680","timed|2026-12-01|18:00|CS2680"],"ref":"timed|2026-12-01|18:00|CS2680","input":"schedule cs two six eight zero study group on tuesday at six pm"}
+{"samples":["timed|2026-11-29|12:42|Personal","timed|2026-11-29|12:42|Personal"],"input":"uh remind me in two hours to move the car","ref":"timed|2026-11-29|12:42|Personal"}
+{"samples":["timed|2026-11-29|21:00|Personal","timed|2026-11-29|21:00|Personal"],"input":"tonight at nine pm watch the game with my roommate","ref":"timed|2026-11-29|21:00|Personal"}
+{"input":"tu s day at eight thirty am take the car in for an oil change","ref":"timed|2026-12-01|08:30|Personal","samples":["timed|2026-12-01|08:30|Personal","timed|2026-12-01|08:30|Personal"]}
+{"samples":["timed|2026-11-30|19:00|Personal","timed|2026-11-30|19:00|Personal"],"input":"tomorrow evening at seven go grocery shopping","ref":"timed|2026-11-30|19:00|Personal"}
+{"input":"the day after tomorrow mock interview at three pm with career services","samples":["timed|2026-12-01|15:00|Recruiting","timed|2026-12-01|15:00|Recruiting"],"ref":"timed|2026-12-01|15:00|Recruiting"}
+{"ref":"date_only|2026-12-10|-|Personal","samples":["date_only|2026-12-10|-|Personal","date_only|2026-12-10|-|Personal"],"input":"pay the credit card bill by december tenth"}
+{"samples":["date_only|2026-12-04|-|CS2680","date_only|2026-12-04|-|CS2680"],"ref":"date_only|2026-12-04|-|CS2680","input":"cs two six eight zero problem set four is due friday"}
+{"input":"rent is due on the first","ref":"date_only|2026-12-01|-|Personal","samples":["date_only|2026-12-01|-|Personal","date_only|2026-12-01|-|Personal"]}
+{"samples":["date_only|2026-12-02|-|Recruiting","date_only|2026-12-02|-|Recruiting"],"input":"send thank you notes to the amazon interviewers by december second","ref":"date_only|2026-12-02|-|Recruiting"}
+{"input":"library book is due december eighth","samples":["date_only|2026-12-08|-|Personal","date_only|2026-12-08|-|Personal"],"ref":"date_only|2026-12-08|-|Personal"}
+{"input":"cs two six eight zero final report due on december eleventh","samples":["date_only|2026-12-11|-|CS2680","date_only|2026-12-11|-|CS2680"],"ref":"date_only|2026-12-11|-|CS2680"}
+{"samples":["date_only|2026-12-02|-|Personal","date_only|2026-12-02|-|Personal"],"input":"turn in the housing form in three days","ref":"date_only|2026-12-02|-|Personal"}
+{"input":"apply to the google summer internship by january fifth twenty twenty seven","samples":["date_only|2027-01-05|-|Recruiting","date_only|2027-01-05|-|Recruiting"],"ref":"date_only|2027-01-05|-|Recruiting"}
+{"samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"ref":"ongoing|-|-|Personal","input":"remind me to buy a new charger someday"}
+{"input":"note to self the wifi password is on the fridge","ref":"ongoing|-|-|Personal","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"]}
+{"ref":"ongoing|-|-|CS2680","input":"um remember to ask the t a about the grading rubric","samples":["ongoing|-|-|CS2680","ongoing|-|-|CS2680"]}
+{"input":"keep in mind update my resume with the hackathon project","samples":["ongoing|-|-|Recruiting","ongoing|-|-|Recruiting"],"ref":"ongoing|-|-|Recruiting"}
+{"samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"input":"like remember the good laundromat is on mass ave","ref":"ongoing|-|-|Personal"}
+{"input":"follow up with the alumni about a referral at some point","samples":["ongoing|-|-|Recruiting","ongoing|-|-|Recruiting"],"ref":"ongoing|-|-|Recruiting"}
+{"ref":"ongoing|-|-|Personal","input":"idea for a side project a recipe app that uses whats in my fridge","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"]}
+{"samples":["ongoing|-|-|CS2680","ongoing|-|-|CS2680"],"input":"idea for the cs two six eight zero project use a smaller model for the router","ref":"ongoing|-|-|CS2680"}
+{"samples":["date_only|2026-12-08|-|Personal","date_only|2026-12-08|-|Personal"],"input":"remind me to call the landlord next tuesday","ref":"date_only|2026-12-08|-|Personal"}
+{"input":"set a reminder for career fair prep this weekend","ref":"date_only|2026-12-05|-|Recruiting","samples":["date_only|2026-12-05|-|Recruiting","date_only|2026-12-05|-|Recruiting"]}
+{"ref":"timed|-|14:30|CS2680","samples":["timed|-|14:30|CS2680","timed|-|14:30|CS2680"],"input":"cs two six eight zero quiz at two thirty pm"}
+{"input":"remind me to submit the scholarship form by end of month","ref":"date_only|2026-11-30|-|Personal","samples":["date_only|2026-11-30|-|Personal","timed|2026-11-30|17:00|Personal"]}
+{"input":"dinner with my aunt at seven pm","ref":"timed|-|19:00|Personal","samples":["timed|-|19:00|Personal","timed|-|19:00|Personal"]}
+{"ref":"date_only|2026-12-07|-|Recruiting","input":"schedule a coffee chat with the alumni sometime next week","samples":["date_only|2026-12-07|-|Recruiting","date_only|2026-12-07|-|Recruiting"]}
+{"samples":["date_only|2026-12-13|-|Personal","date_only|2026-12-13|-|Personal"],"ref":"date_only|2026-12-13|-|Personal","input":"get the oil changed in a couple weeks"}
+{"input":"remind me to send the recruiter my availability by e o d","ref":"date_only|-|-|Recruiting","samples":["timed|-|17:00|Recruiting","date_only|-|-|Recruiting"]}
+{"input":"schedule a study session for the cs two six eight zero final on december seventh at one pm for two hours","ref":"timed|2026-12-07|13:00|CS2680","samples":["timed|2026-12-07|13:00|CS2680","timed|2026-12-07|13:00|CS2680"]}
+{"ref":"date_only|2026-12-15|-|Personal","samples":["date_only|2026-12-15|-|Personal","date_only|2026-12-15|-|Personal"],"input":"remind me a day before to pay the electric bill it is due december fifteenth"}
+{"samples":["timed|2026-12-09|11:00|Personal","timed|2026-12-09|11:00|Personal"],"input":"add dentist appointment december ninth at eleven am for forty five minutes remind me an hour before","ref":"timed|2026-12-09|11:00|Personal"}
+{"samples":["timed|2026-12-10|14:00|Recruiting","timed|2026-12-10|14:00|Recruiting"],"ref":"timed|2026-12-10|14:00|Recruiting","input":"interview with the startup on december tenth at two pm for an hour and a half remind me thirty minutes before"}
+{"samples":["timed|2026-12-14|09:00|CS2680","timed|2026-12-14|09:00|CS2680"],"input":"the cs two six eight zero final exam is on december fourteenth at nine am for three hours remind me two days before","ref":"timed|2026-12-14|09:00|CS2680"}
+{"ref":"timed|2026-12-03|15:00|Recruiting","input":"coffee chat with a senior about internships thursday at three pm","samples":["timed|2026-12-03|15:00|Recruiting","timed|2026-12-03|15:00|Recruiting"]}
+{"input":"remind me to call my cousin at midnight tonight","samples":["timed|2026-11-29|23:59|Personal","timed|2026-11-29|23:59|Personal"],"ref":"timed|2026-11-29|23:59|Personal"}
+{"ref":"timed|-|10:00|Personal","input":"remind me at ten a m to call the bank","samples":["timed|-|10:00|Personal","timed|-|10:00|Personal"]}
+{"samples":["timed|2026-12-05|14:00|CS2680","timed|2026-12-05|14:00|Recruiting"],"ref":"timed|2026-12-05|14:00|CS2680","input":"pair program with my cs two six eight zero partner then practice interview questions saturday at two pm"}
+{"samples":["date_only|2026-12-05|-|Recruiting","date_only|2026-12-05|-|Recruiting"],"ref":"date_only|2026-12-05|-|Recruiting","input":"buy a suit for interviews on saturday"}

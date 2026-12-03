@@ -1,0 +1,61 @@
+input,stratum,kind,category,date,time,duration_min,reminders_min,should_ask,ask_reason,answer_if_asked
+CS2680 poster dry run dec 6 3pm,explicit,timed,CS2680,2026-12-06,15:00,,default,0,,
+flight home dec 18 at 7:45am,explicit,timed,Personal,2026-12-18,07:45,,default,0,,
+stripe onsite dec 14 9:30am,explicit,timed,Recruiting,2026-12-14,09:30,,default,0,,
+pickup baby shower cake dec 12 at noon,explicit,timed,Personal,2026-12-12,12:00,,default,0,,
+orchestra rehearsal tue 7pm,explicit,timed,Personal,2026-12-01,19:00,,default,0,,
+A5 regrade request deadline dec 2 5pm,explicit,timed,CS2680,2026-12-02,17:00,,default,0,,
+intro call w/ notion recruiter 12/3 2:00 pm,explicit,timed,Recruiting,2026-12-03,14:00,,default,0,,
+ski trip dec 26,explicit,date_only,Personal,2026-12-26,,,default,0,,
+return library book by 10pm tonight,explicit,timed,Personal,2026-11-29,22:00,,default,0,,
+cs2680 section wed 10:30am,explicit,timed,CS2680,2026-12-02,10:30,,default,0,,
+submit lab 6 by friday,weekday,date_only,CS2680,2026-12-04,,,default,0,,
+brunch w/ roommates sun 11am,weekday,timed,Personal,2026-12-06,11:00,,default,1,today is sunday,dec 6
+dentist next tuesday 8:15am,weekday,timed,Personal,2026-12-01,08:15,,default,1,next tuesday,dec 1
+pset review session thurs 6pm,weekday,timed,CS2680,2026-12-03,18:00,,default,0,,
+call insurance company tomorrow,weekday,date_only,Personal,2026-11-30,,,default,0,,
+send follow-up email to jane street tmrw morning,weekday,timed,Recruiting,2026-11-30,09:00,,default,0,,
+practice interview with coach in 2 days at 4,weekday,timed,Recruiting,2026-12-01,16:00,,default,1,am or pm,4pm
+laundry day after tomorrow,weekday,date_only,Personal,2026-12-01,,,default,0,,
+poster printing pickup friday 3pm,weekday,timed,CS2680,2026-12-04,15:00,,default,0,,
+moms birthday dec 15,weekday,date_only,Personal,2026-12-15,,,default,0,,
+career services appt wed at 11,weekday,timed,Recruiting,2026-12-02,11:00,,default,1,am or pm,11am
+finish cs2680 blog post draft by sunday,weekday,date_only,CS2680,2026-12-06,,,default,1,today is sunday,dec 6
+interview prep at 3pm,missing_date,timed,Recruiting,2026-11-30,15:00,,default,1,no date,tomorrow
+dinner with grandma at 6,missing_date,timed,Personal,2026-12-04,18:00,,default,1,no date,friday 6pm
+submit essay by 11:59pm,missing_date,timed,CS2680/Personal,2026-12-07,23:59,,default,1,no date,dec 7
+team standup 9:30am,missing_date,timed,Personal/CS2680/Recruiting,2026-11-30,09:30,,default,1,no date,monday
+pay tuition by 5pm,missing_date,timed,Personal,2026-12-11,17:00,,default,1,no date,dec 11
+office hours at 2pm,missing_date,timed,CS2680,2026-12-03,14:00,,default,1,no date,thursday
+think about whether to apply to the research lab,ongoing,ongoing,CS2680/Recruiting,,,,default,0,,
+gift ideas for mom: scarf or a book,ongoing,ongoing,Personal,,,,default,0,,
+should buy a better backpack,ongoing,ongoing,Personal,,,,default,0,,
+ask the TA about the extension policy,ongoing,ongoing,CS2680,,,,default,0,,
+update linkedin,ongoing,ongoing,Recruiting,,,,default,0,,
+figure out where to live next semester,ongoing,ongoing,Personal,,,,default,0,,
+read the speculative decoding survey,ongoing,ongoing,CS2680,,,,default,0,,
+start thinking about thesis topics,ongoing,ongoing,CS2680,,,,default,0,,
+email alumni at google for a chat,ongoing,ongoing,Recruiting,,,,default,0,,
+renew gym membership at some point,ongoing,ongoing,Personal,,,,default,0,,
+stripe onsite dec 14 9:30am remind me 1 day before and 1 hour before,explicit_reminder,timed,Recruiting,2026-12-14,09:30,,1440 60,0,,
+flight dec 18 7:45am remind me 3 hours before,explicit_reminder,timed,Personal,2026-12-18,07:45,,180,0,,
+cs2680 final project demo dec 7 9am remind me 2 hours before,explicit_reminder,timed,CS2680,2026-12-07,09:00,,120,0,,
+dentist dec 22 10am remind me the day before,explicit_reminder,timed,Personal,2026-12-22,10:00,,1440,0,,
+tmrw 7a gym,messy,timed,Personal,2026-11-30,07:00,,default,0,,
+cs2680 hw due 12/9 @ 5p,messy,timed,CS2680,2026-12-09,17:00,,default,0,,
+mtg w/ jordan wed 2:30 pm,messy,timed,Personal/CS2680/Recruiting,2026-12-02,14:30,,default,0,,
+coffee fri 10,messy,timed,Personal/Recruiting,2026-12-04,10:00,,default,1,am or pm,10am
+pset due frday 5pm,messy,timed,CS2680,2026-12-04,17:00,,default,0,,
+dentst appt dec 3 9am,messy,timed,Personal,2026-12-03,09:00,,default,0,,
+tonite dinner w/ kim 8pm,messy,timed,Personal,2026-11-29,20:00,,default,0,,
+buy xmas present 4 sis by 12/20,messy,date_only,Personal,2026-12-20,,,default,0,,
+new year's eve party 9pm,holiday,timed,Personal,2026-12-31,21:00,,default,0,,
+christmas dinner at grandma's 5pm,holiday,timed,Personal,2026-12-25,17:00,,default,0,,
+return rental car by noon on dec 21,holiday,timed,Personal,2026-12-21,12:00,,default,0,,
+spring semester starts jan 25,holiday,date_only,CS2680/Personal,2027-01-25,,,default,0,,
+talk to prof li in 3 days,holiday,date_only,Recruiting/CS2680,2026-12-02,,,default,0,,
+apply for summer internships by dec 18,holiday,date_only,Recruiting,2026-12-18,,,default,0,,
+lab hours mon 1-3pm,range,timed,CS2680,2026-11-30,13:00,120,default,0,,
+volunteering sat 9am-12pm,range,timed,Personal,2026-12-05,09:00,180,default,0,,
+career panel dec 8 5 to 6:30pm,range,timed,Recruiting,2026-12-08,17:00,90,default,0,,
+study group tomorrow 7-9pm,range,timed,CS2680/Personal,2026-11-30,19:00,120,default,0,,

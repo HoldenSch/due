@@ -1,0 +1,60 @@
+{"input":"logo review call w\/ acme thu dec 3 11am","ref":"timed|2026-12-03|11:00|Personal","samples":["timed|2026-12-03|11:00|Recruiting","timed|2026-12-03|11:00|Recruiting"]}
+{"ref":"timed|2026-12-04|14:00|Personal","input":"pickup business cards from printshop dec 4 2pm","samples":["timed|2026-12-04|14:00|Personal","timed|2026-12-04|14:00|Personal"]}
+{"samples":["timed|2026-12-12|08:00|Personal","timed|2026-12-12|08:00|Personal"],"ref":"timed|2026-12-12|08:00|Personal","input":"Holiday Maker Market setup 12\/12 8am"}
+{"samples":["timed|2026-12-09|13:30|Personal","timed|2026-12-09|13:30|Personal"],"input":"brand workshop for Lumen Dec 9 1:30pm","ref":"timed|2026-12-09|13:30|Recruiting"}
+{"input":"kickoff call w\/ Fernwood Dental 12\/7 9:15am","ref":"timed|2026-12-07|09:15|Personal","samples":["timed|2026-12-07|09:15|Personal","timed|2026-12-07|09:15|Personal"]}
+{"ref":"timed|2026-12-10|10:00|Personal","input":"photographer shoot day dec 10 10am-12pm","samples":["timed|2026-12-10|10:00|Personal","timed|2026-12-10|10:00|Personal"]}
+{"ref":"timed|2026-12-16|15:00|Personal","samples":["timed|2026-12-16|15:00|Personal","timed|2026-12-16|15:00|Personal"],"input":"accountant mtg dec 16 3pm"}
+{"samples":["timed|2026-12-08|18:30|Personal","timed|2026-12-08|18:30|Personal"],"ref":"timed|2026-12-08|18:30|Personal","input":"design meetup at the brewery Dec 8 6:30pm"}
+{"samples":["timed|2026-12-11|17:00|Personal","timed|2026-12-11|17:00|Personal"],"ref":"timed|2026-12-11|17:00|Personal","input":"final files due to Mara 12\/11 5pm"}
+{"samples":["timed|2026-12-02|16:00|Personal","timed|2026-12-02|16:00|Personal"],"input":"send contract to Lumen by dec 2 at 4pm","ref":"timed|2026-12-02|16:00|Personal"}
+{"input":"print expo booth load-in jan 12 7am","samples":["timed|2027-01-12|07:00|Personal","timed|2027-01-12|07:00|Recruiting"],"ref":"timed|2027-01-12|07:00|Personal"}
+{"ref":"timed|2026-12-17|19:00|Recruiting","input":"client dinner w\/ Orla Dec 17 7pm","samples":["timed|2026-12-17|19:00|Recruiting","timed|2026-12-17|19:00|Recruiting"]}
+{"input":"call w\/ acme re logo rev thurs 11","ref":"timed|2026-12-03|11:00|Recruiting","samples":["timed|2026-12-03|11:00|CS2680","timed|2026-12-03|11:00|Recruiting"]}
+{"ref":"timed|2026-12-04|10:30|Personal","samples":["timed|2026-12-04|10:30|Personal","timed|2026-12-04|10:30|Recruiting"],"input":"client check-in fri 10:30am"}
+{"ref":"timed|2026-12-02|17:00|Personal","input":"deliver brand deck to Mara by EOD wed","samples":["timed|2026-12-02|17:00|Personal","timed|2026-12-02|17:00|Personal"]}
+{"samples":["timed|2026-12-01|09:00|Personal","timed|2026-12-01|09:00|Personal"],"ref":"timed|2026-12-01|09:00|Personal","input":"coworking at Hive tues 9am-5pm"}
+{"ref":"timed|2026-12-05|13:00|Personal","input":"vendor pickup sat 1pm","samples":["timed|2026-12-05|13:00|Personal","timed|2026-12-05|13:00|Personal"]}
+{"input":"pay hosting thu","samples":["date_only|2026-12-03|-|CS2680","date_only|2026-12-03|-|Personal"],"ref":"date_only|2026-12-03|-|Personal"}
+{"samples":["date_only|2026-11-30|-|Personal","date_only|2026-11-30|-|Personal"],"ref":"date_only|2026-11-30|-|Recruiting","input":"send invoice #214 tmrw"}
+{"ref":"timed|2026-11-29|20:00|Personal","samples":["timed|2026-11-29|20:00|Personal","timed|2026-11-29|20:00|Personal"],"input":"call printer tonight"}
+{"ref":"date_only|2026-12-02|-|Personal","input":"follow up w\/ dana in 3 days","samples":["date_only|2026-12-02|-|Personal","date_only|2026-12-02|-|Personal"]}
+{"ref":"date_only|2026-12-13|-|Personal","input":"send proof to client in 2 wks","samples":["date_only|2026-12-13|-|Recruiting","date_only|2026-12-13|-|Personal"]}
+{"samples":["timed|2026-11-30|09:00|Personal","timed|2026-11-30|09:00|Personal"],"ref":"timed|2026-11-30|09:00|Personal","input":"tmrw 9am standup w\/ contractor"}
+{"input":"day after tmrw 3pm call w\/ lumen re invoice","ref":"timed|2026-12-01|15:00|Personal","samples":["timed|2026-12-01|15:00|Personal","timed|2026-12-01|15:00|Personal"]}
+{"samples":["date_only|2026-12-01|-|Personal","date_only|2026-12-01|-|Personal"],"ref":"date_only|2026-12-01|-|Personal","input":"invoice #212 due net 30 from dec 1"}
+{"samples":["date_only|2027-01-15|-|Personal","date_only|2027-01-15|-|Personal"],"ref":"date_only|2027-01-15|-|Personal","input":"Q4 est tax due jan 15"}
+{"ref":"date_only|2026-12-01|-|Personal","samples":["date_only|2026-12-01|-|Personal","date_only|2026-12-01|-|Personal"],"input":"studio rent due the 1st"}
+{"input":"last day to ship for xmas dec 18","ref":"date_only|2026-12-18|-|Personal","samples":["date_only|2026-12-18|-|Personal","date_only|2026-12-18|-|Personal"]}
+{"ref":"date_only|2026-12-20|-|Personal","samples":["date_only|2026-12-20|-|Personal","date_only|2026-12-20|-|Personal"],"input":"domain renewal due dec 20"}
+{"ref":"date_only|2026-12-04|-|Personal","samples":["date_only|2026-12-04|-|Personal","date_only|2026-12-04|-|Personal"],"input":"sales tax filing due fri"}
+{"ref":"date_only|2026-12-03|-|Personal","samples":["date_only|2026-12-03|-|Personal","date_only|2026-12-03|-|Personal"],"input":"mockups to Orla by thurs"}
+{"input":"business license renewal due 12\/31","ref":"date_only|2026-12-31|-|Personal","samples":["date_only|2026-12-31|-|Personal","date_only|2026-12-31|-|Personal"]}
+{"ref":"ongoing|-|-|Personal","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"input":"follow up with dana someday"}
+{"ref":"ongoing|-|-|Recruiting","input":"update portfolio","samples":["ongoing|-|-|Recruiting","ongoing|-|-|Recruiting"]}
+{"samples":["ongoing|-|-|CS2680","ongoing|-|-|Personal"],"ref":"ongoing|-|-|Personal","input":"ideas for new packaging line"}
+{"input":"look into a better invoicing app","ref":"ongoing|-|-|Personal","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"]}
+{"samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"input":"write welcome email sequence for newsletter","ref":"ongoing|-|-|Personal"}
+{"input":"raise rates for 2027 clients","ref":"ongoing|-|-|Personal","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"]}
+{"ref":"ongoing|-|-|Personal","input":"remember: Mara prefers pdf proofs not png","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"]}
+{"input":"refile receipts","ref":"ongoing|-|-|Personal","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"]}
+{"samples":["date_only|-|-|Personal","date_only|-|-|Personal"],"input":"client mtg mid-december","ref":"date_only|-|-|Personal"}
+{"input":"early next week: send acme the revised palette","ref":"date_only|2026-12-07|-|Recruiting","samples":["date_only|2026-12-07|-|Recruiting","date_only|2026-12-07|-|Personal"]}
+{"samples":["date_only|2026-12-07|-|Personal","date_only|2026-12-07|-|CS2680"],"ref":"date_only|2026-12-07|-|Personal","input":"late next week: finalize packaging proofs"}
+{"samples":["timed|2026-12-01|07:00|Personal","timed|2026-12-01|07:00|Personal"],"input":"call w\/ dana tues at 7","ref":"timed|2026-12-01|07:00|Personal"}
+{"input":"send final invoice end of Q4","samples":["date_only|2026-12-31|-|Personal","date_only|2026-12-31|-|Personal"],"ref":"date_only|2026-12-31|-|Personal"}
+{"input":"block 2 hrs for illustrations tmrw pm","ref":"timed|2026-11-30|15:00|Personal","samples":["timed|2026-11-30|15:00|Personal","timed|2026-11-30|15:00|Personal"]}
+{"ref":"date_only|-|-|Personal","samples":["date_only|-|-|Personal","date_only|-|-|Personal"],"input":"submit proposal asap"}
+{"samples":["timed|-|17:00|Personal","timed|-|17:00|Personal"],"ref":"timed|-|17:00|Personal","input":"pay contractor by COB"}
+{"samples":["timed|2026-12-05|10:00|Personal","timed|2026-12-05|10:00|Personal"],"input":"2.5 hrs logo sketching sat 10am","ref":"timed|2026-12-05|10:00|Personal"}
+{"samples":["date_only|2026-12-28|-|Personal","date_only|2026-12-28|-|Personal"],"input":"renew business insurance dec 28, remind me 2 days before","ref":"date_only|2026-12-28|-|Personal"}
+{"input":"client call tues 4pm 30 min, ping me 15 min before","ref":"timed|2026-12-01|16:00|Recruiting","samples":["timed|2026-12-01|16:00|Recruiting","timed|2026-12-01|16:00|Personal"]}
+{"input":"design expo dec 9 10am, remind me 1 day before","ref":"timed|2026-12-09|10:00|Personal","samples":["timed|2026-12-09|10:00|Personal","timed|2026-12-09|10:00|Personal"]}
+{"input":"mtg w\/ accountant fri 9am 45 min, remind me 1 hr before","ref":"timed|2026-12-04|09:00|Personal","samples":["timed|2026-12-04|09:00|Personal","timed|2026-12-04|09:00|Personal"]}
+{"input":"prep pitch thu 1pm for 90 min, alert me 30 min before","ref":"timed|2026-12-03|13:00|Recruiting","samples":["timed|2026-12-03|13:00|Recruiting","timed|2026-12-03|13:00|Recruiting"]}
+{"samples":["date_only|2026-12-11|-|Recruiting","date_only|2026-12-11|-|Recruiting"],"input":"apply for senior designer role at Foxglove Studio by dec 11","ref":"date_only|2026-12-11|-|Recruiting"}
+{"ref":"timed|2026-12-02|10:00|Recruiting","input":"interview w\/ halcyon agency wed 10am","samples":["timed|2026-12-02|10:00|Recruiting","timed|2026-12-02|10:00|Recruiting"]}
+{"samples":["date_only|2026-12-01|-|Personal","date_only|2026-12-01|-|Personal"],"input":"send proof in a couple days","ref":"date_only|2026-12-01|-|Personal"}
+{"samples":["date_only|2026-11-30|-|Personal","date_only|2026-11-30|-|Personal"],"ref":"date_only|2026-11-30|-|Personal","input":"first thing monday email mara the proofs"}
+{"input":"3pm PST client sync tomorrow","ref":"timed|2026-11-30|15:00|Personal","samples":["timed|2026-11-30|15:00|Recruiting","timed|2026-11-30|15:00|Recruiting"]}
+{"ref":"date_only|2026-12-02|-|Personal","input":"all day photo shoot wed","samples":["date_only|2026-12-02|-|Personal","date_only|2026-12-02|-|Personal"]}

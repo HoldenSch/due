@@ -1,0 +1,37 @@
+{"samples":["date_only|2026-12-23|-|Personal","date_only|2026-12-23|-|Personal"],"input":"buy christmas gifts by dec 23","ref":"date_only|2026-12-23|-|Personal"}
+{"ref":"timed|2026-12-24|19:00|Personal","samples":["timed|2026-12-24|19:00|Personal","timed|2026-12-24|19:00|Personal"],"input":"flight on christmas eve 7pm"}
+{"ref":"date_only|2026-12-25|-|Personal","input":"lunch with dad on christmas day","samples":["date_only|2026-12-25|-|Personal","date_only|2026-12-25|-|Personal"]}
+{"samples":["timed|2026-12-04|14:00|CS2680","timed|2026-12-04|14:00|Personal"],"input":"TF meeting this friday 2pm","ref":"timed|2026-12-04|14:00|Personal"}
+{"input":"paper due fri the 11th","ref":"date_only|2026-12-11|-|CS2680","samples":["date_only|2026-12-11|-|CS2680","date_only|2026-12-11|-|CS2680"]}
+{"samples":["timed|2026-12-21|14:00|Personal","timed|2026-12-21|14:00|Personal"],"input":"dentist appt on the 21st at 2pm","ref":"timed|2026-12-21|14:00|Personal"}
+{"samples":["date_only|2026-12-15|-|Personal","date_only|2026-12-15|-|Personal"],"ref":"date_only|2026-12-15|-|Personal","input":"pay credit card bill by the 15th"}
+{"input":"return library book by the 5th","ref":"date_only|2026-12-05|-|Personal","samples":["date_only|2026-12-05|-|Personal","date_only|2026-12-05|-|Personal"]}
+{"samples":["timed|2026-12-02|09:00|Personal","timed|2026-12-02|09:00|Personal"],"ref":"timed|2026-12-02|09:00|Personal","input":"dentist 9-10am wed"}
+{"input":"office hours tues 3-4pm","samples":["timed|2026-12-01|15:00|CS2680","timed|2026-12-01|15:00|CS2680"],"ref":"timed|2026-12-01|15:00|CS2680"}
+{"ref":"timed|2026-12-07|09:00|CS2680","input":"poster session 9am to 1pm dec 7","samples":["timed|2026-12-07|09:00|CS2680","timed|2026-12-07|09:00|CS2680"]}
+{"input":"call mom in 45 minutes","ref":"timed|2026-11-29|11:27|Personal","samples":["timed|2026-11-29|11:27|Personal","timed|2026-11-29|11:27|Personal"]}
+{"input":"tonight at 9 movie night","ref":"timed|2026-11-29|21:00|Personal","samples":["timed|2026-11-29|21:00|Personal","timed|2026-11-29|21:00|Personal"]}
+{"samples":["timed|2026-11-29|18:00|Personal","timed|2026-11-29|18:00|Personal"],"input":"dinner at 6 tonight","ref":"timed|2026-11-29|18:00|Personal"}
+{"samples":["timed|2026-11-30|09:00|CS2680","timed|2026-11-30|09:00|Personal"],"input":"morning standup tomorrow at 9","ref":"timed|2026-11-30|09:00|CS2680"}
+{"samples":["timed|2026-12-03|12:30|Personal","timed|2026-12-03|12:30|Personal"],"ref":"timed|2026-12-03|12:30|Personal","input":"lunch 12:30 thursday"}
+{"ref":"timed|2026-11-29|23:59|CS2680","samples":["timed|2026-11-29|23:59|CS2680","timed|2026-11-29|23:59|CS2680"],"input":"submit a5 by midnight tonight"}
+{"ref":"timed|2026-12-10|23:59|CS2680","input":"hw due 12\/10 11:59 pm","samples":["timed|2026-12-10|23:59|CS2680","timed|2026-12-10|23:59|CS2680"]}
+{"ref":"timed|2026-12-02|15:00|Personal","samples":["timed|2026-12-02|15:00|Personal","timed|2026-12-02|15:00|Personal"],"input":"wed @ 3pm tutoring"}
+{"ref":"timed|2026-12-05|19:00|Personal","samples":["timed|2026-12-05|19:00|Personal","timed|2026-12-05|19:00|Personal"],"input":"birthday party for kim sat 7pm"}
+{"input":"register for classes jan 4 9am","samples":["timed|2027-01-04|09:00|Personal","timed|2027-01-04|09:00|Personal"],"ref":"timed|2027-01-04|09:00|Personal"}
+{"ref":"timed|2026-11-30|08:00|Personal","input":"tmrw 8am flight","samples":["timed|2026-11-30|08:00|Personal","timed|2026-11-30|08:00|Personal"]}
+{"input":"review pset solutions after class tmrw","ref":"date_only|2026-11-30|-|CS2680","samples":["date_only|2026-11-30|-|CS2680","date_only|2026-11-30|-|CS2680"]}
+{"input":"coffee w\/ prof sat 10:30am","ref":"timed|2026-12-05|10:30|Personal","samples":["timed|2026-12-05|10:30|Personal","timed|2026-12-05|10:30|Personal"]}
+{"ref":"timed|2026-11-30|15:00|Recruiting","samples":["timed|2026-11-30|15:00|Recruiting","timed|2026-11-30|15:00|Recruiting"],"input":"tmrw 3pm cofee chat w\/ jordan"}
+{"input":"pset duee tuesday 11pm","ref":"timed|2026-12-01|23:00|CS2680","samples":["timed|2026-12-01|23:00|CS2680","timed|2026-12-01|23:00|CS2680"]}
+{"samples":["ongoing|-|-|Recruiting","ongoing|-|-|Recruiting"],"input":"ask dr chen about research position","ref":"ongoing|-|-|Recruiting"}
+{"samples":["timed|2026-12-07|11:00|Personal","timed|2026-12-07|11:00|Personal"],"ref":"timed|2026-12-07|11:00|Personal","input":"next monday dentist 11am"}
+{"input":"turn in lab by next friday","ref":"date_only|2026-12-11|-|CS2680","samples":["date_only|2026-12-11|-|CS2680","date_only|2026-12-11|-|CS2680"]}
+{"samples":["timed|2026-12-09|13:00|Recruiting","timed|2026-12-09|13:00|Recruiting"],"input":"interveiw w\/ google next wed 1pm","ref":"timed|2026-12-09|13:00|Recruiting"}
+{"ref":"timed|2026-12-04|17:00|CS2680","input":"lab report due end of day friday","samples":["timed|2026-12-04|17:00|CS2680","timed|2026-12-04|17:00|CS2680"]}
+{"input":"finish draft by the end of the week","ref":"date_only|2026-12-04|-|Personal","samples":["date_only|2026-12-04|-|Personal","date_only|2026-12-04|-|Personal"]}
+{"input":"fix resume this weekend","ref":"date_only|2026-12-05|-|Recruiting","samples":["date_only|2026-12-05|-|Recruiting","date_only|2026-12-05|-|Recruiting"]}
+{"ref":"timed|2026-11-30|16:00|Recruiting","input":"call recruiter at 4 tomorrow","samples":["timed|2026-11-30|16:00|Recruiting","timed|2026-11-30|16:00|Recruiting"]}
+{"samples":["timed|2026-12-03|10:00|Recruiting","timed|2026-12-03|10:00|Recruiting"],"input":"interview thurs 10","ref":"timed|2026-12-03|10:00|Recruiting"}
+{"input":"final project demo dec 7 at 9","samples":["timed|2026-12-07|09:00|CS2680","timed|2026-12-07|09:00|CS2680"],"ref":"timed|2026-12-07|09:00|CS2680"}
+{"ref":"timed|2026-12-03|16:00|CS2680","samples":["timed|2026-12-03|16:00|CS2680","timed|2026-12-03|16:00|CS2680"],"input":"section on the 3rd at 4"}

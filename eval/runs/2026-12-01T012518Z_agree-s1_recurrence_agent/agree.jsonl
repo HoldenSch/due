@@ -1,0 +1,80 @@
+{"ref":"timed|2026-12-01|18:00|Personal","samples":["timed|2026-12-01|18:00|Personal","timed|2026-12-01|18:00|Personal"],"input":"gym every tuesday 6pm"}
+{"samples":["date_only|2026-11-29|-|Personal","date_only|2026-11-29|-|Personal"],"input":"take vitamins every day","ref":"date_only|2026-11-29|-|Personal"}
+{"input":"meds 8am daily","samples":["timed|2026-11-30|08:00|Personal","timed|2026-11-30|08:00|Personal"],"ref":"timed|2026-11-30|08:00|Personal"}
+{"ref":"date_only|2026-11-30|-|Personal","samples":["date_only|2026-11-30|-|Personal","date_only|2026-11-30|-|Personal"],"input":"check email every weekday mornin"}
+{"samples":["timed|2026-12-01|16:00|CS2680","timed|2026-12-01|16:00|CS2680"],"input":"cs2680 office hrs tue\/thu 4pm","ref":"timed|2026-12-01|16:00|CS2680"}
+{"input":"MWF lecture 10am cs2680","ref":"timed|2026-11-30|10:00|CS2680","samples":["timed|2026-11-30|10:00|CS2680","timed|2026-11-30|10:00|CS2680"]}
+{"input":"pay rent on the 1st every month","ref":"date_only|2026-12-01|-|Personal","samples":["date_only|2026-12-01|-|Personal","date_only|2026-12-01|-|Personal"]}
+{"input":"water plants every sunday","ref":"date_only|2026-11-29|-|Personal","samples":["date_only|2026-11-29|-|Personal","date_only|2026-11-29|-|Personal"]}
+{"error":"Model request failed (503): {\"error\":{\"type\":\"server_error\",\"message\":\"Internal server error (request_id: req_b13ef251f1c540baa144685c193c702b)\",\"code\":503,\"model\":null,\"retry_after\":null,\"tokens_requested\":null,\"queue_size\":nul","input":"laundry every other saturday"}
+{"input":"biweekly 1:1 w\/ ta thurs 11am","error":"Model request failed (503): {\"error\":{\"type\":\"server_error\",\"message\":\"Internal server error (request_id: req_2f2aa94bd9be4506b770f26a11a13713)\",\"code\":503,\"model\":null,\"retry_after\":null,\"tokens_requested\":null,\"queue_size\":nul"}
+{"samples":["timed|2026-12-02|19:00|CS2680","timed|2026-12-02|19:00|CS2680"],"input":"fortnightly pset grp mtg wed 7pm","ref":"timed|2026-12-02|19:00|CS2680"}
+{"input":"haircut every 3 weeks","ref":"date_only|-|-|Personal","samples":["date_only|-|-|Personal","date_only|-|-|Personal"]}
+{"ref":"date_only|2026-12-07|-|Personal","input":"first monday of the month budget review","samples":["date_only|2026-12-07|-|Personal","date_only|2026-12-07|-|Personal"]}
+{"ref":"date_only|2026-12-25|-|Personal","input":"last friday of every month send invoices","samples":["date_only|2026-12-25|-|Personal","date_only|2026-12-25|-|Personal"]}
+{"ref":"date_only|2027-03-03|-|Personal","input":"mom's birthday every march 3","samples":["date_only|2027-03-03|-|Personal","date_only|2027-03-03|-|Personal"]}
+{"ref":"timed|2026-12-01|15:00|CS2680","samples":["timed|2026-12-01|15:00|CS2680","timed|2026-12-01|15:00|CS2680"],"input":"every tuesday until dec 15 office hrs 3pm"}
+{"ref":"date_only|-|-|Personal","input":"run twice a week","samples":["date_only|-|-|Personal","date_only|-|-|Personal"]}
+{"ref":"timed|2026-11-30|09:00|Personal","samples":["timed|2026-11-30|09:00|Personal","timed|2026-11-30|09:00|Personal"],"input":"each morning stretch 10 min"}
+{"input":"every sunday night meal prep","ref":"date_only|2026-11-29|-|Personal","samples":["date_only|2026-11-29|-|Personal","date_only|2026-11-29|-|Personal"]}
+{"ref":"timed|2026-11-29|17:00|Personal","samples":["timed|2026-11-29|17:00|Personal","timed|2026-11-29|17:00|Personal"],"input":"call grandma every sun 5pm"}
+{"samples":["timed|2026-11-30|12:00|Personal","timed|2026-11-30|12:00|Personal"],"ref":"timed|2026-11-30|12:00|Personal","input":"mon-fri walk dog at noon"}
+{"samples":["date_only|-|-|CS2680","date_only|-|-|CS2680"],"input":"weekly team call for cs2680 project","ref":"date_only|-|-|CS2680"}
+{"input":"pay credit card every month","ref":"date_only|-|-|Personal","samples":["date_only|-|-|Personal","date_only|-|-|Personal"]}
+{"input":"handoff notes every night 7pm","samples":["timed|2026-11-29|19:00|Personal","timed|2026-11-29|19:00|Personal"],"ref":"timed|2026-11-29|19:00|CS2680"}
+{"ref":"timed|2026-11-30|07:00|Personal","samples":["timed|2026-11-30|07:00|Personal","timed|2026-11-30|07:00|Personal"],"input":"12hr shift mon wed fri 7a"}
+{"ref":"timed|2026-12-04|17:00|Personal","input":"submit timesheet every other fri 5pm","samples":["timed|2026-12-04|17:00|Personal","timed|2026-12-04|17:00|Personal"]}
+{"samples":["timed|2026-11-30|15:15|Personal","timed|2026-11-30|15:15|Personal"],"input":"pick up kids mon & wed 3:15","ref":"timed|2026-11-30|15:15|Personal"}
+{"ref":"timed|2026-12-01|17:30|Personal","input":"soccer practice tues thurs 5:30pm","samples":["timed|2026-12-01|17:30|Personal","timed|2026-12-01|17:30|Personal"]}
+{"samples":["date_only|2026-12-03|-|Personal","date_only|2026-12-03|-|Personal"],"input":"trash out every thursday nite","ref":"date_only|2026-12-03|-|Personal"}
+{"samples":["date_only|2026-12-01|-|Personal","date_only|2026-12-01|-|Recruiting"],"ref":"date_only|2026-12-01|-|Personal","input":"send invoice 1st of each month"}
+{"ref":"date_only|2026-11-30|-|Recruiting","samples":["date_only|2026-11-30|-|Recruiting","date_only|2026-11-30|-|Recruiting"],"input":"email recruiters every monday"}
+{"input":"apply to 3 jobs every weekday","ref":"date_only|2026-11-30|-|Recruiting","samples":["date_only|2026-11-30|-|Recruiting","date_only|2026-11-30|-|Recruiting"]}
+{"input":"leetcode daily 8pm","ref":"timed|2026-11-29|20:00|Personal","samples":["timed|2026-11-29|20:00|Personal","timed|2026-11-29|20:00|Personal"]}
+{"ref":"timed|2026-12-05|11:00|Recruiting","input":"mock interview every sat 11am","samples":["timed|2026-12-05|11:00|Recruiting","timed|2026-12-05|11:00|Recruiting"]}
+{"ref":"date_only|2026-11-30|-|Recruiting","samples":["date_only|2026-11-30|-|Recruiting","date_only|2026-11-30|-|Personal"],"input":"check linkedin mon wed fri"}
+{"input":"review cs2680 notes every fri","ref":"date_only|2026-12-04|-|CS2680","samples":["date_only|2026-12-04|-|CS2680","date_only|2026-12-04|-|CS2680"]}
+{"ref":"timed|2026-12-02|16:00|CS2680","samples":["timed|2026-12-02|16:00|CS2680","timed|2026-12-02|16:00|CS2680"],"input":"cs2680 section every wed 4pm for 50 min"}
+{"input":"renew registration every june 12","ref":"date_only|2027-06-12|-|Personal","samples":["date_only|2027-06-12|-|Personal","date_only|2027-06-12|-|Personal"]}
+{"ref":"date_only|2027-10-21|-|Personal","samples":["date_only|2027-10-21|-|Personal","date_only|2027-10-21|-|Personal"],"input":"dad's bday every oct 21"}
+{"ref":"date_only|2026-11-29|-|Personal","input":"feed fish daily","samples":["date_only|2026-11-29|-|Personal","date_only|2026-11-29|-|Personal"]}
+{"ref":"date_only|2026-12-01|-|Personal","input":"pay rent every month on the 1st, remind me 3 days before","samples":["date_only|2026-12-01|-|Personal","date_only|2026-12-01|-|Personal"]}
+{"samples":["date_only|-|-|CS2680","date_only|-|-|Personal"],"ref":"date_only|-|-|Personal","input":"last day of every month submit hours"}
+{"samples":["timed|2026-12-08|19:00|Personal","timed|2026-12-08|19:00|Personal"],"ref":"timed|2026-12-08|19:00|Personal","input":"2nd tuesday of every month book club 7pm"}
+{"samples":["timed|2026-11-30|09:00|Personal","timed|2026-11-30|09:00|Personal"],"input":"take antibiotics 9am every day until the 10th","ref":"timed|2026-11-30|09:00|Personal"}
+{"samples":["date_only|2026-12-04|-|Personal","date_only|2026-12-04|-|Personal"],"input":"biweekly paycheck budgeting fri","ref":"date_only|2026-12-04|-|Personal"}
+{"input":"the weekly report is due friday","ref":"date_only|2026-12-04|-|CS2680","samples":["date_only|2026-12-04|-|CS2680","date_only|2026-12-04|-|CS2680"]}
+{"ref":"date_only|2026-12-01|-|CS2680","samples":["date_only|2026-12-01|-|CS2680","date_only|2026-12-01|-|CS2680"],"input":"tuesdays are my busy day, finish pset tuesday"}
+{"ref":"timed|2026-12-03|15:00|Personal","samples":["timed|2026-12-03|15:00|Personal","timed|2026-12-03|15:00|Personal"],"input":"every time I see the dentist I forget, dentist thu 3pm"}
+{"input":"daily planner refill","ref":"date_only|2026-11-29|-|Personal","samples":["date_only|2026-11-29|-|Personal","date_only|2026-11-29|-|Personal"]}
+{"ref":"ongoing|-|-|Personal","input":"buy a weekly pill organizer","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"]}
+{"input":"monthly budget spreadsheet due dec 5","ref":"date_only|2026-12-05|-|Personal","samples":["date_only|2026-12-05|-|Personal","date_only|2026-12-05|-|CS2680"]}
+{"input":"annual review mtg dec 9 2pm","samples":["timed|2026-12-09|14:00|Personal","timed|2026-12-09|14:00|Personal"],"ref":"timed|2026-12-09|14:00|Personal"}
+{"ref":"date_only|2026-12-04|-|CS2680","samples":["date_only|2026-12-04|-|CS2680","date_only|2026-12-04|-|CS2680"],"input":"email prof about the weekly quiz fri"}
+{"input":"every other week is brutal, just do lab 4 by wed","ref":"date_only|2026-12-02|-|CS2680","samples":["date_only|2026-12-02|-|CS2680","date_only|2026-12-02|-|CS2680"]}
+{"ref":"timed|2026-11-30|09:00|CS2680","samples":["timed|2026-11-30|09:00|CS2680","timed|2026-11-30|09:00|CS2680"],"input":"daily standup notes to send tmrw 9am"}
+{"input":"weekends are for sleeping, book flight home sat","ref":"date_only|2026-12-05|-|Personal","samples":["date_only|2026-12-05|-|Personal","date_only|2026-12-05|-|Personal"]}
+{"samples":["date_only|2026-12-03|-|Personal","date_only|2026-12-03|-|Personal"],"input":"pick up the monthly pass at the station thursday","ref":"date_only|2026-12-03|-|Personal"}
+{"input":"return library books, due every 3 weeks lol, due dec 14","samples":["date_only|2026-12-14|-|Personal","date_only|2026-12-14|-|Personal"],"ref":"date_only|2026-12-14|-|Personal"}
+{"input":"weekly sync notes - write them up tonight","ref":"timed|2026-11-29|20:00|CS2680","samples":["timed|2026-11-29|20:00|Personal","timed|2026-11-29|20:00|CS2680"]}
+{"ref":"timed|2027-01-06|10:00|Personal","samples":["timed|2027-01-06|10:00|Personal","timed|2027-01-06|10:00|Personal"],"input":"annual physical dr kim jan 6 10am"}
+{"input":"every question on the midterm review sheet, finish by monday","ref":"date_only|2026-11-30|-|CS2680","samples":["date_only|2026-11-30|-|CS2680","date_only|2026-11-30|-|CS2680"]}
+{"ref":"timed|2026-12-03|17:00|CS2680","input":"biweekly newsletter draft due thursday 5pm","samples":["timed|2026-12-03|17:00|Personal","timed|2026-12-03|17:00|CS2680"]}
+{"samples":["date_only|2026-11-30|-|CS2680","date_only|2026-12-04|-|Personal"],"ref":"date_only|2026-12-04|-|Personal","input":"mon-fri hrs at the cafe went fine, send invoice friday"}
+{"ref":"timed|2026-12-05|14:00|Personal","samples":["timed|2026-12-05|14:00|Personal","timed|2026-12-05|14:00|Personal"],"input":"daily double at the arcade w\/ sam sat 2pm"}
+{"ref":"date_only|2026-11-30|-|Recruiting","input":"thank you email to acme recruiter, they said weekly updates, send tmrw","samples":["date_only|2026-11-30|-|Recruiting","date_only|2026-11-30|-|Recruiting"]}
+{"input":"everyday carry bag - order new one","ref":"ongoing|-|-|Personal","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"]}
+{"samples":["timed|-|12:00|CS2680","timed|-|12:00|CS2680"],"input":"weekly wrap up slides for sec 3 due weds noon","ref":"timed|-|12:00|CS2680"}
+{"samples":["timed|2026-11-30|14:00|Personal","timed|2026-11-30|14:00|Personal"],"input":"call insurance, tried twice already, tmrw 2pm","ref":"timed|2026-11-30|14:00|Personal"}
+{"samples":["date_only|2026-12-11|-|Personal","date_only|2026-12-11|-|Personal"],"input":"every semester i forget, drop form due dec 11","ref":"date_only|2026-12-11|-|Personal"}
+{"input":"renew parking permit by first monday of jan","samples":["date_only|2027-01-04|-|Personal","date_only|2027-01-04|-|Personal"],"ref":"date_only|2027-01-04|-|Personal"}
+{"ref":"timed|2026-12-10|11:00|Personal","input":"haircut dec 10 11am","samples":["timed|2026-12-10|11:00|Personal","timed|2026-12-10|11:00|Personal"]}
+{"input":"pick up package tmrw","ref":"date_only|2026-11-30|-|Personal","samples":["date_only|2026-11-30|-|Personal","date_only|2026-11-30|-|Personal"]}
+{"input":"cs2680 project proposal due dec 7 11:59pm","ref":"timed|2026-12-07|23:59|CS2680","samples":["timed|2026-12-07|23:59|CS2680","timed|2026-12-07|23:59|CS2680"]}
+{"input":"grocery run sat 10am","ref":"timed|2026-12-05|10:00|Personal","samples":["timed|2026-12-05|10:00|Personal","timed|2026-12-05|10:00|Personal"]}
+{"samples":["timed|2026-12-03|13:00|Recruiting","timed|2026-12-03|13:00|Recruiting"],"ref":"timed|2026-12-03|13:00|Recruiting","input":"career fair thurs 1-4pm"}
+{"samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"ref":"ongoing|-|-|Personal","input":"buy xmas gifts"}
+{"input":"call mom tonight 8pm","ref":"timed|2026-11-29|20:00|Personal","samples":["timed|2026-11-29|20:00|Personal","timed|2026-11-29|20:00|Personal"]}
+{"input":"return amazon package by dec 3","ref":"date_only|2026-12-03|-|Personal","samples":["date_only|2026-12-03|-|Personal","date_only|2026-12-03|-|Personal"]}
+{"samples":["timed|2026-12-02|10:00|Recruiting","timed|2026-12-02|10:00|Recruiting"],"input":"resume review w\/ career center wed 10am 30 min","ref":"timed|2026-12-02|10:00|Recruiting"}
+{"input":"vet appt for luna dec 14 9:15am","samples":["timed|2026-12-14|09:15|Personal","timed|2026-12-14|09:15|Personal"],"ref":"timed|2026-12-14|09:15|Personal"}

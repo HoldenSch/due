@@ -1,0 +1,36 @@
+{
+  "askPrecision" : 0.6363636363636364,
+  "askRecall" : 1,
+  "byStratum" : {
+    "real" : [
+      17,
+      18
+    ],
+    "synthetic" : [
+      37,
+      60
+    ]
+  },
+  "categoryAccuracy" : 0.9230769230769231,
+  "costPerItemUSD" : 6.586071794871794e-05,
+  "dateAccuracy" : 0.9358974358974359,
+  "errors" : 0,
+  "escalationRate" : 0.01282051282051282,
+  "finalAccuracy" : 0.6923076923076923,
+  "finalCI95" : [
+    0.5828795777564899,
+    0.7836821707919256
+  ],
+  "kindAccuracy" : 0.9102564102564102,
+  "label" : "duenow-2026-12-02",
+  "latencyP50" : 0.5406728982925415,
+  "latencyP95" : 0.7085100412368774,
+  "n" : 78,
+  "questionsPerItem" : 0.14102564102564102,
+  "repeatAccuracy" : 0.9324324324324325,
+  "silentErrorRate" : 0,
+  "strictAccuracy" : 0.6923076923076923,
+  "timeAccuracy" : 0.9102564102564102,
+  "totalCostUSD" : 0.005137136,
+  "unnecessaryAskRate" : 0.056338028169014086
+}

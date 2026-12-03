@@ -1,0 +1,60 @@
+{"input":"driving test dec 18 @ 9:40","samples":["timed|2026-12-18|09:40|Personal","timed|2026-12-18|09:40|Personal"],"ref":"timed|2026-12-18|09:40|Personal"}
+{"ref":"timed|2026-12-09|16:15|Personal","samples":["timed|2026-12-09|16:15|Personal","timed|2026-12-09|16:15|Personal"],"input":"ortho dec 9 4:15pm"}
+{"input":"winter formal dec 11 7pm","ref":"timed|2026-12-11|19:00|Personal","samples":["timed|2026-12-11|19:00|Personal","timed|2026-12-11|19:00|Personal"]}
+{"samples":["timed|2026-12-15|08:30|Personal","timed|2026-12-15|08:30|Personal"],"ref":"timed|2026-12-15|08:30|Personal","input":"bio final dec 15 8:30am"}
+{"input":"chem retake dec 3 2:10pm","ref":"timed|2026-12-03|14:10|Personal","samples":["timed|2026-12-03|14:10|Personal","timed|2026-12-03|14:10|Personal"]}
+{"input":"jv bball vs lincoln dec 4 6pm","ref":"timed|2026-12-04|18:00|Personal","samples":["timed|2026-12-04|18:00|Personal","timed|2026-12-04|18:00|Personal"]}
+{"input":"mock trial mtg 12\/2 3:30","samples":["timed|2026-12-02|15:30|Personal","timed|2026-12-02|15:30|Personal"],"ref":"timed|2026-12-02|15:30|Personal"}
+{"input":"fam dinner dec 24 6:30pm","ref":"timed|2026-12-24|18:30|Personal","samples":["timed|2026-12-24|18:30|Personal","timed|2026-12-24|18:30|Personal"]}
+{"ref":"timed|2027-01-09|14:00|Personal","input":"piano recital jan 9 at 2pm","samples":["timed|2027-01-09|14:00|Personal","timed|2027-01-09|14:00|Personal"]}
+{"input":"band concert dec 10 7:00pm","samples":["timed|2026-12-10|19:00|Personal","timed|2026-12-10|19:00|Personal"],"ref":"timed|2026-12-10|19:00|Personal"}
+{"ref":"timed|2026-12-07|17:00|Personal","input":"haircut dec 7 5pm","samples":["timed|2026-12-07|17:00|Personal","timed|2026-12-07|17:00|Personal"]}
+{"ref":"timed|2026-12-14|10:00|Personal","input":"vet apt for biscuit 12\/14 10am","samples":["timed|2026-12-14|10:00|Personal","timed|2026-12-14|10:00|Personal"]}
+{"samples":["timed|2026-12-05|08:00|Personal","timed|2026-12-05|08:00|Personal"],"input":"sat prac 8am dont be late","ref":"timed|2026-12-05|08:00|Personal"}
+{"samples":["timed|2026-11-29|19:00|Personal","timed|2026-11-29|19:00|Personal"],"input":"game tonight 7","ref":"timed|2026-11-29|19:00|Personal"}
+{"input":"lunch w\/ jess 12:15","ref":"timed|-|12:15|Personal","samples":["timed|-|12:15|Personal","timed|-|12:15|Personal"]}
+{"ref":"timed|2026-11-30|06:00|Personal","samples":["timed|2026-11-30|06:00|Personal","timed|2026-11-30|06:00|Personal"],"input":"gym w\/ cole tmr 6am"}
+{"samples":["timed|2026-12-03|15:15|Personal","timed|2026-12-03|15:15|Personal"],"input":"yearbook mtg thurs 3:15","ref":"timed|2026-12-03|15:15|Personal"}
+{"input":"orchestra rehearsal mon 6pm","ref":"timed|2026-11-30|18:00|Personal","samples":["timed|2026-11-30|18:00|Personal","timed|2026-11-30|18:00|Personal"]}
+{"input":"dinner at nonnas tn 6:30","samples":["timed|2026-11-29|18:30|Personal","timed|2026-11-29|18:30|Personal"],"ref":"timed|2026-11-29|18:30|Personal"}
+{"ref":"timed|2026-12-02|19:00|Personal","samples":["timed|2026-12-02|19:00|Personal","timed|2026-12-02|19:00|Personal"],"input":"study sesh wed 7pm"}
+{"input":"volunteering at food bank sat 10am","samples":["timed|2026-12-05|10:00|Personal","timed|2026-12-05|10:00|Personal"],"ref":"timed|2026-12-05|10:00|Personal"}
+{"input":"chem tutoring tmrw 7:30am b4 school","samples":["timed|2026-11-30|07:30|Personal","timed|2026-11-30|07:30|Personal"],"ref":"timed|2026-11-30|07:30|Personal"}
+{"ref":"timed|2026-12-05|20:00|Personal","samples":["timed|2026-12-05|20:00|Personal","timed|2026-12-05|20:00|Personal"],"input":"movie w\/ the boys sat 8pm"}
+{"input":"bday dinner for dad thurs 6","ref":"timed|2026-12-03|18:00|Personal","samples":["timed|2026-12-03|18:00|Personal","timed|2026-12-03|18:00|Personal"]}
+{"samples":["timed|2026-12-01|15:00|Personal","timed|2026-12-01|15:00|Personal"],"ref":"timed|2026-12-01|15:00|Personal","input":"ap bio review sess tues 3pm"}
+{"ref":"timed|2026-12-04|14:30|Personal","samples":["timed|2026-12-04|14:30|Personal","timed|2026-12-04|14:30|Personal"],"input":"chorus audition fri 2:30"}
+{"ref":"date_only|2026-11-30|-|Personal","input":"nov 30 english essay due!!","samples":["date_only|2026-11-30|-|Personal","date_only|2026-11-30|-|Personal"]}
+{"samples":["date_only|2026-11-30|-|CS2680","date_only|2026-11-30|-|CS2680"],"input":"hw due 2moro","ref":"date_only|2026-11-30|-|CS2680"}
+{"samples":["date_only|2026-12-04|-|Personal","date_only|2026-12-04|-|Personal"],"input":"bio test fri","ref":"date_only|2026-12-04|-|Personal"}
+{"samples":["date_only|2026-12-04|-|Personal","date_only|2026-12-04|-|Personal"],"input":"sleepover at ellas fri","ref":"date_only|2026-12-04|-|Personal"}
+{"samples":["date_only|2026-12-13|-|Personal","date_only|2026-12-13|-|CS2680"],"ref":"date_only|2026-12-13|-|Personal","input":"mocks in 2 wks"}
+{"ref":"date_only|2027-01-01|-|Personal","samples":["date_only|2027-01-01|-|Recruiting","date_only|2027-01-01|-|Personal"],"input":"college app deadline jan 1"}
+{"samples":["date_only|2026-12-05|-|Personal","date_only|2026-12-05|-|Personal"],"ref":"date_only|2026-12-05|-|Personal","input":"SAT dec 5"}
+{"input":"yearbook photo retakes dec 2","ref":"date_only|2026-12-02|-|Personal","samples":["date_only|2026-12-02|-|Personal","date_only|2026-12-02|-|Personal"]}
+{"samples":["ongoing|-|-|Recruiting","ongoing|-|-|Recruiting"],"input":"ask mr lee about rec letter","ref":"ongoing|-|-|Recruiting"}
+{"input":"sat prep book","samples":["date_only|2026-12-05|-|Personal","date_only|2026-12-05|-|Personal"],"ref":"date_only|2026-12-05|-|Personal"}
+{"ref":"ongoing|-|-|Personal","input":"dentist apt reschedule","samples":["ongoing|-|-|Personal","date_only|-|-|Personal"]}
+{"ref":"ongoing|-|-|Personal","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"input":"gift ideas for mom bday??"}
+{"samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"input":"need new cleats b4 spring season","ref":"ongoing|-|-|Personal"}
+{"ref":"ongoing|-|-|Personal","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"input":"return jeans to hollister"}
+{"samples":["ongoing|-|-|Recruiting","ongoing|-|-|Recruiting"],"input":"fr should start my common app essay","ref":"ongoing|-|-|Recruiting"}
+{"samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"ref":"ongoing|-|-|Personal","input":"learn the new song on guitar"}
+{"input":"dentist after school thurs","samples":["timed|2026-12-03|15:30|Personal","timed|2026-12-03|15:30|Personal"],"ref":"timed|2026-12-03|15:30|Personal"}
+{"ref":"date_only|2026-12-09|-|Personal","samples":["date_only|2026-12-09|-|Personal","date_only|2026-12-09|-|Personal"],"input":"ap chem lab report due next wed"}
+{"ref":"timed|2026-12-01|16:00|Personal","samples":["timed|2026-12-01|16:00|Personal","timed|2026-12-01|16:00|Personal"],"input":"tutoring tues\/thurs 4pm"}
+{"input":"shopping w\/ mom sun 2","ref":"timed|2026-11-29|14:00|Personal","samples":["timed|2026-11-29|14:00|Personal","timed|2026-11-29|14:00|Personal"]}
+{"ref":"date_only|2026-11-30|-|Personal","input":"talk to coach after 3rd period tmr","samples":["date_only|2026-11-30|-|Personal","date_only|2026-11-30|-|Personal"]}
+{"input":"history essay due 11:59pm","samples":["timed|-|23:59|Personal","timed|-|23:59|Personal"],"ref":"timed|-|23:59|Personal"}
+{"samples":["date_only|-|-|CS2680","date_only|-|-|CS2680"],"input":"study group at lunch period","ref":"date_only|-|-|CS2680"}
+{"samples":["date_only|2026-12-11|-|Personal","date_only|2026-12-11|-|Personal"],"ref":"date_only|2026-12-11|-|Personal","input":"bday party for dev next fri"}
+{"ref":"date_only|2026-12-10|-|Personal","samples":["date_only|2026-12-10|-|Personal","date_only|2026-12-10|-|Personal"],"input":"bio project due dec 10 remind me 2 days b4"}
+{"input":"eye doc thurs 4pm remind me 1 hr b4","samples":["timed|2026-12-03|16:00|Personal","timed|2026-12-03|16:00|Personal"],"ref":"timed|2026-12-03|16:00|Personal"}
+{"samples":["timed|2026-12-01|16:00|Personal","timed|2026-12-01|16:00|CS2680"],"input":"group project mtg tues 4pm for 90 min","ref":"timed|2026-12-01|16:00|CS2680"}
+{"input":"swim meet sat 9am will take like 3 hrs","ref":"timed|2026-12-05|09:00|Personal","samples":["timed|2026-12-05|09:00|Personal","timed|2026-12-05|09:00|Personal"]}
+{"ref":"date_only|2026-12-12|-|Personal","samples":["date_only|2026-12-12|-|Personal","date_only|2026-12-12|-|CS2680"],"input":"sat is on dec 12 not 5"}
+{"ref":"date_only|2026-12-18|-|Personal","input":"break starts dec 18","samples":["date_only|2026-12-18|-|Personal","date_only|2026-12-18|-|Personal"]}
+{"input":"finals wk starts dec 14","samples":["date_only|2026-12-14|-|CS2680"],"ref":"date_only|2026-12-14|-|Personal"}
+{"ref":"date_only|2026-12-05|-|Personal","samples":["date_only|2026-12-05|-|Personal"],"input":"homecoming (dec 5) dress"}
+{"ref":"date_only|2026-11-30|-|Personal","samples":["date_only|2026-11-30|-|Personal","date_only|2026-11-30|-|Personal"],"input":"my bday is tmr fr"}
+{"samples":["date_only|-|-|Personal","date_only|-|-|Personal"],"ref":"date_only|-|-|Personal","input":"call grandma rn"}

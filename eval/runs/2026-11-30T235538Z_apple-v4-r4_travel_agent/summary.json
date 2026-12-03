@@ -1,0 +1,63 @@
+{
+  "askPrecision" : 0.5,
+  "askRecall" : 0.6,
+  "byStratum" : {
+    "ambiguous_phrase" : [
+      2,
+      4
+    ],
+    "date_only" : [
+      7,
+      7
+    ],
+    "explicit" : [
+      16,
+      19
+    ],
+    "explicit_reminder" : [
+      0,
+      2
+    ],
+    "messy" : [
+      2,
+      6
+    ],
+    "missing_date" : [
+      2,
+      4
+    ],
+    "ongoing" : [
+      6,
+      8
+    ],
+    "relative_day" : [
+      7,
+      8
+    ],
+    "weekday" : [
+      2,
+      2
+    ]
+  },
+  "categoryAccuracy" : 0.8666666666666667,
+  "costPerItemUSD" : 0,
+  "dateAccuracy" : 0.7833333333333333,
+  "errors" : 2,
+  "escalationRate" : 0,
+  "finalAccuracy" : 0.7333333333333333,
+  "finalCI95" : [
+    0.6099104639810864,
+    0.8286750351292115
+  ],
+  "kindAccuracy" : 0.8333333333333334,
+  "label" : "apple-v4-r4_travel_agent",
+  "latencyP50" : 1.9846830368041992,
+  "latencyP95" : 2.1495139598846436,
+  "n" : 60,
+  "questionsPerItem" : 0.2,
+  "silentErrorRate" : 0.05,
+  "strictAccuracy" : 0.7166666666666667,
+  "timeAccuracy" : 0.85,
+  "totalCostUSD" : 0,
+  "unnecessaryAskRate" : 0.12
+}

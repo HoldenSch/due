@@ -1,0 +1,60 @@
+{"ref":"timed|2026-12-10|15:30|Personal","samples":["timed|2026-12-10|15:30|Recruiting","timed|2026-12-10|15:30|Personal"],"input":"conferences thurs dec 10 3:30-7:30"}
+{"samples":["timed|2026-12-14|16:15|Personal","timed|2026-12-14|16:15|Personal"],"input":"dentist for the kids dec 14 at 4:15pm","ref":"timed|2026-12-14|16:15|Personal"}
+{"samples":["timed|2026-12-16|15:00|Personal","timed|2026-12-16|15:00|CS2680"],"ref":"timed|2026-12-16|15:00|Personal","input":"report card grades due to office dec 16 by 3pm"}
+{"input":"holiday concert 12\/17 6:30pm","ref":"timed|2026-12-17|18:30|Personal","samples":["timed|2026-12-17|18:30|Personal","timed|2026-12-17|18:30|Personal"]}
+{"ref":"date_only|2027-01-22|-|Personal","samples":["date_only|2027-01-22|-|Personal","date_only|2027-01-22|-|Personal"],"input":"field trip to science museum jan 22"}
+{"ref":"date_only|2026-12-18|-|Personal","samples":["date_only|2026-12-18|-|Personal","date_only|2026-12-18|-|Personal"],"input":"last day before break dec 18"}
+{"input":"2nd semester starts jan 19","samples":["date_only|2027-01-19|-|CS2680","date_only|2027-01-19|-|Personal"],"ref":"date_only|2027-01-19|-|Personal"}
+{"ref":"timed|2026-12-03|09:20|Personal","samples":["timed|2026-12-03|09:20|Personal","timed|2026-12-03|09:20|Personal"],"input":"pediatrician appt for maya dec 3 at 9:20am"}
+{"samples":["timed|2026-12-12|13:00|Personal","timed|2026-12-12|13:00|Personal"],"ref":"timed|2026-12-12|13:00|Personal","input":"basketball game vs lincoln dec 12 1pm"}
+{"ref":"timed|2027-01-07|19:00|Personal","samples":["timed|2027-01-07|19:00|Personal","timed|2027-01-07|19:00|Personal"],"input":"parent night jan 7 7pm"}
+{"ref":"timed|2026-12-08|18:00|Personal","samples":["timed|2026-12-08|18:00|Personal","timed|2026-12-08|18:00|Personal"],"input":"pta meeting dec 8 6pm in the library"}
+{"ref":"timed|2026-12-09|12:00|Personal","input":"dept lunch dec 9 at noon","samples":["timed|2026-12-09|12:00|Personal","timed|2026-12-09|12:00|Personal"]}
+{"input":"staff mtg every mon 7:45am","samples":["timed|2026-11-30|07:45|Personal","timed|2026-11-30|07:45|Personal"],"ref":"timed|2026-11-30|07:45|Personal"}
+{"samples":["timed|2026-12-01|15:45|Personal","timed|2026-12-01|15:45|Personal"],"input":"practice tues\/thurs 3:45-5:15","ref":"timed|2026-12-01|15:45|Personal"}
+{"input":"grade essays sat 9-12","ref":"timed|2026-12-05|09:00|CS2680","samples":["timed|2026-12-05|09:00|CS2680","timed|2026-12-05|09:00|CS2680"]}
+{"input":"book club fri 6pm","ref":"timed|2026-12-04|18:00|Personal","samples":["timed|2026-12-04|18:00|Personal","timed|2026-12-04|18:00|Personal"]}
+{"input":"parent teacher night wed 7pm","ref":"timed|2026-12-02|19:00|Personal","samples":["timed|2026-12-02|19:00|Personal","timed|2026-12-02|19:00|Personal"]}
+{"input":"sub plans to office by thurs noon","ref":"timed|2026-12-03|12:00|Personal","samples":["timed|2026-12-03|12:00|Personal","timed|2026-12-03|12:00|Personal"]}
+{"ref":"timed|2026-11-29|18:00|Personal","samples":["timed|2026-11-29|18:00|Personal","timed|2026-11-29|18:00|Personal"],"input":"pick up cupcakes tonight 6pm"}
+{"ref":"date_only|2026-11-30|-|Personal","samples":["date_only|2026-11-30|-|Personal","date_only|2026-11-30|-|Personal"],"input":"call pediatrician tmrw"}
+{"input":"email parents about field trip forms in 3 days","samples":["date_only|2026-12-02|-|Personal","date_only|2026-12-02|-|Personal"],"ref":"date_only|2026-12-02|-|Personal"}
+{"samples":["date_only|2026-12-13|-|Personal","date_only|2026-12-13|-|Personal"],"input":"submit supply order in 2 wks","ref":"date_only|2026-12-13|-|Personal"}
+{"samples":["timed|2026-11-30|07:30|Personal","timed|2026-11-30|07:30|Personal"],"ref":"timed|2026-11-30|07:30|Personal","input":"copy worksheets tmrw 7:30am"}
+{"input":"oil change day after tmrw 8am","ref":"timed|2026-12-01|08:00|Personal","samples":["timed|2026-12-01|08:00|Personal","timed|2026-12-01|08:00|Personal"]}
+{"input":"lesson plans due fri","samples":["date_only|2026-12-04|-|Personal","date_only|2026-12-04|-|Personal"],"ref":"date_only|2026-12-04|-|CS2680"}
+{"input":"progress reports due mon dec 7","ref":"date_only|2026-12-07|-|CS2680","samples":["date_only|2026-12-07|-|CS2680","date_only|2026-12-07|-|Personal"]}
+{"ref":"date_only|2026-12-01|-|Personal","samples":["date_only|2026-12-01|-|Personal","date_only|2026-12-01|-|Personal"],"input":"rent due the 1st"}
+{"input":"taxes - gather w2s by jan 25","ref":"date_only|2027-01-25|-|Personal","samples":["date_only|2027-01-25|-|Personal","date_only|2027-01-25|-|Personal"]}
+{"ref":"date_only|2026-12-04|-|Personal","input":"permission slips back by the 4th","samples":["date_only|2026-12-04|-|Personal","date_only|2026-12-04|-|Personal"]}
+{"samples":["date_only|2026-12-09|-|Personal","date_only|2026-12-09|-|Personal"],"ref":"date_only|2026-12-09|-|Personal","input":"order classroom supplies by the 9th"}
+{"input":"car registration expires dec 31","ref":"date_only|2026-12-31|-|Personal","samples":["date_only|2026-12-31|-|Personal","date_only|2026-12-31|-|Personal"]}
+{"samples":["date_only|2026-12-03|-|Personal","date_only|2026-12-03|-|Personal"],"input":"lunch duty swap w\/ mr k on thurs","ref":"date_only|2026-12-03|-|Personal"}
+{"ref":"ongoing|-|-|Personal","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"input":"ideas for the science fair"}
+{"samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"input":"ask principal about sub coverage","ref":"ongoing|-|-|Personal"}
+{"samples":["ongoing|-|-|Personal","ongoing|-|-|CS2680"],"ref":"ongoing|-|-|Personal","input":"new seating chart idea: groups of 4 by reading level"}
+{"samples":["ongoing|-|-|Personal","ongoing|-|-|CS2680"],"input":"look into growth mindset books for the class library","ref":"ongoing|-|-|CS2680"}
+{"ref":"ongoing|-|-|Personal","input":"remember to thank mrs alvarez for covering my duty","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"]}
+{"input":"field trip packing list: first aid kit, clipboards, name tags","samples":["ongoing|-|-|Personal","ongoing|-|-|CS2680"],"ref":"ongoing|-|-|Personal"}
+{"input":"check district site for asst principal openings","ref":"ongoing|-|-|Recruiting","samples":["ongoing|-|-|Recruiting","ongoing|-|-|Recruiting"]}
+{"ref":"ongoing|-|-|Personal","samples":["ongoing|-|-|CS2680","ongoing|-|-|Personal"],"input":"maya's science project topic?"}
+{"input":"field trip forms due next fri","samples":["date_only|2026-12-11|-|Personal","date_only|2026-12-11|-|Personal"],"ref":"date_only|2026-12-11|-|Personal"}
+{"ref":"timed|2026-12-03|15:30|Personal","samples":["timed|2026-12-03|15:30|Personal","timed|2026-12-03|15:30|Personal"],"input":"team mtg thursday after school"}
+{"ref":"timed|2026-11-29|14:00|Personal","input":"mia's recital sun 2pm","samples":["timed|2026-11-29|14:00|Personal","timed|2026-11-29|14:00|Personal"]}
+{"input":"grade quizzes this weekend","ref":"date_only|2026-12-05|-|CS2680","samples":["date_only|2026-12-05|-|CS2680","date_only|2026-12-05|-|CS2680"]}
+{"ref":"date_only|2026-11-30|-|Personal","samples":["date_only|2026-11-30|-|Personal","date_only|2026-11-30|-|Personal"],"input":"dept budget due end of the month"}
+{"input":"finish report card comments by 9pm","ref":"timed|-|21:00|Personal","samples":["timed|-|21:00|Personal","timed|-|21:00|Personal"]}
+{"input":"parent call first period","samples":["date_only|-|-|Personal","date_only|-|-|Personal"],"ref":"date_only|-|-|Personal"}
+{"input":"meet w\/ coach next week","ref":"date_only|2026-12-07|-|Personal","samples":["date_only|2026-12-07|-|Personal","date_only|2026-12-07|-|Personal"]}
+{"samples":["date_only|2027-01-31|-|Personal","date_only|2027-01-31|-|Personal"],"ref":"date_only|2027-01-31|-|Personal","input":"pay property tax jan 31, remind me a week before"}
+{"ref":"timed|2026-12-07|09:00|Personal","samples":["timed|2026-12-07|09:00|Recruiting","timed|2026-12-07|09:00|Personal"],"input":"conference signup opens dec 7 9am, remind me 15 min before"}
+{"samples":["timed|2026-12-17|08:15|Personal","timed|2026-12-17|08:15|Personal"],"ref":"timed|2026-12-17|08:15|Personal","input":"my doctor visit dec 17 8:15am, remind me the night before"}
+{"input":"field trip bus leaves jan 22 7:30am, remind me 1 hr before and the day before","samples":["timed|2027-01-22|07:30|Personal","timed|2027-01-22|07:30|Personal"],"ref":"timed|2027-01-22|07:30|Personal"}
+{"input":"mia's bday party sat dec 12 2pm remind me 2 hrs before","samples":["timed|2026-12-12|14:00|Personal","timed|2026-12-12|14:00|Personal"],"ref":"timed|2026-12-12|14:00|Personal"}
+{"samples":["timed|2027-01-06|16:00|Personal","timed|2027-01-06|16:00|Personal"],"ref":"timed|2027-01-06|16:00|Personal","input":"parent call jan 6 4pm for 20 min, ping me 10 min before"}
+{"ref":"date_only|2026-12-21|-|Personal","samples":["date_only|2026-12-21|-|Personal","date_only|2026-12-21|-|Personal"],"input":"dec 21-jan 3 winter break"}
+{"ref":"date_only|2027-01-04|-|CS2680","input":"jan 4-8 testing window","samples":["date_only|2027-01-04|-|CS2680","date_only|2027-01-04|-|Personal"]}
+{"samples":["date_only|2027-01-11|-|Personal","date_only|2027-01-11|-|CS2680"],"ref":"date_only|2027-01-11|-|CS2680","input":"midterms wk of jan 11"}
+{"input":"bake sale fri, feild day may 14","samples":["date_only|2026-12-04|-|Personal","date_only|2026-12-04|-|Personal"],"ref":"date_only|2026-12-04|-|Personal"}
+{"samples":["date_only|2027-03-05|-|Personal","date_only|2027-03-05|-|Personal"],"input":"state science fair mar 5-6 at the convention ctr","ref":"date_only|2027-03-05|-|Personal"}
+{"input":"grade essays sat 9-12 then soccer game 2pm","ref":"timed|2026-12-05|09:00|CS2680","samples":["timed|2026-12-05|14:00|CS2680","timed|2026-12-05|09:00|Personal"]}

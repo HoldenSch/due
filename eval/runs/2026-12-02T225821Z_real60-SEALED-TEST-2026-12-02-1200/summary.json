@@ -1,0 +1,31 @@
+{
+  "byStratum" : {
+    "test" : [
+      19,
+      21
+    ]
+  },
+  "categoryAccuracy" : 0.9047619047619048,
+  "costPerItemUSD" : 8.959733333333334e-05,
+  "dateAccuracy" : 1,
+  "errors" : 0,
+  "escalationRate" : 0.047619047619047616,
+  "finalAccuracy" : 0.9047619047619048,
+  "finalCI95" : [
+    0.7108541613925933,
+    0.9734817912030528
+  ],
+  "kindAccuracy" : 1,
+  "label" : "real60-SEALED-TEST-2026-12-02-1200",
+  "latencyP50" : 0.6940650939941406,
+  "latencyP95" : 1.053406000137329,
+  "n" : 21,
+  "questionsPerItem" : 0,
+  "repeatAccuracy" : 1,
+  "silentErrorRate" : 0,
+  "strictAccuracy" : 0.9047619047619048,
+  "timeAccuracy" : 1,
+  "titleAccuracy" : 1,
+  "totalCostUSD" : 0.0018815440000000002,
+  "unnecessaryAskRate" : 0
+}

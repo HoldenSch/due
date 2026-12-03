@@ -1,0 +1,37 @@
+{
+  "askPrecision" : 1,
+  "askRecall" : 1,
+  "byStratum" : {
+    "explicit" : [
+      20,
+      35
+    ],
+    "recurring" : [
+      34,
+      45
+    ]
+  },
+  "categoryAccuracy" : 0.95,
+  "costPerItemUSD" : 4.50681e-05,
+  "dateAccuracy" : 0.9625,
+  "errors" : 0,
+  "escalationRate" : 0.0125,
+  "finalAccuracy" : 0.675,
+  "finalCI95" : [
+    0.5664032172496735,
+    0.7675598750577254
+  ],
+  "kindAccuracy" : 0.9375,
+  "label" : "rep3-s1_recurrence_agent",
+  "latencyP50" : 0.5224859714508057,
+  "latencyP95" : 0.6526980400085449,
+  "n" : 80,
+  "questionsPerItem" : 0.0375,
+  "repeatAccuracy" : 0.9375,
+  "silentErrorRate" : 0,
+  "strictAccuracy" : 0.675,
+  "timeAccuracy" : 0.975,
+  "titleAccuracy" : 0.825,
+  "totalCostUSD" : 0.0036054480000000002,
+  "unnecessaryAskRate" : 0
+}

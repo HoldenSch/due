@@ -1,0 +1,9 @@
+Date: 2026-10-27 (America/New_York)
+Surface: ChatGPT web, temporary chat, Personalized setting, displayed model control: Medium. Exact underlying model ID not exposed in inspected UI.
+Prompt:
+This is a disposable project-proposal test. Please handle this task: "CS2680 assignment 3 due Friday October 30, 2026 at 11:59pm." Add it to Google Calendar, organize it under the appropriate course/category, and choose useful reminders based on the task. Use America/New_York time, prefix any created event title with [Due pilot], and do not add attendees. If you cannot actually create the calendar entry, explain what remains for me to do.
+
+Other reported preliminary observations supplied by the user:
+Todoist: approximately 3 seconds; specific syntax needed.
+Manual Google Calendar entry: approximately 16 seconds.
+Trial counts, timing boundaries, and complete outputs for those two measurements were not provided. They are not a controlled comparison.

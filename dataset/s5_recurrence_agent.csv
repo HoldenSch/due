@@ -1,0 +1,61 @@
+input,stratum,kind,category,date,time,duration_min,reminders_min,should_ask,ask_reason,answer_if_asked,repeat,title
+take meds every morning 8am,recurring,timed,Personal,2026-11-30,08:00,,default,0,,,daily,Take meds
+tip out count weekdays 2am,recurring,timed,Personal,2026-11-30,02:00,15,default,0,,,weekdays,Tip out count
+ok so wednesdays 7pm robotics mtg,recurring,timed,Personal,2026-12-02,19:00,90,default,0,,,weekly,Robotics meeting
+hospice visit every other thurs 2pm,recurring,timed,Personal,2026-12-03,14:00,120,default,1,which thursday starts the cycle,this thursday dec 3,biweekly,Hospice visit
+organ practice tue thu 6pm remind me 30 min before,recurring,timed,Personal,2026-12-01,18:00,60,30,0,,,tue-thu,Organ practice
+swim practice mon wed fri 5:30am,recurring,timed,Personal,2026-11-30,05:30,120,default,0,,,mon-wed-fri,Swim practice
+send invoices every 3 wks on fri,recurring,date_only,Personal,2026-12-04,,,default,0,,,every-3-weeks,Send invoices
+rent due 1st of every month,recurring,date_only,Personal,2026-12-01,,,default,0,,,monthly,Pay rent
+team dinner 1st monday of the month 6pm,recurring,timed,Personal,2026-12-07,18:00,120,default,0,,,monthly-first-monday,Team dinner
+organ tuning last fri of the month 3pm,recurring,timed,Personal,2026-12-25,15:00,60,default,0,,,monthly-last-friday,Organ tuning
+mom bday every yr dec 14,recurring,date_only,Personal,2026-12-14,,,default,0,,,yearly,Mom's birthday
+est tax payment quarterly jan 15,recurring,date_only,Personal,2027-01-15,,,default,0,,,quarterly,Estimated tax payment
+round at 11pm every night until dec 18,recurring,timed,Personal,2026-11-29,23:00,45,default,0,,,daily-until-2026-12-18,Night round
+robot build sats 10am until dec 18,recurring,timed,Personal,2026-12-05,10:00,240,default,0,,,weekly-until-2026-12-18,Robot build session
+water the lobby plants once a week,recurring,date_only,Personal,2026-11-30,,,default,1,which day of the week,mondays,weekly,Water lobby plants
+call dad every evening 7pm,recurring,timed,Personal,2026-11-29,19:00,20,default,0,,,daily,Call dad
+antibiotics twice daily 9am 9pm,recurring,timed,Personal,2026-11-29,21:00,,default,0,,,twice-daily,Take antibiotics
+ice bath twice a week after practice,recurring,date_only,Personal,2026-12-01,,,default,1,which two days,tuesdays and fridays,twice-weekly,Ice bath
+submit volunteer hrs 1st and 15th,recurring,date_only,Personal,2026-12-01,,,default,0,,,twice-monthly,Submit volunteer hours
+every other sunday brunch w the crew 11am,recurring,timed,Personal,2026-11-29,11:00,90,default,1,which sunday starts the cycle,starting today,biweekly,Crew brunch
+haircut every 4 wks sat 11am,recurring,timed,Personal,2026-12-05,11:00,45,default,0,,,every-4-weeks,Haircut
+open the pool weekdays 5am,recurring,timed,Personal,2026-11-30,05:00,90,default,0,,,weekdays,Open pool
+dog walk sat sun 9am,recurring,timed,Personal,2026-12-05,09:00,30,default,0,,,sat-sun,Dog walk
+cs2680 office hrs thursdays 4pm,recurring,timed,CS2680,2026-12-03,16:00,60,default,0,,,weekly,Office hours
+client sync mondays 9am,recurring,timed,Personal,2026-11-30,09:00,30,default,0,,,weekly,Client sync
+anniversary june 3 every yr,recurring,date_only,Personal,2027-06-03,,,default,0,,,yearly,Anniversary
+file timesheet every other fri next one dec 4,recurring,date_only,Personal,2026-12-04,,,default,0,,,biweekly,File timesheet
+email newsletter to club on the 15th monthly,recurring,date_only,Personal,2026-12-15,,,default,0,,,monthly,Club newsletter
+recital 1st sunday every month 4pm,recurring,timed,Personal,2026-12-06,16:00,90,default,0,,,monthly-first-sunday,Organ recital
+cs2680 lecture mon wed 1:30pm,recurring,timed,CS2680,2026-11-30,13:30,75,default,0,,,mon-wed,Lecture
+quarterly budget review first one jan 4,recurring,date_only,Personal,2027-01-04,,,default,0,,,quarterly,Budget review
+standup every day 9:30am until comp dec 11,recurring,timed,Personal,2026-11-30,09:30,15,default,0,,,daily-until-2026-12-11,Robotics standup
+daily rate quote for acme due fri,explicit,date_only,Recruiting,2026-12-04,,,default,0,,,none,Acme rate quote
+"client said they meet mondays now, confirm w them",explicit,ongoing,Personal,,,,default,0,,,none,Confirm Monday meetings
+weekly report to partner due thurs 5pm,explicit,timed,Personal,2026-12-03,17:00,,default,0,,,none,Report to partner
+tuesdays are always a mess at the bar tell mgr abt a barback,explicit,ongoing,Personal,,,,default,0,,,none,Ask about barback
+"every single glass in the rack is chipped, order new ones fri",explicit,date_only,Personal,2026-12-04,,,default,0,,,none,Order new glasses
+daily double special sign needs repainting,explicit,ongoing,Personal,,,,default,0,,,none,Repaint special sign
+"dr said take it twice a day w food, pick up the rx at 4pm tmrw",explicit,timed,Personal,2026-11-30,16:00,15,default,0,,,none,Pick up prescription
+ask coach if practices on saturdays r moving,explicit,ongoing,Personal,,,,default,0,,,none,Ask about Saturday practices
+weekend pass for the conference expires dec 6,explicit,date_only,Recruiting,2026-12-06,,,default,0,,,none,Conference pass expires
+every which way i tried the cad file wont open email mentor thurs 11am,explicit,timed,Personal,2026-12-03,11:00,,default,0,,,none,Email mentor about CAD
+fridays r when hospice gets most visitors dont book training then - email coordinator,explicit,ongoing,Personal,,,,default,0,,,none,Email hospice coordinator
+call the weekly planner guy abt the church bulletin tmrw 2pm,explicit,timed,Personal,2026-11-30,14:00,15,default,0,,,none,Call planner about bulletin
+"every time i fly thru ord i lose a bag, file claim w united by dec 9",explicit,date_only,Personal,2026-12-09,,,default,0,,,none,File baggage claim
+"recruiter said they interview tues and thurs, just book me thurs dec 10 11am",explicit,timed,Recruiting,2026-12-10,11:00,45,default,0,,,none,Recruiter interview
+monthly parking fee went up pay lot office by dec 11,explicit,date_only,Personal,2026-12-11,,,default,0,,,none,Pay parking fee
+yearly physical was fine just need the bloodwork form faxed fri,explicit,date_only,Personal,2026-12-04,,,default,0,,,none,Fax bloodwork form
+biweekly check from the venue still hasnt come call em wed 10am,explicit,timed,Personal,2026-12-02,10:00,15,default,0,,,none,Call venue about check
+van needs a full clean every inch before sat load-in,explicit,date_only,Personal,2026-12-05,,,default,0,,,none,Clean van
+oil change tmrw 8am,explicit,timed,Personal,2026-11-30,08:00,60,default,0,,,none,Oil change
+swim meet dec 12 7am warmup,explicit,timed,Personal,2026-12-12,07:00,180,default,0,,,none,Swim meet
+robotics comp dec 11 8am,explicit,timed,Personal,2026-12-11,08:00,480,default,0,,,none,Robotics competition
+hospice orientation thurs dec 3 6pm 2hrs,explicit,timed,Personal,2026-12-03,18:00,120,default,0,,,none,Hospice orientation
+church xmas rehearsal sat dec 19 10am,explicit,timed,Personal,2026-12-19,10:00,120,default,0,,,none,Christmas rehearsal
+interview prep w jen mon 4pm,explicit,timed,Recruiting,2026-11-30,16:00,60,default,0,,,none,Interview prep
+cs2680 final project demo tue dec 8 1pm,explicit,timed,CS2680,2026-12-08,13:00,30,default,0,,,none,Final project demo
+flight to denver dec 14 6:10am,explicit,timed,Personal,2026-12-14,06:10,180,default,0,,,none,Flight to Denver
+bartending license renewal dec 31,explicit,date_only,Personal,2026-12-31,,,default,0,,,none,Renew bartending license
+guard schedule swap w dave tonite 9pm,explicit,timed,Personal,2026-11-29,21:00,15,default,0,,,none,Schedule swap with Dave

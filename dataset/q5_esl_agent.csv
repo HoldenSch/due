@@ -1,0 +1,61 @@
+input,stratum,kind,category,date,time,duration_min,reminders_min,should_ask,ask_reason,answer_if_asked
+dentist on 5 december 4 in the afternoon,explicit,timed,Personal,2026-12-05,16:00,60,default,0,,
+twenty first of december flight to boston 7 in the morning,explicit,timed,Personal,2026-12-21,07:00,60,default,0,,
+10th of dec cs2680 office hour 3 afternoon,explicit,timed,CS2680,2026-12-10,15:00,60,default,0,,
+december 5th morning 10 haircut,explicit,timed,Personal,2026-12-05,10:00,60,default,0,,
+on 14 decmber 2pm final project demo cs2680,explicit,timed,CS2680,2026-12-14,14:00,60,default,0,,
+feburary 3 9 in the night call grandma,explicit,timed,Personal,2027-02-03,21:00,60,default,0,,
+recruiter call 9 december at 11 o clock in the morning,explicit,timed,Recruiting,2026-12-09,11:00,60,default,0,,
+"interview with stripe 10th of dec 1 afternoon, one and half hour",explicit,timed,Recruiting,2026-12-10,13:00,90,default,0,,
+dinner with roommates 12 dec at 7 evening,explicit,timed,Personal,2026-12-12,19:00,60,default,0,,
+new year eve party at 9 in the night,explicit,timed,Personal,2026-12-31,21:00,60,default,0,,
+christmas dinner 25 dec at 6 evening,explicit,timed,Personal,2026-12-25,18:00,60,default,0,,
+cs2680 final exam 15 december 9 am to 11 am,explicit,timed,CS2680,2026-12-15,09:00,120,default,0,,
+tomorrow 9 clock study group for cs2680,relative_day,timed,CS2680,2026-11-30,09:00,60,default,0,,
+monday 8 hours gym,relative_day,timed,Personal,2026-11-30,08:00,60,default,0,,
+the coming wednesday 4 afternoon career fair,relative_day,timed,Recruiting,2026-12-02,16:00,60,default,0,,
+this saturday afternoon around 3 o clock soccer with friends,relative_day,timed,Personal,2026-12-05,15:00,60,default,0,,
+tonight late 11 call mom,relative_day,timed,Personal,2026-11-29,23:00,60,default,0,,
+today evening 7 pick up package,relative_day,timed,Personal,2026-11-29,19:00,60,default,0,,
+next next week monday 10 morning cs2680 project check in,relative_day,timed,CS2680,2026-12-14,10:00,60,default,0,,
+tuesday at 6 evening resume workshop,weekday,timed,Recruiting,2026-12-01,18:00,60,default,0,,
+thrusday 3 afternoon cs2680 office hour,weekday,timed,CS2680,2026-12-03,15:00,60,default,0,,
+satarday 8 in the morning farmers market,weekday,timed,Personal,2026-12-05,08:00,60,default,0,,
+after two days 9 in the night call home,relative_day,timed,Personal,2026-12-01,21:00,60,default,0,,
+wensday 7 in the morning airport pickup,weekday,timed,Personal,2026-12-02,07:00,60,default,0,,
+midday walk with dog tomorrow,relative_day,timed,Personal,2026-11-30,12:00,60,default,0,,
+fryday 5 evening lab meeting for cs2680,weekday,timed,CS2680,2026-12-04,17:00,60,default,0,,
+tuition last day is 18 december,date_only,date_only,Personal,2026-12-18,,,default,0,,
+cs2680 assignment 4 submit on 8 dec,date_only,date_only,CS2680,2026-12-08,,,default,0,,
+before the end of the tomorrow submit lab report cs2680,date_only,date_only,CS2680,2026-11-30,,,default,0,,
+after two days submit scholarship form,date_only,date_only,Personal,2026-12-01,,,default,0,,
+within three days send thank you mail to recruiter,date_only,date_only,Recruiting,2026-12-02,,,default,0,,
+1 week later follow up with recruiter,date_only,date_only,Recruiting,2026-12-06,,,default,0,,
+alumni networking mixer second friday of december,date_only,date_only,Recruiting,2026-12-11,,,default,0,,
+renew passport before end of year,date_only,date_only,Personal,2026-12-31,,,default,0,,
+"since morning my laptop battery drain very fast, check it later",ongoing,ongoing,Personal,,,,,0,,
+idea: blog about how i learn english by coding,ongoing,ongoing,Personal,,,,,0,,
+"should ask professor to write me a letter, no hurry",ongoing,ongoing,Recruiting,,,,,0,,
+"cs2680 lecture slides week 11 are confusing, read again",ongoing,ongoing,CS2680,,,,,0,,
+"someday visit the science museum, many people say is nice",ongoing,ongoing,Personal,,,,,0,,
+"networking: message alumni who work in databricks, sometime",ongoing,ongoing,Recruiting,,,,,0,,
+after dinner call with cousin tomorrow,ambiguous_phrase,timed,Personal,2026-11-30,20:00,60,default,1,after dinner has no clock time,8pm
+early morning run on wensday,ambiguous_phrase,timed,Personal,2026-12-02,06:00,60,default,1,early morning no clock time,6am
+next to next friday dinner with host family 7 evening,ambiguous_phrase,timed,Personal,2026-12-18,19:00,60,default,1,next to next friday ambiguous (Dec 11 or Dec 18),Dec 18
+lunch time meeting with recruiter thrusday,ambiguous_phrase,timed,Recruiting,2026-12-03,12:30,60,default,1,lunch time no clock time,12:30
+weekend after next go hiking,ambiguous_phrase,timed,Personal,2026-12-12,09:00,60,default,1,which day and time of weekend after next,Saturday Dec 12 at 9am
+"half day friday, go outlet shopping",ambiguous_phrase,timed,Personal,2026-12-04,13:00,60,default,1,half day has no clock time,Friday Dec 4 at 1pm
+pay credit card last day of the month,ambiguous_phrase,date_only,Personal,2026-11-30,,,default,1,this month (Nov 30) or next month (Dec 31),Nov 30
+start new gym plan first week of january,ambiguous_phrase,date_only,Personal,2027-01-04,,,default,1,which day of first week,Monday Jan 4
+submit resume to career office before 5 clock,missing_date,timed,Recruiting,2026-12-04,17:00,,default,1,no date,Friday Dec 4
+cs2680 office hour sometime thursday,ambiguous_phrase,timed,CS2680,2026-12-03,16:00,60,default,1,no time of day,4pm
+"pay rent on 1 december, remind me 3 day before",explicit_reminder,date_only,Personal,2026-12-01,,,4320,0,,
+"call recruiter wensday 2 afternoon, remind me 1 hour before",explicit_reminder,timed,Recruiting,2026-12-02,14:00,60,60,0,,
+"dentist thrusday 10 in the morning for 30 min, remind me day before",explicit_reminder,timed,Personal,2026-12-03,10:00,30,1440,0,,
+"cs2680 project meeting fryday 4 pm, 2 hour, remind me 15 min and 1 day before",explicit_reminder,timed,CS2680,2026-12-04,16:00,120,15 1440,0,,
+bubble tea with the recruiter from amazon friday 5 evening,category_tricky,timed,Recruiting/Personal,2026-12-04,17:00,60,default,0,,
+buy new laptop for coding class before december 10,category_tricky,date_only,Personal/CS2680,2026-12-10,,,default,0,,
+resume photo shoot saturday 1 afternoon,category_tricky,timed,Recruiting/Personal,2026-12-05,13:00,60,default,0,,
+"read the agent harness paper my friend sent, maybe for cs2680 maybe for fun",category_tricky,ongoing,CS2680/Personal,,,,,0,,
+hackathon on 12 dec 9 morning,category_tricky,timed,Recruiting/Personal,2026-12-12,09:00,60,default,0,,
+mock interview with senior student tommorow 6 evening,category_tricky,timed,Recruiting,2026-11-30,18:00,60,default,0,,

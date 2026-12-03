@@ -1,0 +1,66 @@
+{
+  "askRecall" : 0,
+  "byStratum" : {
+    "ambiguous_phrase" : [
+      0,
+      5
+    ],
+    "date_only" : [
+      5,
+      8
+    ],
+    "explicit" : [
+      10,
+      12
+    ],
+    "explicit_reminder" : [
+      4,
+      6
+    ],
+    "messy" : [
+      0,
+      2
+    ],
+    "missing_date" : [
+      0,
+      3
+    ],
+    "ongoing" : [
+      5,
+      8
+    ],
+    "real_life" : [
+      0,
+      4
+    ],
+    "relative_day" : [
+      4,
+      6
+    ],
+    "weekday" : [
+      2,
+      6
+    ]
+  },
+  "categoryAccuracy" : 0.7166666666666667,
+  "costPerItemUSD" : 3.042693333333333e-05,
+  "dateAccuracy" : 0.75,
+  "errors" : 0,
+  "escalationRate" : 0,
+  "finalAccuracy" : 0.5,
+  "finalCI95" : [
+    0.37734812427246284,
+    0.6226518757275372
+  ],
+  "kindAccuracy" : 0.8833333333333333,
+  "label" : "direct-q3_teacher_agent",
+  "latencyP50" : 0.5122450590133667,
+  "latencyP95" : 0.600383996963501,
+  "n" : 60,
+  "questionsPerItem" : 0,
+  "silentErrorRate" : 0.13333333333333333,
+  "strictAccuracy" : 0.5,
+  "timeAccuracy" : 0.9166666666666666,
+  "totalCostUSD" : 0.0018256159999999997,
+  "unnecessaryAskRate" : 0
+}

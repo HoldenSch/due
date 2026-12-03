@@ -1,0 +1,59 @@
+{
+  "askPrecision" : 0.3333333333333333,
+  "askRecall" : 0.8333333333333334,
+  "byStratum" : {
+    "explicit" : [
+      5,
+      10
+    ],
+    "explicit_reminder" : [
+      1,
+      4
+    ],
+    "holiday" : [
+      1,
+      6
+    ],
+    "messy" : [
+      5,
+      8
+    ],
+    "missing_date" : [
+      2,
+      6
+    ],
+    "ongoing" : [
+      0,
+      10
+    ],
+    "range" : [
+      3,
+      4
+    ],
+    "weekday" : [
+      6,
+      12
+    ]
+  },
+  "categoryAccuracy" : 0.5333333333333333,
+  "costPerItemUSD" : 0,
+  "dateAccuracy" : 0.5,
+  "errors" : 0,
+  "escalationRate" : 0,
+  "finalAccuracy" : 0.38333333333333336,
+  "finalCI95" : [
+    0.2708808958488825,
+    0.5098263545959686
+  ],
+  "kindAccuracy" : 0.6166666666666667,
+  "label" : "holdout_claude-apple-short",
+  "latencyP50" : 1.4221000671386719,
+  "latencyP95" : 1.6668349504470825,
+  "n" : 60,
+  "questionsPerItem" : 0.5,
+  "silentErrorRate" : 0.03333333333333333,
+  "strictAccuracy" : 0.38333333333333336,
+  "timeAccuracy" : 0.5833333333333334,
+  "totalCostUSD" : 0,
+  "unnecessaryAskRate" : 0.4166666666666667
+}

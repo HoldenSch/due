@@ -1,0 +1,61 @@
+input,stratum,kind,category,date,time,duration_min,reminders_min,should_ask,ask_reason,answer_if_asked,repeat,title
+remind me every day at noon to take metformin,recurring,timed,Personal,2026-11-29,12:00,,default,0,,,daily,Take metformin
+bp pill 9am and 9pm every day,recurring,timed,Personal,2026-11-29,21:00,,default,0,,,twice-daily,Blood pressure pill
+every weekday 7:30am check in w dorm floor,recurring,timed,Personal,2026-11-30,07:30,,default,0,,,weekdays,Floor check-in
+RA duty every thurs night 9pm,recurring,timed,Personal,2026-12-03,21:00,180,default,0,,,weekly,RA duty
+staff mtg mondays 4pm,recurring,timed,Personal,2026-11-30,16:00,60,default,0,,,weekly,Staff meeting
+lab meeting tues and thurs 10am,recurring,timed,Personal,2026-12-01,10:00,60,default,0,,,tue-thu,Lab meeting
+cs2680 ta office hrs wed 3-4pm every week,recurring,timed,CS2680,2026-12-02,15:00,60,default,0,,,weekly,TA office hours
+gym mon wed fri 6am,recurring,timed,Personal,2026-11-30,06:00,60,default,0,,,mon-wed-fri,Gym
+walk the dog every morning,recurring,timed,Personal,2026-11-30,07:30,,default,1,no time given,7:30am,daily,Walk the dog
+bailey heartworm pill first of every month,recurring,date_only,Personal,2026-12-01,,,default,0,,,monthly,Bailey heartworm pill
+dog nail trim every 3 weeks starting sat,recurring,date_only,Personal,2026-12-05,,,default,0,,,every-3-weeks,Dog nail trim
+inventory count last friday of the month,recurring,date_only,Personal,2026-12-25,,,default,0,,,monthly-last-friday,Inventory count
+payroll due first monday of every month,recurring,date_only,Personal,2026-12-07,,,default,0,,,monthly-first-monday,Payroll due
+mom's bday every year dec 14,recurring,date_only,Personal,2026-12-14,,,default,0,,,yearly,Mom's birthday
+renew liquor license every year mar 3,recurring,date_only,Personal,2027-03-03,,,default,0,,,yearly,Renew liquor license
+quarterly estimated taxes jan 15,recurring,date_only,Personal,2027-01-15,,,default,0,,,quarterly,Estimated taxes
+investor update monthly on the 5th,recurring,date_only,Personal,2026-12-05,,,default,0,,,monthly,Investor update
+sprint retro every other fri 3pm,recurring,timed,Personal,2026-12-04,15:00,60,default,0,,,biweekly,Sprint retro
+journal club every other wed 5pm til dec 16,recurring,timed,Personal,2026-12-02,17:00,60,default,0,,,biweekly-until-2026-12-16,Journal club
+tell line cooks the specials everyday 3pm until dec 24,recurring,timed,Personal,2026-11-29,15:00,,default,0,,,daily-until-2026-12-24,Tell cooks specials
+water the plants every sunday evening,recurring,timed,Personal,2026-11-29,18:00,,default,1,evening has no clock time,6pm,weekly,Water the plants
+check walk-in temp twice a day,recurring,timed,Personal,2026-11-29,17:00,,default,1,no times given,9am and 5pm,twice-daily,Check walk-in temp
+call the grandkids once a week,recurring,timed,Personal,2026-11-29,17:00,,default,1,no day or time,sundays at 5pm,weekly,Call grandkids
+essays to grade every friday,recurring,date_only,Personal,2026-12-04,,,default,0,,,weekly,Grade essays
+parent emails every tue and thurs 7am,recurring,timed,Personal,2026-12-01,07:00,,default,0,,,tue-thu,Parent emails
+vitamin d each morning 8am,recurring,timed,Personal,2026-11-30,08:00,,default,0,,,daily,Take vitamin D
+turn in lab notebook weekly mondays by 5pm,recurring,timed,Personal,2026-11-30,17:00,,default,0,,,weekly,Turn in lab notebook
+order produce every tue + fri,recurring,date_only,Personal,2026-12-01,,,default,0,,,twice-weekly,Order produce
+pay rent 1st of each month thru may 1,recurring,date_only,Personal,2026-12-01,,,default,0,,,monthly-until-2027-05-01,Pay rent
+flea meds every 4 weeks starting dec 6,recurring,date_only,Personal,2026-12-06,,,default,0,,,every-4-weeks,Flea meds
+pi sync tuesdays 2pm until dec 15,recurring,timed,Personal,2026-12-01,14:00,30,default,0,,,weekly-until-2026-12-15,PI sync
+pay staff 1st and 15th,recurring,date_only,Personal,2026-12-01,,,default,0,,,twice-monthly,Pay staff
+daily specials menu needs to be printed by tmrw 2pm,explicit,timed,Personal,2026-11-30,14:00,,default,0,,,none,Print specials menu
+"nurse said weekly checkups are fine, appt thurs 2:30pm",explicit,timed,Personal,2026-12-03,14:30,30,default,0,,,none,Checkup appointment
+mondays are always slammed so prep sauces sun 6pm,explicit,timed,Personal,2026-11-29,18:00,,default,0,,,none,Prep sauces
+every single one of the forms is due friday,explicit,date_only,Personal,2026-12-04,,,default,0,,,none,Submit forms
+weekly report is due wed noon,explicit,timed,Personal,2026-12-02,12:00,,default,0,,,none,Weekly report
+"gran says she takes her pills every day, ask dr abt refill thurs",explicit,date_only,Personal,2026-12-03,,,default,0,,,none,Ask dr about refill
+tues and thurs are bad for me so move dentist to fri 11am,explicit,timed,Personal,2026-12-04,11:00,60,default,0,,,none,Dentist
+daily planner refill pickup at staples sat 1pm,explicit,timed,Personal,2026-12-05,13:00,,default,0,,,none,Pick up planner refill
+email prof re the monthly meeting time,explicit,ongoing,Personal,,,,default,0,,,none,Email prof about meeting
+buy a yearly pass for the dog park by dec 20,explicit,date_only,Personal,2026-12-20,,,default,0,,,none,Buy dog park pass
+"every other place on main st is closed mondays, book table for 4 sat 7pm",explicit,timed,Personal,2026-12-05,19:00,90,default,0,,,none,Dinner reservation
+ask the founders about quarterly goals on tmrw's 10am call,explicit,timed,Personal,2026-11-30,10:00,30,default,0,,,none,Founders call
+weekends are the only time i can so lab cleanup sat 10am,explicit,timed,Personal,2026-12-05,10:00,60,default,0,,,none,Lab cleanup
+"twice a day feels like too much, call vet about dosage tmrw",explicit,date_only,Personal,2026-11-30,,,default,0,,,none,Call vet about dosage
+fridays the pi wants a draft so send abstract by thu 5pm,explicit,timed,Personal,2026-12-03,17:00,,default,0,,,none,Send abstract to PI
+she said they hold mixers every month but next one is dec 10 6pm,explicit,timed,Recruiting,2026-12-10,18:00,120,default,0,,,none,Career mixer
+annual review packet due the 11th,explicit,date_only,Personal,2026-12-11,,,default,0,,,none,Annual review packet
+grade all the weekly quizzes by mon 9am,explicit,timed,Personal,2026-11-30,09:00,,default,0,,,none,Grade quizzes
+return library books tmrw,explicit,date_only,Personal,2026-11-30,,,default,0,,,none,Return library books
+lease signing sat dec 5 11am,explicit,timed,Personal,2026-12-05,11:00,60,default,0,,,none,Lease signing
+interview prep w career center wed 1pm,explicit,timed,Recruiting,2026-12-02,13:00,60,default,0,,,none,Interview prep
+cs2680 project proposal due dec 11,explicit,date_only,CS2680,2026-12-11,,,default,0,,,none,Project proposal
+vet appt for bailey thurs 9:30am,explicit,timed,Personal,2026-12-03,09:30,30,default,0,,,none,Bailey vet appointment
+order cake for gran's 80th by fri,explicit,date_only,Personal,2026-12-04,,,default,0,,,none,Order cake
+pitch deck to investors fri 2pm,explicit,timed,Personal,2026-12-04,14:00,60,default,0,,,none,Investor pitch
+defend thesis proposal dec 17 10am,explicit,timed,Personal,2026-12-17,10:00,60,default,0,,,none,Thesis proposal defense
+fix the walk in door sometime,explicit,ongoing,Personal,,,,default,0,,,none,Fix walk-in door
+new hire onboarding mon 9am,explicit,timed,Recruiting,2026-11-30,09:00,60,default,0,,,none,New hire onboarding

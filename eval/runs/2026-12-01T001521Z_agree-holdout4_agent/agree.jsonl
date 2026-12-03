@@ -1,0 +1,70 @@
+{"input":"HW6 due 12\/9 11:59PM ET","ref":"timed|2026-12-09|23:59|CS2680","samples":["timed|2026-12-09|23:59|CS2680","timed|2026-12-09|23:59|CS2680"]}
+{"samples":["timed|2026-12-01|23:59|CS2680","timed|2026-12-01|23:59|CS2680"],"input":"Assignment 'Pset 7' is due Tuesday, Dec 1 at 11:59 PM","ref":"timed|2026-12-01|23:59|CS2680"}
+{"samples":["timed|2026-12-03|13:30|Recruiting","timed|2026-12-03|13:30|Recruiting"],"input":"Your interview with Stripe is scheduled for Dec 3, 2026 at 1:30 PM EST. Please join 5 minutes early.","ref":"timed|2026-12-03|13:30|Recruiting"}
+{"samples":["timed|2026-12-04|17:00|Recruiting","timed|2026-12-04|17:00|Recruiting"],"input":"Info session: Jane Street | 12\/4 5-6pm | Science Center B","ref":"timed|2026-12-04|17:00|Recruiting"}
+{"samples":["timed|2026-12-02|18:00|CS2680","timed|2026-12-02|18:00|CS2680"],"input":"CS2680 section: Wed 12\/2 6:00 PM, Sever 113","ref":"timed|2026-12-02|18:00|CS2680"}
+{"input":"Gradescope: Project Milestone 2 closes Dec 7, 2026 at 11:59 PM EST","samples":["timed|2026-12-07|23:59|CS2680","timed|2026-12-07|23:59|CS2680"],"ref":"timed|2026-12-07|23:59|CS2680"}
+{"input":"Goldman Sachs superday - Mon Dec 14 9:00 AM","samples":["timed|2026-12-14|09:00|Recruiting","timed|2026-12-14|09:00|Recruiting"],"ref":"timed|2026-12-14|09:00|Recruiting"}
+{"input":"Dentist appt Dec 10 @ 8:15 a.m.","samples":["timed|2026-12-10|08:15|Personal","timed|2026-12-10|08:15|Personal"],"ref":"timed|2026-12-10|08:15|Personal"}
+{"input":"Flight UA 1423 BOS→SFO departs Dec 18, 6:05 a.m.","samples":["timed|2026-12-18|06:05|Personal","timed|2026-12-18|06:05|Personal"],"ref":"timed|2026-12-18|06:05|Personal"}
+{"ref":"timed|2026-12-11|17:00|Recruiting","samples":["timed|2026-12-11|17:00|Recruiting","timed|2026-12-11|17:00|Recruiting"],"input":"Rec letter from Prof. Lee due to Fidelity portal 12\/11 by 5pm"}
+{"input":"Reminder: Quiz 3 on Thursday Dec 3 in class (10:30 AM)","ref":"timed|2026-12-03|10:30|CS2680","samples":["timed|2026-12-03|10:30|CS2680","timed|2026-12-03|10:30|CS2680"]}
+{"ref":"timed|2026-12-08|18:00|CS2680","samples":["timed|2026-12-08|18:00|CS2680","timed|2026-12-08|18:00|CS2680"],"input":"CS2680 Lab 5 due 12\/8 at 6 PM"}
+{"input":"Zoom: Google SWE intern recruiter call Tue 12\/1 @ 3:15pm EST","ref":"timed|2026-12-01|15:15|Recruiting","samples":["timed|2026-12-01|15:15|Recruiting","timed|2026-12-01|15:15|Recruiting"]}
+{"samples":["timed|2026-12-10|17:00|CS2680","timed|2026-12-10|17:00|CS2680"],"input":"DON'T FORGET: PROJECT CHECKPOINT DUE 12\/10 5PM","ref":"timed|2026-12-10|17:00|CS2680"}
+{"input":"moving truck sat 12\/12 9a","ref":"timed|2026-12-12|09:00|Personal","samples":["timed|2026-12-12|09:00|Personal","timed|2026-12-12|09:00|Personal"]}
+{"ref":"timed|2026-12-03|14:30|CS2680","input":"Lecture 14 (Thurs 2:30-4:00, Pierce 301)","samples":["timed|2026-12-03|14:30|CS2680","timed|2026-12-03|14:30|CS2680"]}
+{"ref":"timed|2026-12-02|11:00|Recruiting","input":"Career Fair: Fall Engineering & Tech Fair, Wed Dec 2, 11am–3pm, Hynes","samples":["timed|2026-12-02|11:00|Recruiting","timed|2026-12-02|11:00|Recruiting"]}
+{"input":"Office hours w\/ TA Wed 12\/2 4:00-5:30pm Zoom","ref":"timed|2026-12-02|16:00|CS2680","samples":["timed|2026-12-02|16:00|CS2680","timed|2026-12-02|16:00|CS2680"]}
+{"ref":"timed|2026-12-04|19:00|CS2680","samples":["timed|2026-12-04|19:00|CS2680","timed|2026-12-04|19:00|CS2680"],"input":"CS2680 study group Fri 12\/4 7-9pm Lamont"}
+{"input":"Exam 3: Mon 12\/7 9:00-11:30 AM Sanders Theatre","ref":"timed|2026-12-07|09:00|CS2680","samples":["timed|2026-12-07|09:00|CS2680","timed|2026-12-07|09:00|CS2680"]}
+{"samples":["timed|2026-12-03|14:00|Recruiting","timed|2026-12-03|14:00|Recruiting"],"ref":"timed|2026-12-03|14:00|Recruiting","input":"Mock interview 2pm-3:30pm Thurs 12\/3 @ OCS"}
+{"samples":["timed|2026-12-02|15:00|Recruiting","timed|2026-12-02|15:00|Recruiting"],"ref":"timed|2026-12-02|15:00|Recruiting","input":"Coffee chat w\/ alum at BCG, Dec 2 3pm (30 min)"}
+{"ref":"timed|2026-12-02|10:00|Recruiting","input":"Resume review workshop, 12\/2, 10 to 11:30 a.m.","samples":["timed|2026-12-02|10:00|Recruiting","timed|2026-12-02|10:00|Recruiting"]}
+{"ref":"timed|2026-12-02|23:59|CS2680","samples":["timed|2026-12-02|23:59|CS2680","timed|2026-12-02|23:59|CS2680"],"input":"HW5 originally due Mon 11\/30, extended to Wed 12\/2 11:59 PM"}
+{"input":"Project demo moved from Fri 12\/4 to Tue 12\/8, 2:00 PM ET","ref":"timed|2026-12-08|14:00|CS2680","samples":["timed|2026-12-08|14:00|CS2680","timed|2026-12-08|14:00|CS2680"]}
+{"input":"Interview w\/ Citadel @ noon EST Thursday Dec 3","ref":"timed|2026-12-03|12:00|Recruiting","samples":["timed|2026-12-03|12:00|Recruiting","timed|2026-12-03|12:00|Recruiting"]}
+{"input":"Hackathon kickoff Fri 12\/4 8pm to Sat 12\/5 8am, Science Center","samples":["timed|2026-12-04|20:00|Personal","timed|2026-12-04|20:00|Personal"],"ref":"timed|2026-12-04|20:00|Personal"}
+{"samples":["timed|2026-12-01|22:00|CS2680","timed|2026-12-01|22:00|CS2680"],"input":"CS2680 all-nighter Tue 12\/1 10pm-2am","ref":"timed|2026-12-01|22:00|CS2680"}
+{"ref":"timed|2026-12-11|17:00|Personal","samples":["timed|2026-12-11|17:00|CS2680","timed|2026-12-11|17:00|CS2680"],"input":"Registrar: add\/drop deadline extended from Dec 4 to Dec 11, 5 PM ET"}
+{"samples":["timed|2026-12-04|12:00|Personal","timed|2026-12-04|12:00|Recruiting"],"ref":"timed|2026-12-04|12:00|Recruiting","input":"Offer response due Fri 12\/4 by 12 noon"}
+{"input":"reply to Stripe recruiter by EOD today","ref":"timed|2026-11-29|17:00|Recruiting","samples":["timed|2026-11-29|17:00|Recruiting","timed|2026-11-29|17:00|Recruiting"]}
+{"samples":["timed|2026-12-01|14:30|CS2680","timed|2026-12-01|14:30|CS2680"],"input":"Lecture 15 (Tues 2:30-4:00, Pierce 301)","ref":"timed|2026-12-01|14:30|CS2680"}
+{"ref":"timed|2026-12-03|23:59|CS2680","samples":["timed|2026-12-03|23:59|CS2680","timed|2026-12-03|23:59|CS2680"],"input":"hw 4 due thursday 11:59pm"}
+{"input":"tomorrow: return library books","samples":["date_only|2026-11-30|-|Personal","date_only|2026-11-30|-|Personal"],"ref":"date_only|2026-11-30|-|Personal"}
+{"samples":["timed|2026-11-30|14:30|Recruiting","timed|2026-11-30|14:30|Recruiting"],"ref":"timed|2026-11-30|14:30|Recruiting","input":"Call recruiter tomorrow at 2:30pm"}
+{"ref":"timed|2026-11-29|19:00|Personal","input":"dinner w\/ parents tonight 7","samples":["timed|2026-11-29|19:00|Personal","timed|2026-11-29|19:00|Personal"]}
+{"ref":"timed|2026-11-30|10:00|CS2680","input":"Slack: 'CS2680 group standup moved to Mon 10am'","samples":["timed|2026-11-30|10:00|CS2680","timed|2026-11-30|10:00|CS2680"]}
+{"samples":["date_only|2026-12-13|-|Personal","date_only|2026-12-13|-|Personal"],"ref":"date_only|2026-12-13|-|Personal","input":"Submit I-20 travel signature form in 2 weeks"}
+{"input":"send transcript to recruiter by Wednesday","ref":"date_only|2026-12-02|-|Recruiting","samples":["date_only|2026-12-02|-|Recruiting","date_only|2026-12-02|-|Recruiting"]}
+{"samples":["timed|2026-12-03|19:00|CS2680","timed|2026-12-03|19:00|CS2680"],"input":"CS2680 review session this Thursday at 7pm, Lamont B30","ref":"timed|2026-12-03|19:00|CS2680"}
+{"samples":["date_only|2026-12-03|-|Personal","date_only|2026-12-03|-|Personal"],"input":"• pick up dry cleaning thurs","ref":"date_only|2026-12-03|-|Personal"}
+{"input":"tmrw 9am shuttle to logan","samples":["timed|2026-11-30|09:00|Personal","timed|2026-11-30|09:00|Personal"],"ref":"timed|2026-11-30|09:00|Personal"}
+{"ref":"date_only|2026-12-03|-|CS2680","samples":["date_only|2026-12-03|-|CS2680","date_only|2026-12-03|-|CS2680"],"input":"Wk 14 reading: Ch. 9-10 (before Thurs lecture)"}
+{"ref":"date_only|2026-12-01|-|Personal","samples":["date_only|2026-12-01|-|Personal","date_only|2026-12-01|-|Personal"],"input":"Rent due 12\/1"}
+{"input":"Housing app for spring closes Dec 18","ref":"date_only|2026-12-18|-|Personal","samples":["date_only|2026-12-18|-|Personal","date_only|2026-12-18|-|Personal"]}
+{"input":"Canvas: Reading Response 11 is due Friday, Dec 4","samples":["date_only|2026-12-04|-|CS2680","date_only|2026-12-04|-|CS2680"],"ref":"date_only|2026-12-04|-|CS2680"}
+{"samples":["date_only|2026-12-06|-|Recruiting","date_only|2026-12-06|-|Recruiting"],"ref":"date_only|2026-12-06|-|Recruiting","input":"Handshake: Citadel Quant Research Summer 2027 application deadline Dec 6"}
+{"input":"CS2680 peer review due Wed","ref":"date_only|2026-12-02|-|CS2680","samples":["date_only|2026-12-02|-|CS2680","date_only|2026-12-02|-|CS2680"]}
+{"ref":"date_only|2026-12-14|-|CS2680","input":"CS2680 FINAL REPORT DUE DEC 14","samples":["date_only|2026-12-14|-|CS2680","date_only|2026-12-14|-|CS2680"]}
+{"input":"Meta University application closes 12\/9","ref":"date_only|2026-12-09|-|Recruiting","samples":["date_only|2026-12-09|-|Recruiting","date_only|2026-12-09|-|Recruiting"]}
+{"input":"Final project proposal due Fri Dec 11","ref":"date_only|2026-12-11|-|CS2680","samples":["date_only|2026-12-11|-|CS2680","date_only|2026-12-11|-|CS2680"]}
+{"samples":["date_only|-|-|CS2680","date_only|-|-|CS2680"],"input":"Reminder: bring laptop charger to section","ref":"ongoing|-|-|CS2680"}
+{"ref":"ongoing|-|-|CS2680","samples":["ongoing|-|-|CS2680","ongoing|-|-|CS2680"],"input":"ideas: ask about LLM-as-judge for final project"}
+{"input":"• update resume w\/ research project bullets","samples":["ongoing|-|-|Recruiting","ongoing|-|-|Recruiting"],"ref":"ongoing|-|-|Recruiting"}
+{"input":"FYI Harvard Sq farmers market has good apple cider donuts","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"ref":"ongoing|-|-|Personal"}
+{"ref":"ongoing|-|-|CS2680","input":"Tip from TF: read the vLLM paper before final","samples":["ongoing|-|-|CS2680","ongoing|-|-|CS2680"]}
+{"ref":"ongoing|-|-|Personal","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"input":"random: look for a winter coat on sale"}
+{"samples":["ongoing|-|-|Recruiting","ongoing|-|-|Recruiting"],"ref":"ongoing|-|-|Recruiting","input":"Keep LinkedIn profile updated"}
+{"input":"☐ buy fairy lights for dorm","ref":"ongoing|-|-|Personal","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"]}
+{"samples":["ongoing|-|-|CS2680","ongoing|-|-|CS2680"],"input":"Note from TF: bring student ID to exam","ref":"ongoing|-|-|CS2680"}
+{"input":"networking: ask Priya for intro to her manager","ref":"ongoing|-|-|Recruiting","samples":["ongoing|-|-|Recruiting","ongoing|-|-|Recruiting"]}
+{"ref":"timed|2026-12-05|16:00|Personal","samples":["timed|2026-12-05|16:00|Personal","timed|2026-12-05|16:00|Personal"],"input":"hey are we still on for sat? 4ish at lamont"}
+{"input":"recruiter call next monday at 11","ref":"timed|2026-12-07|11:00|Recruiting","samples":["timed|2026-12-07|11:00|Recruiting","timed|2026-12-07|11:00|Recruiting"]}
+{"input":"brunch w\/ leo sunday 11:30am","ref":"timed|2026-11-29|11:30|Personal","samples":["timed|2026-11-29|11:30|Personal","timed|2026-11-29|11:30|Personal"]}
+{"input":"TF: section at 5","ref":"timed|-|17:00|CS2680","samples":["timed|-|17:00|CS2680","timed|-|17:00|CS2680"]}
+{"samples":["date_only|2026-12-07|-|Recruiting","date_only|2026-12-07|-|Recruiting"],"ref":"date_only|2026-12-07|-|Recruiting","input":"Reminder: Fall Career Fair next week, bring resumes"}
+{"samples":["timed|-|23:59|CS2680","timed|-|23:59|CS2680"],"ref":"timed|-|23:59|CS2680","input":"Canvas: PS9 due at 11:59 PM - don't forget!!"}
+{"ref":"date_only|2026-12-11|-|CS2680","samples":["date_only|2026-12-11|-|CS2680","date_only|2026-12-11|-|CS2680"],"input":"phase 2 writeup due next Friday"}
+{"ref":"date_only|2026-12-04|-|Recruiting","input":"• email Prof Lee re: rec letter (by EOW)","samples":["date_only|2026-12-04|-|Recruiting","date_only|2026-12-04|-|Recruiting"]}
+{"ref":"timed|2026-12-04|17:00|CS2680","input":"Gradescope: Pset 6 due EOD Friday","samples":["timed|2026-12-04|17:00|CS2680","timed|2026-12-04|17:00|CS2680"]}

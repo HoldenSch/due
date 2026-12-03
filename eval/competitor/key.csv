@@ -1,0 +1,79 @@
+id,set,input,kind,category,date,time,duration_min,reminders_min,should_ask,answer_if_asked,repeat,stratum
+1,real,cs2680 midterm 12/14 at 9am in the science center. remind me 1 day before,timed,CS2680,2026-12-14,09:00,,1440,0,,,test
+2,real,cs2680 assignment 5 due at 11:59 next Tuesday,timed,CS2680,2026-12-08,23:59,,default,0,,,test
+3,real,science and cooking pset due monday at 11:59pm,timed,Personal/CS2680,2026-12-07,23:59,,default,0,,,test
+4,real,apply for jobs tmrw,date_only,Recruiting,2026-12-02,,,default,0,,,tune
+5,real,send out a reminder email for product lab tmrw morning when I wake up,timed,Personal/CS2680,2026-12-02,09:00,,default,0,,,tune
+6,real,go to the gym today at 3pm,timed,Personal,2026-12-01,15:00,,default,0,,,test
+7,real,Hit legs at the gym today at 3:30pm,timed,Personal,2026-12-01,15:30,,default,0,,,tune
+8,real,Call grandpa sometime tmrw,date_only,Personal,2026-12-02,,,default,0,,,tune
+9,real,respond to meowther tn,timed,Personal,2026-12-01,20:00,,default,0,,,tune
+10,real,get key to room for product lab meeting monday night at 9pm,timed,Personal/CS2680,2026-12-07,21:00,,default,0,,,tune
+11,real,lib ec essay due 12/4 at the end of the day,timed,Personal/CS2680,2026-12-04,23:59,,default,1,11:59pm,,test
+12,real,buy new soap on amazon,ongoing,Personal,,,,default,0,,,tune
+13,real,"interview with Google on 12/5. reminder me one week before, 1 hour, and 30 minutes before",date_only,Recruiting,2026-12-05,,,default,0,,,test
+14,real,"haircut tmrw. remind me 1 hour, and 30 minutes before it",date_only,Personal,2026-12-02,,,default,0,,,tune
+15,real,Fill out Google team questionnaire,ongoing,Recruiting,,,,default,0,,,tune
+16,real,BUTTER AND HOPE ORDER every tuesday at 11:55 am remind me,timed,Personal,2026-12-08,11:55,,default,0,,weekly,test
+17,real,find people for tonino res on 12/10. remind me 1 week and 1 day before.,date_only,Personal,2026-12-10,,,default,0,,,test
+18,real,cancel claude on Feb 29th next year,date_only,Personal,2027-02-28,,,default,1,feb 28,,tune
+19,synthetic,cs2680 section wed 12/2 at 6pm,timed,CS2680,2026-12-02,18:00,60,default,0,,,explicit
+20,synthetic,dinner at sweetgreen w/ roommates thursday 7:30pm,timed,Personal,2026-12-03,19:30,90,default,0,,,explicit
+21,synthetic,Final round w/ Ramp on 12/9 at 2:00pm EST,timed,Recruiting,2026-12-09,14:00,60,default,0,,,explicit
+22,synthetic,dentist appt 12/11 at 10am,timed,Personal,2026-12-11,10:00,60,default,0,,,explicit
+23,synthetic,cs2680 OH tomorrow 4-5pm,timed,CS2680,2026-12-02,16:00,60,default,0,,,explicit
+24,synthetic,club mtg friday 12/4 7pm @ the hive,timed,Personal,2026-12-04,19:00,60,default,0,,,explicit
+25,synthetic,get brunch w/ dad sun 12/6 at 11am,timed,Personal,2026-12-06,11:00,90,default,0,,,explicit
+26,synthetic,coffee chat w/ the mckinsey rec on 12/3 at 3:15pm,timed,Recruiting,2026-12-03,15:15,30,default,0,,,explicit
+27,synthetic,STAT 110 final exam 12/16 9AM sanders theatre,timed,Personal,2026-12-16,09:00,180,default,0,,,explicit
+28,synthetic,flight to jfk on 12/18 at 6:40am,timed,Personal,2026-12-18,06:40,120,default,0,,,explicit
+29,synthetic,team dinner for startup sat 12/5 at 8pm,timed,Personal,2026-12-05,20:00,120,default,0,,,explicit
+30,synthetic,cs2680 poster session dec 7 10am-12pm,timed,CS2680,2026-12-07,10:00,120,default,0,,,explicit
+31,synthetic,info session for bain tues 12/8 at 5:30pm,timed,Recruiting,2026-12-08,17:30,60,default,0,,,explicit
+32,synthetic,econ pset 9 due fri 12/4 11:59pm,timed,Personal,2026-12-04,23:59,,default,0,,,explicit
+33,synthetic,cs2680 final writeup due dec 11 11:59 PM,timed,CS2680,2026-12-11,23:59,,default,0,,,explicit
+34,synthetic,cs2680 final project demo 12/10 at 3pm. remind me 2 days before and 1 hour before,timed,CS2680,2026-12-10,15:00,30,2880 60,0,,,reminders
+35,synthetic,"recruiter call w/ citadel thurs at 11am, remind me 30 min before",timed,Recruiting,2026-12-03,11:00,30,30,0,,,reminders
+36,synthetic,pay rent 12/15 remind me 3 days before,date_only,Personal,2026-12-15,,,4320,0,,,reminders
+37,synthetic,email prof about rec letter by fri 12/4. remind me 1 day before,date_only,Recruiting/Personal,2026-12-04,,,1440,0,,,reminders
+38,synthetic,mom bday dinner 12/19 at 7pm. remind me 1 week before and 1 hr before,timed,Personal,2026-12-19,19:00,120,10080 60,0,,,reminders
+39,synthetic,submit summer internship app to jpm 12/6. remind me 1 day and 3 hours before,date_only,Recruiting,2026-12-06,,,1440 180,0,,,reminders
+40,synthetic,OH w/ prof tmrw 2pm reminder 15 min before,timed,CS2680,2026-12-02,14:00,30,15,0,,,reminders
+41,synthetic,"Return amazon package by 12/12, remind me the day before",date_only,Personal,2026-12-12,,,1440,0,,,reminders
+42,synthetic,tonino reservation 12/8 7pm for 6 ppl. remind me 1 day before and 2 hrs before,timed,Personal,2026-12-08,19:00,90,1440 120,0,,,reminders
+43,synthetic,coffee chat w/ alum 12/2 at 9:30am remind me 1 hour before and 10 min before,timed,Recruiting,2026-12-02,09:30,30,60 10,0,,,reminders
+44,synthetic,buy more oat milk,ongoing,Personal,,,,default,0,,,undated
+45,synthetic,look into cs2680 extra credit options,ongoing,CS2680,,,,default,0,,,undated
+46,synthetic,update resume w/ product lab stuff,ongoing,Recruiting,,,,default,0,,,undated
+47,synthetic,ask roommates about spring storage,ongoing,Personal,,,,default,0,,,undated
+48,synthetic,IDEAS for startup name,ongoing,Personal,,,,default,0,,,undated
+49,synthetic,learn how to use the debugger better for cs2680,ongoing,CS2680,,,,default,0,,,undated
+50,synthetic,get a new phone case,ongoing,Personal,,,,default,0,,,undated
+51,synthetic,linkedin msg ppl at stripe and ramp,ongoing,Recruiting,,,,default,0,,,undated
+52,synthetic,apply for ramp internship by 12/6,date_only,Recruiting,2026-12-06,,,default,0,,,dateonly
+53,synthetic,cs2680 pset 6 due friday,date_only,CS2680,2026-12-04,,,default,0,,,dateonly
+54,synthetic,write thank you notes to interviewers wed,date_only,Recruiting,2026-12-02,,,default,0,,,dateonly
+55,synthetic,gov paper due 12/8 end of day,date_only,Personal,2026-12-08,,,default,0,,,dateonly
+56,synthetic,renew mbta pass tmrw,date_only,Personal,2026-12-02,,,default,0,,,dateonly
+57,synthetic,submit cs2680 midterm regrade request by 12/10,date_only,CS2680,2026-12-10,,,default,0,,,dateonly
+58,synthetic,pay for formal tickets before 12/11,date_only,Personal,2026-12-11,,,default,0,,,dateonly
+59,synthetic,finish stat 110 hw on thurs,date_only,Personal,2026-12-03,,,default,0,,,dateonly
+60,synthetic,lift every mon wed fri at 7am,timed,Personal,2026-12-02,07:00,60,default,0,,,recurring
+61,synthetic,weekly planning every sunday 8pm,timed,Personal,2026-12-06,20:00,30,default,0,,,recurring
+62,synthetic,every other thurs product lab standup at 5pm,timed,Personal,2026-12-03,17:00,30,default,0,,,recurring
+63,synthetic,water the plants every saturday morning,date_only,Personal,2026-12-05,,,default,0,,,recurring
+64,synthetic,REMIND ME every tues at 12:30pm to submit the food order,timed,Personal,2026-12-08,12:30,15,default,0,,,recurring
+65,synthetic,call grandma sometime this weekend,date_only,Personal,2026-12-05,,,default,0,,,vague
+66,synthetic,text kai back tn,date_only,Personal,2026-12-01,,,default,0,,,vague
+67,synthetic,email prof chen tmrw morning,date_only,CS2680,2026-12-02,,,default,0,,,vague
+68,synthetic,go thru flashcards later today,date_only,Personal,2026-12-01,,,default,0,,,vague
+69,synthetic,pick up laundry after class tmrw,date_only,Personal,2026-12-02,,,default,0,,,vague
+70,synthetic,start on the writeup whenever i wake up tmrw,date_only,CS2680,2026-12-02,,,default,0,,,vague
+71,synthetic,call mom at 7,timed,Personal,2026-12-01,19:00,30,default,1,7pm tonight,,ask
+72,synthetic,lunch w/ sam on tuesday at noon,timed,Personal,2026-12-08,12:00,60,default,1,next tuesday 12/8,,ask
+73,synthetic,problem set due 11:59pm,timed,CS2680,2026-12-04,23:59,,default,1,friday 12/4,,ask
+74,synthetic,interview prep w/ career center next friday 3pm,timed,Recruiting,2026-12-11,15:00,60,default,1,12/11,,ask
+75,synthetic,cleaning at dr wu's on feb 29 2028 at 10am,timed,Personal,2028-02-29,10:00,60,default,0,,,edge
+76,synthetic,move out of dorm by end of semester,date_only,Personal,2026-12-20,,,default,1,12/20,,edge
+77,synthetic,career fair 11/30 at 2pm,timed,Recruiting,2027-11-30,14:00,60,default,0,,,edge
+78,synthetic,buy bday gift for maya and book flights home tmrw,date_only,Personal,2026-12-02,,,default,0,,,edge

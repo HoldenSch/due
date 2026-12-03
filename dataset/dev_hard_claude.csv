@@ -1,0 +1,38 @@
+input,stratum,kind,category,date,time,duration_min,reminders_min,should_ask,ask_reason,answer_if_asked
+buy christmas gifts by dec 23,holiday,date_only,Personal,2026-12-23,,,default,0,,
+flight on christmas eve 7pm,holiday,timed,Personal,2026-12-24,19:00,,default,0,,
+lunch with dad on christmas day,holiday,date_only,Personal,2026-12-25,,,default,0,,
+TF meeting this friday 2pm,weekday,timed,CS2680,2026-12-04,14:00,,default,0,,
+paper due fri the 11th,ordinal,date_only,CS2680,2026-12-11,,,default,0,,
+dentist appt on the 21st at 2pm,ordinal,timed,Personal,2026-12-21,14:00,,default,0,,
+pay credit card bill by the 15th,ordinal,date_only,Personal,2026-12-15,,,default,0,,
+return library book by the 5th,ordinal,date_only,Personal,2026-12-05,,,default,0,,
+dentist 9-10am wed,range,timed,Personal,2026-12-02,09:00,60,default,0,,
+office hours tues 3-4pm,range,timed,CS2680,2026-12-01,15:00,60,default,0,,
+poster session 9am to 1pm dec 7,range,timed,CS2680,2026-12-07,09:00,240,default,0,,
+call mom in 45 minutes,relative_time,timed,Personal,2026-11-29,11:27,,default,0,,
+tonight at 9 movie night,evening_hint,timed,Personal,2026-11-29,21:00,,default,0,,
+dinner at 6 tonight,evening_hint,timed,Personal,2026-11-29,18:00,,default,0,,
+morning standup tomorrow at 9,evening_hint,timed,CS2680/Personal/Recruiting,2026-11-30,09:00,,default,0,,
+lunch 12:30 thursday,evening_hint,timed,Personal,2026-12-03,12:30,,default,0,,
+submit a5 by midnight tonight,midnight,timed,CS2680,2026-11-29,23:59,,default,0,,
+hw due 12/10 11:59 pm,spacing,timed,CS2680,2026-12-10,23:59,,default,0,,
+wed @ 3pm tutoring,spacing,timed,CS2680/Personal,2026-12-02,15:00,,default,0,,
+birthday party for kim sat 7pm,explicit,timed,Personal,2026-12-05,19:00,,default,0,,
+register for classes jan 4 9am,explicit,timed,Personal/CS2680,2027-01-04,09:00,,default,0,,
+tmrw 8am flight,explicit,timed,Personal,2026-11-30,08:00,,default,0,,
+review pset solutions after class tmrw,explicit,date_only,CS2680,2026-11-30,,,default,0,,
+coffee w/ prof sat 10:30am,explicit,timed,Recruiting/CS2680,2026-12-05,10:30,,default,0,,
+tmrw 3pm cofee chat w/ jordan,messy,timed,Recruiting/Personal,2026-11-30,15:00,,default,0,,
+pset duee tuesday 11pm,messy,timed,CS2680,2026-12-01,23:00,,default,0,,
+ask dr chen about research position,ongoing,ongoing,Recruiting/CS2680,,,,default,0,,
+next monday dentist 11am,ambiguous,timed,Personal,2026-12-07,11:00,,default,1,next monday,dec 7
+turn in lab by next friday,ambiguous,date_only,CS2680,2026-12-11,,,default,1,next friday,dec 11
+interveiw w/ google next wed 1pm,ambiguous,timed,Recruiting,2026-12-09,13:00,,default,1,next wed,dec 9
+lab report due end of day friday,ambiguous,timed,CS2680,2026-12-04,23:59,,default,1,end of day,11:59pm
+finish draft by the end of the week,ambiguous,date_only,CS2680/Personal,2026-12-04,,,default,1,end of week,friday
+fix resume this weekend,ambiguous,date_only,Recruiting,2026-12-05,,,default,1,this weekend,saturday dec 5
+call recruiter at 4 tomorrow,ambiguous,timed,Recruiting,2026-11-30,16:00,,default,1,am or pm,4pm
+interview thurs 10,ambiguous,timed,Recruiting,2026-12-03,10:00,,default,1,am or pm,10am
+final project demo dec 7 at 9,ambiguous,timed,CS2680,2026-12-07,09:00,,default,1,am or pm,9am
+section on the 3rd at 4,ambiguous,timed,CS2680,2026-12-03,16:00,,default,1,am or pm,4pm

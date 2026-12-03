@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900"><defs><pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="white"/><line x1="0" y1="0" x2="0" y2="14" stroke="#111827" stroke-width="6"/></pattern></defs><rect width="100%" height="100%" fill="white"/><text x="80" y="60" font-size="40" text-anchor="start" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">What each part of the agent system is worth</text>
+<text x="80" y="100" font-size="24" text-anchor="start" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">Rows lost out of 1398 when one component is switched off (replay of saved model outputs)</text>
+<text x="544" y="177" font-size="24" text-anchor="end" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">Spoken numbers and times</text>
+<rect x="560" y="150" width="540.0" height="38" fill="#111827"/>
+<text x="1112.0" y="178" font-size="26" text-anchor="start" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">72</text>
+<text x="544" y="229" font-size="24" text-anchor="end" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">Guess AM or PM on common hours</text>
+<rect x="560" y="202" width="210.0" height="38" fill="#111827"/>
+<text x="782.0" y="230" font-size="26" text-anchor="start" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">28</text>
+<text x="544" y="281" font-size="24" text-anchor="end" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">Phone slang and spellings</text>
+<rect x="560" y="254" width="202.5" height="38" fill="#111827"/>
+<text x="774.5" y="282" font-size="26" text-anchor="start" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">27</text>
+<text x="544" y="333" font-size="24" text-anchor="end" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">Weekday and month typo repair</text>
+<rect x="560" y="306" width="112.5" height="38" fill="#111827"/>
+<text x="684.5" y="334" font-size="26" text-anchor="start" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">15</text>
+<text x="544" y="385" font-size="24" text-anchor="end" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">Glued-word and spacing repair</text>
+<rect x="560" y="358" width="112.5" height="38" fill="#111827"/>
+<text x="684.5" y="386" font-size="26" text-anchor="start" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">15</text>
+<text x="544" y="437" font-size="24" text-anchor="end" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">Fill a missing day or time from the sentence</text>
+<rect x="560" y="410" width="97.5" height="38" fill="#111827"/>
+<text x="669.5" y="438" font-size="26" text-anchor="start" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">13</text>
+<text x="544" y="489" font-size="24" text-anchor="end" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">Undated event is asked, not saved as a note</text>
+<rect x="560" y="462" width="37.5" height="38" fill="#111827"/>
+<text x="609.5" y="490" font-size="26" text-anchor="start" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">5</text>
+<text x="544" y="541" font-size="24" text-anchor="end" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">Copied-sentence guard</text>
+<rect x="560" y="514" width="30.0" height="38" fill="#111827"/>
+<text x="602.0" y="542" font-size="26" text-anchor="start" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">4</text>
+<text x="544" y="593" font-size="24" text-anchor="end" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">A specific hour beats "morning"</text>
+<rect x="560" y="566" width="15.0" height="38" fill="#111827"/>
+<text x="587.0" y="594" font-size="26" text-anchor="start" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">2</text>
+<text x="544" y="645" font-size="24" text-anchor="end" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">A copied phrase makes a note dated</text>
+<rect x="560" y="618" width="15.0" height="38" fill="#111827"/>
+<text x="587.0" y="646" font-size="26" text-anchor="start" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">2</text>
+<text x="544" y="697" font-size="24" text-anchor="end" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">Date and time resolved separately</text>
+<rect x="560" y="670" width="7.5" height="38" fill="#111827"/>
+<text x="579.5" y="698" font-size="26" text-anchor="start" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">1</text>
+<line x1="560" y1="140" x2="560" y2="716" stroke="#111827" stroke-width="3"/>
+<text x="150" y="800" font-size="22" text-anchor="start" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">7 other components lost no rows here: the saved outputs were captured after model-output cleanup,</text>
+<text x="150" y="830" font-size="22" text-anchor="start" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">and some guards only change duration (not scored in replay) or fire on rare phrasings. Sets were written by assistants.</text></svg>

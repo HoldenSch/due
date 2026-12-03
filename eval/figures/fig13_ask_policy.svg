@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900"><defs><pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="white"/><line x1="0" y1="0" x2="0" y2="14" stroke="#111827" stroke-width="6"/></pattern></defs><rect width="100%" height="100%" fill="white"/><text x="80" y="60" font-size="40" text-anchor="start" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">More questions, fewer silent errors</text>
+<text x="80" y="100" font-size="24" text-anchor="start" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">Out of 1,398 rows, one run per policy. Silent: saved wrong without asking.</text>
+<text x="454" y="222" font-size="26" text-anchor="end" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">Never ask</text>
+<text x="454" y="252" font-size="20" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">0.000 questions per item</text>
+<rect x="470" y="178" width="540.0" height="38" fill="#111827"/>
+<text x="1020.0" y="208" font-size="24" text-anchor="start" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">136 silent</text>
+<rect x="470" y="222" width="0.0" height="38" fill="#D1D5DB" stroke="#111827" stroke-width="3"/>
+<text x="480.0" y="252" font-size="24" text-anchor="start" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">0 unnecessary questions</text>
+<text x="454" y="372" font-size="26" text-anchor="end" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">Default</text>
+<text x="454" y="402" font-size="20" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">0.107 questions per item</text>
+<rect x="470" y="328" width="99.26470588235294" height="38" fill="#111827"/>
+<text x="579.2647058823529" y="358" font-size="24" text-anchor="start" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">25 silent</text>
+<rect x="470" y="372" width="39.70588235294118" height="38" fill="#D1D5DB" stroke="#111827" stroke-width="3"/>
+<text x="519.7058823529412" y="402" font-size="24" text-anchor="start" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">10 unnecessary questions</text>
+<text x="454" y="522" font-size="26" text-anchor="end" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">Also ask vague times</text>
+<text x="454" y="552" font-size="20" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">0.124 questions per item</text>
+<rect x="470" y="478" width="63.529411764705884" height="38" fill="#111827"/>
+<text x="543.5294117647059" y="508" font-size="24" text-anchor="start" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">16 silent</text>
+<rect x="470" y="522" width="75.44117647058823" height="38" fill="#D1D5DB" stroke="#111827" stroke-width="3"/>
+<text x="555.4411764705883" y="552" font-size="24" text-anchor="start" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">19 unnecessary questions</text>
+<text x="454" y="672" font-size="26" text-anchor="end" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">Ask about everything</text>
+<text x="454" y="702" font-size="20" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">0.170 questions per item</text>
+<rect x="470" y="628" width="47.64705882352941" height="38" fill="#111827"/>
+<text x="527.6470588235294" y="658" font-size="24" text-anchor="start" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">12 silent</text>
+<rect x="470" y="672" width="305.7352941176471" height="38" fill="#D1D5DB" stroke="#111827" stroke-width="3"/>
+<text x="785.7352941176471" y="702" font-size="24" text-anchor="start" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">77 unnecessary questions</text>
+<line x1="470" y1="150" x2="470" y2="730" stroke="#111827" stroke-width="3"/>
+<text x="150" y="800" font-size="22" text-anchor="start" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">Differences under about a point of accuracy are noise at one run each.</text>
+<text x="150" y="830" font-size="22" text-anchor="start" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">Asking about everything adds unnecessary questions without a matching gain in accuracy.</text></svg>

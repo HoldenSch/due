@@ -1,0 +1,2 @@
+input,stratum,kind,category,date,time,duration_min,reminders_min,should_ask,ask_reason,answer_if_asked,repeat,title
+remind me to get package in 20 mins,tune,timed,Personal,2026-12-02,14:20,,default,0,,,,

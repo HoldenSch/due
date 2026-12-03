@@ -1,0 +1,9 @@
+input,stratum,kind,category,date,time,duration_min,reminders_min,should_ask,ask_reason,answer_if_asked,repeat,title
+cs2680 midterm 12/14 at 9am in the science center. remind me 1 day before,test,timed,CS2680,2026-12-14,09:00,,1440,0,,,,CS2680 midterm
+cs2680 assignment 5 due at 11:59 next Tuesday,test,timed,CS2680,2026-12-08,23:59,,default,0,,,,
+science and cooking pset due monday at 11:59pm,test,timed,Personal/CS2680,2026-12-07,23:59,,default,0,,,,
+go to the gym today at 3pm,test,timed,Personal,2026-12-01,15:00,,default,0,,,,
+lib ec essay due 12/4 at the end of the day,test,timed,Personal/CS2680,2026-12-04,23:59,,default,0,,,,
+"interview with Google on 12/5. reminder me one week before, 1 hour, and 30 minutes before",test,date_only,Recruiting,2026-12-05,,,10080 60 30,0,,,,
+BUTTER AND HOPE ORDER every tuesday at 11:55 am remind me,test,timed,Personal,2026-12-08,11:55,,default,0,,,weekly,
+find people for tonino res on 12/10. remind me 1 week and 1 day before.,test,date_only,Personal,2026-12-10,,,10080 1440,0,,,,

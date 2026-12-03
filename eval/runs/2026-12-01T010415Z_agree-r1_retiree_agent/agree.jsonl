@@ -1,0 +1,60 @@
+{"samples":["timed|2026-12-08|10:30|Personal","timed|2026-12-08|10:30|Personal"],"ref":"timed|2026-12-08|10:30|Personal","input":"Dr. Patel, Tuesday the 8th at half past ten in the morning."}
+{"input":"Mammogram, Dec. 14, 8:45 a.m.","ref":"timed|2026-12-14|08:45|Personal","samples":["timed|2026-12-14|08:45|Personal","timed|2026-12-14|08:45|Personal"]}
+{"ref":"timed|2026-12-10|14:15|Personal","samples":["timed|2026-12-10|14:15|Personal","timed|2026-12-10|14:15|Personal"],"input":"Dentist appointment on December 10th at 2:15 p.m."}
+{"input":"Eye doctor at three o'clock on December 17th.","ref":"timed|2026-12-17|15:00|Personal","samples":["timed|2026-12-17|15:00|Personal","timed|2026-12-17|15:00|Personal"]}
+{"samples":["timed|2026-12-24|19:00|Personal","timed|2026-12-24|19:00|Personal"],"ref":"timed|2026-12-24|19:00|Personal","input":"Christmas Eve church service at seven o'clock in the evening, December 24th."}
+{"samples":["timed|2026-12-12|12:30|Personal","timed|2026-12-12|12:30|Personal"],"input":"Lunch with the Hendersons on Saturday, December 12th, at 12:30 p.m.","ref":"timed|2026-12-12|12:30|Personal"}
+{"ref":"timed|2026-12-03|09:15|Personal","samples":["timed|2026-12-03|09:15|Personal","timed|2026-12-03|09:15|Personal"],"input":"Flu shot at the pharmacy, Dec. 3, 9:15 a.m."}
+{"samples":["timed|2027-01-05|11:00|Personal","timed|2027-01-05|11:00|Personal"],"input":"Hair appointment January 5th at 11:00 a.m.","ref":"timed|2027-01-05|11:00|Personal"}
+{"samples":["date_only|2026-12-22|-|Personal","date_only|2026-12-22|-|Personal"],"input":"Grandchildren arrive December 22nd, leave the 27th.","ref":"date_only|2026-12-22|-|Personal"}
+{"input":"Annual physical with Dr. Nguyen on Wednesday, December 16, at 9 a.m.","ref":"timed|2026-12-16|09:00|Personal","samples":["timed|2026-12-16|09:00|Personal","timed|2026-12-16|09:00|Personal"]}
+{"input":"Christmas dinner at Susan's, December 25th, 4:00 p.m.","ref":"timed|2026-12-25|16:00|Personal","samples":["timed|2026-12-25|16:00|Personal","timed|2026-12-25|16:00|Personal"]}
+{"input":"Piano tuner is coming on December 9th between 1 and 3 p.m.","ref":"timed|2026-12-09|13:00|Personal","samples":["timed|2026-12-09|15:00|Personal","timed|2026-12-09|13:00|Personal"]}
+{"samples":["timed|2026-12-02|13:00|Personal","timed|2026-12-02|13:00|Personal"],"input":"Bridge club every Wednesday at 1:00 p.m.","ref":"timed|2026-12-02|13:00|Personal"}
+{"input":"Church choir practice Thursday evening at 7.","ref":"timed|2026-12-03|19:00|Personal","samples":["timed|2026-12-03|19:00|Personal","timed|2026-12-03|19:00|Personal"]}
+{"samples":["timed|2026-12-01|09:30|Personal","timed|2026-12-01|09:30|Personal"],"input":"Water aerobics Tues. at 9:30 a.m.","ref":"timed|2026-12-01|09:30|Personal"}
+{"input":"Senior center potluck Friday at noon.","samples":["timed|2026-12-04|12:00|Personal","timed|2026-12-04|12:00|Personal"],"ref":"timed|2026-12-04|12:00|Personal"}
+{"input":"Pick up prescription at the pharmacy on Friday afternoon.","samples":["timed|2026-12-04|15:00|Personal","timed|2026-12-04|15:00|Personal"],"ref":"timed|2026-12-04|15:00|Personal"}
+{"samples":["timed|2026-12-03|09:00|Personal","timed|2026-12-03|09:00|Personal"],"ref":"timed|2026-12-03|09:00|Personal","input":"Take car to the shop Thursday morning."}
+{"input":"Take blood pressure pills every morning at 8","ref":"timed|2026-11-30|08:00|Personal","samples":["timed|2026-11-30|08:00|Personal","timed|2026-11-30|08:00|Personal"]}
+{"input":"Call the plumber tomorrow morning.","samples":["timed|2026-11-30|09:00|Personal","timed|2026-11-30|09:00|Personal"],"ref":"timed|2026-11-30|09:00|Personal"}
+{"input":"Call Dr. Patel's office in two weeks.","ref":"date_only|2026-12-13|-|Personal","samples":["date_only|2026-12-13|-|Personal","date_only|2026-12-13|-|Personal"]}
+{"samples":["date_only|2026-12-01|-|Personal","date_only|2026-12-01|-|Personal"],"input":"Mail the Christmas cards the day after tomorrow.","ref":"date_only|2026-12-01|-|Personal"}
+{"ref":"timed|2026-11-29|18:00|Personal","samples":["timed|2026-11-29|18:00|Personal","timed|2026-11-29|18:00|Personal"],"input":"Take the casserole over to the neighbors tonight at 6."}
+{"ref":"timed|2026-11-30|08:30|Personal","input":"Walk with Margaret tomorrow at 8:30 a.m.","samples":["timed|2026-11-30|08:30|Personal","timed|2026-11-30|08:30|Personal"]}
+{"samples":["date_only|2026-12-15|-|Personal","date_only|2026-12-15|-|Personal"],"input":"Call Susan about Christmas dinner before the 15th.","ref":"date_only|2026-12-15|-|Personal"}
+{"input":"Medicare open enrollment ends December 7th.","ref":"date_only|2026-12-07|-|Personal","samples":["date_only|2026-12-07|-|Personal","date_only|2026-12-07|-|Personal"]}
+{"ref":"date_only|2026-12-10|-|Personal","samples":["date_only|2026-12-10|-|Personal","date_only|2026-12-10|-|Personal"],"input":"Property tax payment is due December 10th."}
+{"input":"Return the casserole dish to Mrs. Alvarez by Saturday.","ref":"date_only|2026-12-05|-|Personal","samples":["date_only|2026-12-05|-|Personal","date_only|2026-12-05|-|Personal"]}
+{"ref":"date_only|2026-12-12|-|Personal","input":"Christmas cards must be in the mail by the 12th.","samples":["date_only|2026-12-12|-|Personal","date_only|2026-12-12|-|Personal"]}
+{"ref":"date_only|2026-12-04|-|Personal","input":"Pay the oil delivery bill by Friday.","samples":["date_only|2026-12-04|-|Personal","date_only|2026-12-04|-|Personal"]}
+{"ref":"date_only|2026-12-09|-|Personal","samples":["date_only|2026-12-09|-|Personal","date_only|2026-12-09|-|Personal"],"input":"Library books are due back on Dec. 9."}
+{"input":"Send Bob a birthday card, his birthday is the 18th.","ref":"date_only|2026-12-18|-|Personal","samples":["date_only|2026-12-18|-|Personal","date_only|2026-12-18|-|Personal"]}
+{"samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"input":"Ask the doctor about the new knee brace.","ref":"ongoing|-|-|Personal"}
+{"samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"input":"Find the recipe for Aunt Ruth's pie.","ref":"ongoing|-|-|Personal"}
+{"samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"ref":"ongoing|-|-|Personal","input":"Remember to get new batteries for the hearing aid."}
+{"ref":"ongoing|-|-|Personal","input":"Look into a cruise for next spring.","samples":["date_only|-|-|Personal","date_only|-|-|Personal"]}
+{"ref":"ongoing|-|-|Personal","input":"Gift ideas for the grandchildren: art set, puppet show tickets.","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"]}
+{"ref":"ongoing|-|-|Personal","input":"Ask the boy next door about shoveling the walk this winter.","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"]}
+{"ref":"ongoing|-|-|Personal","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"input":"Think about whether to switch to the other Medicare plan."}
+{"samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"ref":"ongoing|-|-|Personal","input":"Need to sort through the old photographs in the hall closet."}
+{"ref":"timed|2026-12-07|12:00|Personal","samples":["timed|2026-12-07|12:00|Personal","timed|2026-12-07|12:00|Personal"],"input":"Lunch with Bob, noon, next Monday."}
+{"samples":["date_only|2026-11-29|-|Personal","date_only|2026-11-29|-|Personal"],"ref":"date_only|2026-11-29|-|Personal","input":"Water the plants every Sunday"}
+{"ref":"date_only|-|-|Personal","input":"Remember to renew my driver's license in January.","samples":["date_only|-|-|Personal","date_only|-|-|Personal"]}
+{"samples":["date_only|2026-12-07|-|Personal","date_only|2026-12-07|-|Personal"],"ref":"date_only|2026-12-07|-|Personal","input":"Return the library books next week."}
+{"samples":["timed|-|17:00|Personal","timed|-|17:00|Personal"],"input":"Beach house deposit is due at 5 p.m.","ref":"timed|-|17:00|Personal"}
+{"input":"Dinner with the Petersons on the weekend at 6:30.","samples":["timed|2026-12-05|18:30|Personal","timed|2026-12-05|18:30|Personal"],"ref":"timed|2026-12-05|18:30|Personal"}
+{"ref":"date_only|-|-|Personal","samples":["date_only|-|-|Personal","date_only|-|-|Personal"],"input":"The doctor said to come back in a few weeks."}
+{"input":"Call the insurance company by the end of the month.","ref":"date_only|2026-11-30|-|Personal","samples":["date_only|2026-11-30|-|Personal","date_only|2026-11-30|-|Personal"]}
+{"ref":"timed|2026-12-17|10:00|Personal","samples":["timed|2026-12-17|10:00|Personal","timed|2026-12-17|10:00|Personal"],"input":"Doctor's appointment Thursday, December 17th at 10 a.m. It will take about two hours. Please remind me the day before."}
+{"samples":["timed|2026-12-11|13:30|Personal","timed|2026-12-11|13:30|Personal"],"input":"Hearing test on Dec. 11 at 1:30 p.m., about 45 minutes. Remind me two hours before.","ref":"timed|2026-12-11|13:30|Personal"}
+{"samples":["date_only|2026-12-15|-|Personal","date_only|2026-12-15|-|Personal"],"input":"Pay the electric bill by December 15th and remind me three days before.","ref":"date_only|2026-12-15|-|Personal"}
+{"input":"Ladies' luncheon Saturday, Dec. 19, at noon. It lasts about two hours. Remind me an hour before.","samples":["timed|2026-12-19|12:00|Personal","timed|2026-12-19|12:00|Personal"],"ref":"timed|2026-12-19|12:00|Personal"}
+{"input":"Call the pharmacy on Monday at 9 a.m. and remind me 15 minutes before.","ref":"timed|2026-11-30|09:00|Personal","samples":["timed|2026-11-30|09:00|Personal","timed|2026-11-30|09:00|Personal"]}
+{"ref":"timed|2026-12-16|18:30|Personal","samples":["timed|2026-12-16|18:30|Personal","timed|2026-12-16|18:30|Personal"],"input":"Grandson's recital Wednesday, December 16th, 6:30 p.m., lasts about an hour and a half. Remind me two days before."}
+{"input":"Interview for the part-time job at the garden center, Tuesday at 2 o'clock.","ref":"timed|2026-12-01|14:00|Recruiting","samples":["timed|2026-12-01|14:00|Recruiting","timed|2026-12-01|14:00|Recruiting"]}
+{"samples":["timed|2026-12-31|20:00|Personal","timed|2026-12-31|20:00|Personal"],"input":"New Year's Eve party at the Johnsons' at 8, bring the deviled eggs.","ref":"timed|2026-12-31|20:00|Personal"}
+{"ref":"timed|2026-12-03|12:45|Personal","samples":["timed|2026-12-03|12:45|Personal","timed|2026-12-03|12:45|Personal"],"input":"Lunch at a quarter to one on Thursday."}
+{"ref":"timed|2026-12-10|11:00|Personal","input":"Appointmnet with Dr. Patal on Thurs., Dec. 10th at 11 a.m.","samples":["timed|2026-12-10|11:00|Personal","timed|2026-12-10|11:00|Personal"]}
+{"ref":"timed|2026-11-29|21:00|Personal","input":"Grocery store closes at 9 p.m. tonight, need milk.","samples":["timed|2026-11-29|21:00|Personal","timed|2026-11-29|21:00|Personal"]}
+{"input":"Doctor at ten minutes to nine on Wednesday morning.","samples":["timed|2026-12-02|08:50|Personal","timed|2026-12-02|08:50|Personal"],"ref":"timed|2026-12-02|08:50|Personal"}

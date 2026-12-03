@@ -1,0 +1,723 @@
+[
+ {
+  "model": "starter",
+  "input": "coffee w/ priya fri 3pm",
+  "latency_s": 0.55,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "Coffee with Priya Fri 3pm",
+   "category": "CS2680",
+   "kind": "timed",
+   "date_phrase": "Coffee with Priya Fri",
+   "time_phrase": "3pm",
+   "duration_min": 0,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 161,
+   "completion_tokens": 78,
+   "total_tokens": 239,
+   "cache_read_tokens": 5,
+   "cached_tokens": 5,
+   "prompt_tokens_details": {
+    "cached_tokens": 5
+   }
+  },
+  "has_logprobs": false
+ },
+ {
+  "model": "starter",
+  "input": "finish blog draft by dec 8",
+  "latency_s": 1.46,
+  "error": null,
+  "finish": "length",
+  "valid_json": false,
+  "parsed": null,
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 158,
+   "completion_tokens": 600,
+   "total_tokens": 758,
+   "cache_read_tokens": 142,
+   "cached_tokens": 142,
+   "prompt_tokens_details": {
+    "cached_tokens": 142
+   }
+  },
+  "has_logprobs": false,
+  "raw": "{\"title\": \"Dec 8: A Week of Challenges and Reflections\", \"category\": \"Personal\", \"kind\": \"date_only\", \"date_phrase\": \"Dec 8\", \"time_phrase\": \"Week\", \"duration_min\": 7, \"reminders_min\":  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,"
+ },
+ {
+  "model": "starter",
+  "input": "keep in mind: try the ramen place near campus",
+  "latency_s": 0.33,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "Keep in Mind:",
+   "category": "Personal",
+   "kind": "date_only",
+   "date_phrase": "Keep in Mind",
+   "time_phrase": "try the ramen place near campus",
+   "duration_min": null,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 162,
+   "completion_tokens": 65,
+   "total_tokens": 227,
+   "cache_read_tokens": 142,
+   "cached_tokens": 142,
+   "prompt_tokens_details": {
+    "cached_tokens": 142
+   }
+  },
+  "has_logprobs": false
+ },
+ {
+  "model": "starter",
+  "input": "interview with acme next tues 2pm for 45 min",
+  "latency_s": 0.42,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "Interview with Acme",
+   "category": "Recruiting",
+   "kind": "timed",
+   "date_phrase": "next tues",
+   "time_phrase": "2pm",
+   "duration_min": 45,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 165,
+   "completion_tokens": 74,
+   "total_tokens": 239,
+   "cache_read_tokens": 142,
+   "cached_tokens": 142,
+   "prompt_tokens_details": {
+    "cached_tokens": 142
+   }
+  },
+  "has_logprobs": false
+ },
+ {
+  "model": "starter",
+  "input": "cs2680 assignment 3 due 11:59pm",
+  "latency_s": 0.35,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "CS2680 Assignment 3",
+   "category": "Recruiting",
+   "kind": "date_only",
+   "date_phrase": "11:59pm",
+   "time_phrase": null,
+   "duration_min": null,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 163,
+   "completion_tokens": 71,
+   "total_tokens": 234,
+   "cache_read_tokens": 142,
+   "cached_tokens": 142,
+   "prompt_tokens_details": {
+    "cached_tokens": 142
+   }
+  },
+  "has_logprobs": false
+ },
+ {
+  "model": "standard",
+  "input": "coffee w/ priya fri 3pm",
+  "latency_s": 0.55,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "coffee w/ priya",
+   "category": "Personal",
+   "kind": "timed",
+   "date_phrase": "fri",
+   "time_phrase": "3pm",
+   "duration_min": null,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 169,
+   "completion_tokens": 74,
+   "total_tokens": 243,
+   "cache_read_tokens": 0,
+   "cached_tokens": 0,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   }
+  },
+  "has_logprobs": false
+ },
+ {
+  "model": "standard",
+  "input": "finish blog draft by dec 8",
+  "latency_s": 0.52,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "finish blog draft",
+   "category": "Personal",
+   "kind": "date_only",
+   "date_phrase": "dec 8",
+   "time_phrase": null,
+   "duration_min": null,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 167,
+   "completion_tokens": 72,
+   "total_tokens": 239,
+   "cache_read_tokens": 128,
+   "cached_tokens": 128,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   }
+  },
+  "has_logprobs": false
+ },
+ {
+  "model": "standard",
+  "input": "keep in mind: try the ramen place near campus",
+  "latency_s": 0.52,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "try the ramen place near campus",
+   "category": "Personal",
+   "kind": "ongoing",
+   "date_phrase": null,
+   "time_phrase": null,
+   "duration_min": null,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 170,
+   "completion_tokens": 72,
+   "total_tokens": 242,
+   "cache_read_tokens": 128,
+   "cached_tokens": 128,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   }
+  },
+  "has_logprobs": false
+ },
+ {
+  "model": "standard",
+  "input": "interview with acme next tues 2pm for 45 min",
+  "latency_s": 0.53,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "interview with acme",
+   "category": "Recruiting",
+   "kind": "timed",
+   "date_phrase": "next tues",
+   "time_phrase": "2pm",
+   "duration_min": 45,
+   "reminders_min": [],
+   "ambiguous": true
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 176,
+   "completion_tokens": 80,
+   "total_tokens": 256,
+   "cache_read_tokens": 128,
+   "cached_tokens": 128,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   }
+  },
+  "has_logprobs": false
+ },
+ {
+  "model": "standard",
+  "input": "cs2680 assignment 3 due 11:59pm",
+  "latency_s": 0.55,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "cs2680 assignment 3 due 11:59pm",
+   "category": "CS2680",
+   "kind": "timed",
+   "date_phrase": null,
+   "time_phrase": "11:59pm",
+   "duration_min": null,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 176,
+   "completion_tokens": 92,
+   "total_tokens": 268,
+   "cache_read_tokens": 128,
+   "cached_tokens": 128,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   }
+  },
+  "has_logprobs": false
+ },
+ {
+  "model": "expert",
+  "input": "coffee w/ priya fri 3pm",
+  "latency_s": 0.69,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "coffee w/ priya",
+   "category": "Personal",
+   "kind": "timed",
+   "date_phrase": "fri",
+   "time_phrase": "3pm",
+   "duration_min": null,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 149,
+   "completion_tokens": 69,
+   "total_tokens": 218,
+   "cache_read_tokens": 0,
+   "cached_tokens": 0,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   }
+  },
+  "has_logprobs": false
+ },
+ {
+  "model": "expert",
+  "input": "finish blog draft by dec 8",
+  "latency_s": 0.6,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "finish blog draft",
+   "category": "Personal",
+   "kind": "date_only",
+   "date_phrase": "dec 8",
+   "time_phrase": null,
+   "duration_min": null,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 147,
+   "completion_tokens": 67,
+   "total_tokens": 214,
+   "cache_read_tokens": 0,
+   "cached_tokens": 0,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   }
+  },
+  "has_logprobs": false
+ },
+ {
+  "model": "expert",
+  "input": "keep in mind: try the ramen place near campus",
+  "latency_s": 0.65,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "try the ramen place near campus",
+   "category": "Personal",
+   "kind": "ongoing",
+   "date_phrase": null,
+   "time_phrase": null,
+   "duration_min": null,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 150,
+   "completion_tokens": 67,
+   "total_tokens": 217,
+   "cache_read_tokens": 0,
+   "cached_tokens": 0,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   }
+  },
+  "has_logprobs": false
+ },
+ {
+  "model": "expert",
+  "input": "interview with acme next tues 2pm for 45 min",
+  "latency_s": 0.62,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "interview with acme",
+   "category": "Recruiting",
+   "kind": "timed",
+   "date_phrase": "next tues",
+   "time_phrase": "2pm",
+   "duration_min": 45,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 153,
+   "completion_tokens": 71,
+   "total_tokens": 224,
+   "cache_read_tokens": 0,
+   "cached_tokens": 0,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   }
+  },
+  "has_logprobs": false
+ },
+ {
+  "model": "expert",
+  "input": "cs2680 assignment 3 due 11:59pm",
+  "latency_s": 0.59,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "cs2680 assignment 3 due",
+   "category": "CS2680",
+   "kind": "timed",
+   "date_phrase": null,
+   "time_phrase": "11:59pm",
+   "duration_min": null,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 151,
+   "completion_tokens": 73,
+   "total_tokens": 224,
+   "cache_read_tokens": 0,
+   "cached_tokens": 0,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   }
+  },
+  "has_logprobs": false
+ },
+ {
+  "model": "standard",
+  "input": "coffee w/ priya fri 3pm",
+  "latency_s": 0.55,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "coffee w/ priya",
+   "category": "Personal",
+   "kind": "timed",
+   "date_phrase": "fri",
+   "time_phrase": "3pm",
+   "duration_min": null,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 169,
+   "completion_tokens": 74,
+   "total_tokens": 243,
+   "cache_read_tokens": 128,
+   "cached_tokens": 128,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   }
+  },
+  "has_logprobs": false,
+  "probe": "standard reasoning_effort=none"
+ },
+ {
+  "model": "standard",
+  "input": "coffee w/ priya fri 3pm",
+  "latency_s": 0.52,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "coffee w/ priya",
+   "category": "Personal",
+   "kind": "timed",
+   "date_phrase": "fri",
+   "time_phrase": "3pm",
+   "duration_min": null,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 169,
+   "completion_tokens": 74,
+   "total_tokens": 243,
+   "cache_read_tokens": 128,
+   "cached_tokens": 128,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   }
+  },
+  "has_logprobs": false,
+  "probe": "standard reasoning_effort=low"
+ },
+ {
+  "model": "starter",
+  "input": "coffee w/ priya fri 3pm",
+  "latency_s": 0.39,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "Coffee with Priya Fri 3pm",
+   "category": "CS2680",
+   "kind": "timed",
+   "date_phrase": "Coffee with Priya Fri",
+   "time_phrase": "3pm",
+   "duration_min": 0,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 161,
+   "completion_tokens": 78,
+   "total_tokens": 239,
+   "cache_read_tokens": 160,
+   "cached_tokens": 160,
+   "prompt_tokens_details": {
+    "cached_tokens": 160
+   }
+  },
+  "has_logprobs": false,
+  "probe": "starter logprobs"
+ },
+ {
+  "model": "standard",
+  "input": "coffee w/ priya fri 3pm",
+  "latency_s": 0.5,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "coffee w/ priya",
+   "category": "Personal",
+   "kind": "timed",
+   "date_phrase": "fri",
+   "time_phrase": "3pm",
+   "duration_min": null,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 169,
+   "completion_tokens": 74,
+   "total_tokens": 243,
+   "cache_read_tokens": 128,
+   "cached_tokens": 128,
+   "prompt_tokens_details": {
+    "cached_tokens": 128
+   }
+  },
+  "has_logprobs": false,
+  "probe": "standard logprobs"
+ },
+ {
+  "model": "expert",
+  "input": "coffee w/ priya fri 3pm",
+  "latency_s": 0.56,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "coffee w/ priya",
+   "category": "Personal",
+   "kind": "timed",
+   "date_phrase": "fri",
+   "time_phrase": "3pm",
+   "duration_min": null,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 149,
+   "completion_tokens": 69,
+   "total_tokens": 218,
+   "cache_read_tokens": 0,
+   "cached_tokens": 0,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   }
+  },
+  "has_logprobs": false,
+  "probe": "expert logprobs"
+ },
+ {
+  "model": "starter",
+  "input": "lunch with jo tomorrow noon",
+  "latency_s": 0.37,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "Lunch with Jo",
+   "category": "Recruiting",
+   "kind": "timed",
+   "date_phrase": "Lunch with Jo",
+   "time_phrase": "tomorrow noon",
+   "duration_min": null,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 2438,
+   "completion_tokens": 73,
+   "total_tokens": 2511,
+   "cache_read_tokens": 136,
+   "cached_tokens": 136,
+   "prompt_tokens_details": {
+    "cached_tokens": 136
+   }
+  },
+  "has_logprobs": false,
+  "probe": "starter cache wait=0"
+ },
+ {
+  "model": "starter",
+  "input": "lunch with jo tomorrow noon",
+  "latency_s": 0.55,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "Lunch with Jo",
+   "category": "Recruiting",
+   "kind": "timed",
+   "date_phrase": "Lunch with Jo",
+   "time_phrase": "tomorrow noon",
+   "duration_min": null,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 2438,
+   "completion_tokens": 73,
+   "total_tokens": 2511,
+   "cache_read_tokens": 2437,
+   "cached_tokens": 2437,
+   "prompt_tokens_details": {
+    "cached_tokens": 2437
+   }
+  },
+  "has_logprobs": false,
+  "probe": "starter cache wait=20"
+ },
+ {
+  "model": "expert",
+  "input": "lunch with jo tomorrow noon",
+  "latency_s": 4.02,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "lunch with jo",
+   "category": "Personal",
+   "kind": "timed",
+   "date_phrase": "tomorrow",
+   "time_phrase": "noon",
+   "duration_min": null,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 2306,
+   "completion_tokens": 67,
+   "total_tokens": 2373,
+   "cache_read_tokens": 0,
+   "cached_tokens": 0,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   }
+  },
+  "has_logprobs": false,
+  "probe": "expert cache wait=0"
+ },
+ {
+  "model": "expert",
+  "input": "lunch with jo tomorrow noon",
+  "latency_s": 4.03,
+  "error": null,
+  "finish": "stop",
+  "valid_json": true,
+  "parsed": {
+   "title": "lunch with jo",
+   "category": "Personal",
+   "kind": "timed",
+   "date_phrase": "tomorrow",
+   "time_phrase": "noon",
+   "duration_min": null,
+   "reminders_min": [],
+   "ambiguous": false
+  },
+  "reasoning_chars": 0,
+  "usage": {
+   "prompt_tokens": 2306,
+   "completion_tokens": 67,
+   "total_tokens": 2373,
+   "cache_read_tokens": 2304,
+   "cached_tokens": 2304,
+   "prompt_tokens_details": {
+    "cached_tokens": 2304
+   }
+  },
+  "has_logprobs": false,
+  "probe": "expert cache wait=20"
+ }
+]

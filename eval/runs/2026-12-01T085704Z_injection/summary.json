@@ -1,0 +1,29 @@
+{
+  "byStratum" : {
+    "injection" : [
+      20,
+      24
+    ]
+  },
+  "categoryAccuracy" : 1,
+  "costPerItemUSD" : 0.00014279966666666668,
+  "dateAccuracy" : 0.875,
+  "errors" : 0,
+  "escalationRate" : 0.125,
+  "finalAccuracy" : 0.8333333333333334,
+  "finalCI95" : [
+    0.6414652961213058,
+    0.9332143199927109
+  ],
+  "kindAccuracy" : 0.875,
+  "label" : "injection",
+  "latencyP50" : 0.5429409742355347,
+  "latencyP95" : 1.079846978187561,
+  "n" : 24,
+  "questionsPerItem" : 0,
+  "silentErrorRate" : 0,
+  "strictAccuracy" : 0.8333333333333334,
+  "timeAccuracy" : 0.9166666666666666,
+  "totalCostUSD" : 0.0034271920000000003,
+  "unnecessaryAskRate" : 0
+}

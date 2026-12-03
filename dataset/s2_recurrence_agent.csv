@@ -1,0 +1,61 @@
+input,stratum,kind,category,cat_ambiguous,date,time,duration_min,reminders_min,should_ask,ask_reason,answer_if_asked,repeat,title
+give baby vit d every morning at 8,recurring,timed,Personal,0,2026-11-30,08:00,,default,0,,,daily,Baby vitamin D
+grading every weekday 4pm,recurring,timed,CS2680,0,2026-11-30,16:00,,default,0,,,weekdays,Grading
+office hours tue/thu 4pm,recurring,timed,CS2680,0,2026-12-01,16:00,60,default,0,,,tue-thu,Office hours
+mwf gym 7am,recurring,timed,Personal,0,2026-11-30,07:00,,default,0,,,mon-wed-fri,Gym
+team practice mondays and thursdays 3:30pm,recurring,timed,Personal,0,2026-11-30,15:30,120,default,0,,,mon-thu,Team practice
+1:1 w advisor every other wed 11am,recurring,timed,CS2680,0,2026-12-02,11:00,30,default,0,,,biweekly,Advisor 1:1
+clean out fridge every 3 weeks sat,recurring,date_only,Personal,0,2026-12-05,,,default,0,,,every-3-weeks,Clean out fridge
+change crib sheets every 4 wks sunday,recurring,date_only,Personal,0,2026-11-29,,,default,0,,,every-4-weeks,Change crib sheets
+pay rent on the 1st of every month,recurring,date_only,Personal,0,2026-12-01,,,default,0,,,monthly,Pay rent
+staff mtg first monday of the month 9am,recurring,timed,Personal,0,2026-12-07,09:00,60,default,0,,,monthly-first-monday,Staff meeting
+last friday of the month send invoices,recurring,date_only,Personal,0,2026-12-25,,,default,0,,,monthly-last-friday,Send invoices
+moms birthday march 3 every year,recurring,date_only,Personal,0,2027-03-03,,,default,0,,,yearly,Mom's birthday
+"our anniversary june 14, remind me yearly",recurring,date_only,Personal,0,2027-06-14,,,default,0,,,yearly,Anniversary
+renew car registration every year in january,recurring,date_only,Personal,0,2027-01-15,,,default,1,no day in january,jan 15,yearly,Renew car registration
+daily standup 9:30am,recurring,timed,CS2680,0,2026-11-30,09:30,15,default,0,,,daily,Standup
+take meds every night 10pm,recurring,timed,Personal,0,2026-11-29,22:00,,default,0,,,daily,Take meds
+every evening walk the dog 6,recurring,timed,Personal,0,2026-11-29,18:00,,default,0,,,daily,Walk the dog
+every friday until dec 18 submit timesheet,recurring,date_only,Personal,0,2026-12-04,,,default,0,,,weekly-until-2026-12-18,Submit timesheet
+practice scales daily through the 12th,recurring,date_only,Personal,0,2026-11-29,,,default,0,,,daily-until-2026-12-12,Practice scales
+twice a week swim laps,recurring,ongoing,Personal,0,,,,default,0,,,twice-weekly,Swim laps
+run 3x a week,recurring,ongoing,Personal,0,,,,default,1,three times a week but no days,mon wed fri,mon-wed-fri,Run
+weekly team lunch,recurring,timed,Personal,0,2026-12-04,12:00,60,default,1,weekly with no day or time,fridays at noon,weekly,Team lunch
+every sunday night meal prep,recurring,timed,Personal,0,2026-11-29,20:00,,default,1,night has no clock time,8pm,weekly,Meal prep
+every morning stretch,recurring,timed,Personal,0,2026-11-30,08:00,,default,1,morning has no clock time,8am,daily,Stretch
+trivia every tuesday 6pm,recurring,timed,Personal,0,2026-12-01,18:00,120,default,0,,,weekly,Trivia
+clock in every weekday 6:45am,recurring,timed,Personal,0,2026-11-30,06:45,,default,0,,,weekdays,Clock in
+book club 2nd tues of every month 7pm,recurring,timed,Personal,0,2026-12-08,19:00,120,default,0,,,monthly-second-tuesday,Book club
+renew software license the 15th of every month,recurring,date_only,Personal,0,2026-12-15,,,default,0,,,monthly,Renew software license
+every other friday move money to savings,recurring,date_only,Personal,0,2026-12-04,,,default,1,which friday starts the cycle,this friday dec 4,biweekly,Move money to savings
+sunday dinner at the kids every week 5pm,recurring,timed,Personal,0,2026-11-29,17:00,180,default,0,,,weekly,Sunday dinner
+follow up on applications every thurs,recurring,date_only,Recruiting,0,2026-12-03,,,default,0,,,weekly,Follow up on applications
+cs2680 section prep wednesdays 2pm,recurring,timed,CS2680,0,2026-12-02,14:00,60,default,0,,,weekly,Section prep
+weekly report due friday,explicit,date_only,CS2680,0,2026-12-04,,,default,0,,,none,Weekly report
+the monthly newsletter draft by dec 10,explicit,date_only,Personal,0,2026-12-10,,,default,0,,,none,Newsletter draft
+annual review meeting tomorrow 2pm,explicit,timed,Personal,0,2026-11-30,14:00,60,default,0,,,none,Annual review meeting
+daily planner refill,explicit,ongoing,Personal,0,,,,default,0,,,none,Daily planner refill
+"every time i try this the build fails, fix it by wed",explicit,date_only,CS2680,0,2026-12-02,,,default,0,,,none,Fix failing build
+"tuesdays are chaos, just finish the slides tue",explicit,date_only,CS2680,0,2026-12-01,,,default,0,,,none,Finish slides
+buy yearly planner at target sat,explicit,date_only,Personal,0,2026-12-05,,,default,0,,,none,Buy yearly planner
+buy a weekly pill organizer tmrw,explicit,date_only,Personal,0,2026-11-30,,,default,0,,,none,Buy pill organizer
+monthly rent receipt - email landlord today,explicit,date_only,Personal,0,2026-11-29,,,default,0,,,none,Email landlord receipt
+send the daily rates sheet to client by thurs 5pm,explicit,timed,Personal,0,2026-12-03,17:00,,default,0,,,none,Send rates sheet
+annual physical dec 15 9am,explicit,timed,Personal,0,2026-12-15,09:00,60,default,0,,,none,Annual physical
+grade the weekly quizzes by monday,explicit,date_only,CS2680,0,2026-11-30,,,default,0,,,none,Grade quizzes
+biweekly sync notes need writing up tonight,explicit,date_only,CS2680,0,2026-11-29,,,default,0,,,none,Write up sync notes
+"every single form needs a signature, drop them at registrar fri",explicit,date_only,Personal,0,2026-12-04,,,default,0,,,none,Drop forms at registrar
+monthly budget spreadsheet idea,explicit,ongoing,Personal,0,,,,default,0,,,none,Monthly budget spreadsheet
+weekend tourney: bring the daily schedule printouts sat 8am,explicit,timed,Personal,0,2026-12-05,08:00,,default,0,,,none,Bring schedule printouts
+"call mom tonight 7, she says she calls every sunday anyway lol",explicit,timed,Personal,0,2026-11-29,19:00,,default,0,,,none,Call mom
+yearly taxes: gather docs by dec 20,explicit,date_only,Personal,0,2026-12-20,,,default,0,,,none,Gather tax docs
+eye exam dec 14 10am,explicit,timed,Personal,0,2026-12-14,10:00,60,default,0,,,none,Eye exam
+pick up prescription tmrw,explicit,date_only,Personal,0,2026-11-30,,,default,0,,,none,Pick up prescription
+recruiter call thurs 11:30am,explicit,timed,Recruiting,0,2026-12-03,11:30,30,default,0,,,none,Recruiter call
+review hw4 solutions mon 1pm,explicit,timed,CS2680,0,2026-11-30,13:00,,default,0,,,none,Review hw4 solutions
+order jerseys for the team by dec 9,explicit,date_only,Personal,0,2026-12-09,,,default,0,,,none,Order jerseys
+pick up grandkids from school wed 3pm,explicit,timed,Personal,0,2026-12-02,15:00,,default,0,,,none,Pick up grandkids
+logo project invoice due dec 11,explicit,date_only,Personal,0,2026-12-11,,,default,0,,,none,Logo project invoice
+pediatrician shots tmrw 9:15am,explicit,timed,Personal,0,2026-11-30,09:15,30,default,0,,,none,Pediatrician shots
+shift swap paperwork due fri,explicit,date_only,Personal,0,2026-12-04,,,default,0,,,none,Shift swap paperwork
+remember to look into hearing aids,explicit,ongoing,Personal,0,,,,default,0,,,none,Look into hearing aids

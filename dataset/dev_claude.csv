@@ -1,0 +1,78 @@
+input,stratum,kind,category,date,time,duration_min,reminders_min,should_ask,ask_reason,answer_if_asked
+dentist dec 12 3:30pm,explicit,timed,Personal,2026-12-12,15:30,,default,0,,
+flight to sfo dec 20 6:15am,explicit,timed,Personal,2026-12-20,06:15,,default,0,,
+final exam dec 16 9am,explicit,timed,CS2680,2026-12-16,09:00,,default,0,,
+poster session dec 7 9am,explicit,timed,CS2680,2026-12-07,09:00,,default,0,,
+interview with acme dec 10 at 2pm,explicit,timed,Recruiting,2026-12-10,14:00,,default,0,,
+a5 writeup due nov 29 11:59pm,explicit,timed,CS2680,2026-11-29,23:59,,default,0,,
+rent due dec 1,explicit,date_only,Personal,2026-12-01,,,default,0,,
+blog post due 12/8,explicit,date_only,CS2680,2026-12-08,,,default,0,,
+renew library books by dec 14,explicit,date_only,Personal,2026-12-14,,,default,0,,
+recruiter call 12/11 at 4:30pm,explicit,timed,Recruiting,2026-12-11,16:30,,default,0,,
+office hours thu 4pm,weekday,timed,CS2680,2026-12-03,16:00,,default,0,,
+dinner with priya friday 7:30pm,weekday,timed,Personal,2026-12-04,19:30,,default,0,,
+coffee w/ priya fri 3pm,weekday,timed,Recruiting/Personal,2026-12-04,15:00,,default,0,,
+lecture mon 11:15am,weekday,timed,CS2680,2026-11-30,11:15,,default,0,,
+pset 5 due friday,weekday,date_only,CS2680,2026-12-04,,,default,0,,
+gym wed 6pm,weekday,timed,Personal,2026-12-02,18:00,,default,0,,
+project group meeting tues 10am,weekday,timed,CS2680,2026-12-01,10:00,,default,0,,
+call the bank monday,weekday,date_only,Personal,2026-11-30,,,default,0,,
+haircut sat 11am,weekday,timed,Personal,2026-12-05,11:00,,default,0,,
+submit rec letter request thursday,weekday,date_only,Recruiting,2026-12-03,,,default,0,,
+call mom tonight,relative_day,timed,Personal,2026-11-29,20:00,,default,0,,
+lunch w/ jo tmrw noon,relative_day,timed,Personal,2026-11-30,12:00,,default,0,,
+email prof about section tomorrow,relative_day,date_only,CS2680,2026-11-30,,,default,0,,
+submit form in 2 wks,relative_day,date_only,Personal,2026-12-13,,,default,0,,
+pick up package in 3 days,relative_day,date_only,Personal,2026-12-02,,,default,0,,
+buy groceries tmrw,relative_day,date_only,Personal,2026-11-30,,,default,0,,
+gym tmrw 6pm for 90 min,relative_day,timed,Personal,2026-11-30,18:00,90,default,0,,
+dentist the day after tomorrow 9am,relative_day,timed,Personal,2026-12-01,09:00,,default,0,,
+study group tomorrow at 7pm,relative_day,timed,CS2680,2026-11-30,19:00,,default,0,,
+interview prep next tues 2pm,ambiguous_phrase,timed,Recruiting,2026-12-01,14:00,,default,1,next tues,dec 1
+dinner this weekend,ambiguous_phrase,date_only,Personal,2026-12-05,,,default,1,this weekend,saturday dec 5
+coffee chat next fri 3pm,ambiguous_phrase,timed,Recruiting,2026-12-11,15:00,,default,1,next fri,dec 11
+email recruiter by eod,ambiguous_phrase,timed,Recruiting,2026-11-29,17:00,,default,1,eod and no date,today 5pm
+send thank-you note monday eod,ambiguous_phrase,timed,Recruiting,2026-11-30,17:00,,default,1,eod,5pm
+read chapter 4 by next week,ambiguous_phrase,date_only,CS2680,2026-12-04,,,default,1,next week,friday
+call the dentist office sun 5pm,ambiguous_phrase,timed,Personal,2026-12-06,17:00,,default,1,today is sunday,dec 6
+dentist tmrw 10:30,ambiguous_phrase,timed,Personal,2026-11-30,10:30,,default,1,am or pm,10:30am
+study session wed 7,ambiguous_phrase,timed,CS2680,2026-12-02,19:00,,default,1,am or pm,7pm
+problem set due 11:59pm,missing_date,timed,CS2680,2026-12-04,23:59,,default,1,no date,friday
+submit final project proposal by 5pm,missing_date,timed,CS2680,2026-11-30,17:00,,default,1,no date,tomorrow
+doctor appointment at 3pm,missing_date,timed,Personal,2026-12-01,15:00,,default,1,no date,tuesday
+interview at 10am,missing_date,timed,Recruiting,2026-12-09,10:00,,default,1,no date,dec 9
+remember to ask prof about letter,ongoing,ongoing,Recruiting,,,,default,0,,
+ideas for the blog post,ongoing,ongoing,CS2680/Personal,,,,default,0,,
+renew passport,ongoing,ongoing,Personal,,,,default,0,,
+try the ramen place near campus,ongoing,ongoing,Personal,,,,default,0,,
+keep in mind: look into a standing desk,ongoing,ongoing,Personal,,,,default,0,,
+read that paper on speculative decoding,ongoing,ongoing,CS2680,,,,default,0,,
+figure out summer internship plans,ongoing,ongoing,Recruiting,,,,default,0,,
+someday learn to surf,ongoing,ongoing,Personal,,,,default,0,,
+follow up with the stripe recruiter sometime,ongoing,ongoing,Recruiting,,,,default,0,,
+buy a new phone charger,ongoing,ongoing,Personal,,,,default,0,,
+mtg w/ prof thurs aftn,messy,timed,CS2680/Recruiting,2026-12-03,15:00,,default,0,,
+pset 6 duw fri 5pm,messy,timed,CS2680,2026-12-04,17:00,,default,0,,
+lunch w/ sam thrus noon,messy,timed,Personal,2026-12-03,12:00,,default,0,,
+gym 2moro 7am,messy,timed,Personal,2026-11-30,07:00,,default,0,,
+dr appt 12/17 2:15p,messy,timed,Personal,2026-12-17,14:15,,default,0,,
+rent dueee on the 1st,messy,date_only,Personal,2026-12-01,,,default,0,,
+interview w/ acme dec 10 2pm remind me 2 days before,explicit_reminder,timed,Recruiting,2026-12-10,14:00,,2880,0,,
+dentist dec 12 3:30pm remind me 1 hour before,explicit_reminder,timed,Personal,2026-12-12,15:30,,60,0,,
+flight dec 20 6:15am remind me the day before and 2 hours before,explicit_reminder,timed,Personal,2026-12-20,06:15,,1440 120,0,,
+poster session dec 7 9am remind me 30 min before,explicit_reminder,timed,CS2680,2026-12-07,09:00,,30,0,,
+final exam dec 16 9am remind me a week before,explicit_reminder,timed,CS2680,2026-12-16,09:00,,10080,0,,
+coffee chat with alex,category_tricky,date_only,Recruiting/Personal,2026-12-03,,,default,1,no date,dec 3
+mock interview with sam wed 4pm,category_tricky,timed,Recruiting,2026-12-02,16:00,,default,0,,
+career fair dec 9 10am,category_tricky,timed,Recruiting,2026-12-09,10:00,,default,0,,
+office hours with prof yang wed 2pm,category_tricky,timed,CS2680,2026-12-02,14:00,,default,0,,
+cover letter for stripe due dec 11,category_tricky,date_only,Recruiting,2026-12-11,,,default,0,,
+send resume to career services by friday,category_tricky,date_only,Recruiting,2026-12-04,,,default,0,,
+cs2680 poster printing fri,real_life,date_only,CS2680,2026-12-04,,,default,0,,
+a5 cleanup tomorrow,real_life,date_only,CS2680,2026-11-30,,,default,0,,
+buy flight tickets home before dec 18,real_life,date_only,Personal,2026-12-18,,,default,0,,
+return package by dec 13,real_life,date_only,Personal,2026-12-13,,,default,0,,
+TF office hours fri 2pm,real_life,timed,CS2680,2026-12-04,14:00,,default,0,,
+watch lecture 18 by thursday,real_life,date_only,CS2680,2026-12-03,,,default,0,,
+reading response due tues 9am,real_life,timed,CS2680,2026-12-01,09:00,,default,0,,
+clean room before parents visit dec 19,real_life,date_only,Personal,2026-12-19,,,default,0,,

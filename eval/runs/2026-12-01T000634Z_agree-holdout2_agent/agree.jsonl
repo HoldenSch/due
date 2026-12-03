@@ -1,0 +1,70 @@
+{"input":"dentist cleaning dec 17 at 9:30am","samples":["timed|2026-12-17|09:30|Personal","timed|2026-12-17|09:30|Personal"],"ref":"timed|2026-12-17|09:30|Personal"}
+{"ref":"timed|2026-12-10|14:00|CS2680","input":"cs2680 final project demo dec 10 2pm","samples":["timed|2026-12-10|14:00|CS2680","timed|2026-12-10|14:00|CS2680"]}
+{"samples":["timed|2026-12-03|11:00|Recruiting","timed|2026-12-03|11:00|Recruiting"],"ref":"timed|2026-12-03|11:00|Recruiting","input":"phone screen w\/ stripe dec 3 11am"}
+{"ref":"timed|2026-12-05|19:00|Personal","input":"dinner w roommates 12\/5 7pm 🍝","samples":["timed|2026-12-05|19:00|Personal","timed|2026-12-05|19:00|Personal"]}
+{"ref":"timed|2026-12-02|13:00|Recruiting","samples":["timed|2026-12-02|13:00|Recruiting","timed|2026-12-02|13:00|Recruiting"],"input":"career fair @ the science center dec 2 1pm"}
+{"input":"cs2680 pset 4 due dec 6 11:59pm","samples":["timed|2026-12-06|23:59|CS2680","timed|2026-12-06|23:59|CS2680"],"ref":"timed|2026-12-06|23:59|CS2680"}
+{"input":"haircut december 9th 4:15pm","ref":"timed|2026-12-09|16:15|Personal","samples":["timed|2026-12-09|16:15|Personal","timed|2026-12-09|16:15|Personal"]}
+{"ref":"timed|2026-12-07|18:00|CS2680","samples":["timed|2026-12-07|18:00|CS2680","timed|2026-12-07|18:00|CS2680"],"input":"cs2680 study group 12\/7 6pm"}
+{"input":"resume review w\/ OCS dec 8 at 10am","ref":"timed|2026-12-08|10:00|Recruiting","samples":["timed|2026-12-08|10:00|Recruiting","timed|2026-12-08|10:00|Recruiting"]}
+{"samples":["timed|2026-12-19|19:30|Personal","timed|2026-12-19|19:30|Personal"],"input":"mom's bday dinner dec 19 7:30pm","ref":"timed|2026-12-19|19:30|Personal"}
+{"samples":["timed|2026-12-03|16:00|CS2680","timed|2026-12-03|16:00|CS2680"],"ref":"timed|2026-12-03|16:00|CS2680","input":"ofc hours thurs 4pm"}
+{"input":"lunch w\/ recruiter wed 12:30","ref":"timed|2026-12-02|12:30|Recruiting","samples":["timed|2026-12-02|12:30|Recruiting","timed|2026-12-02|12:30|Recruiting"]}
+{"input":"team dinner fri 7pm","ref":"timed|2026-12-04|19:00|Personal","samples":["timed|2026-12-04|19:00|Personal","timed|2026-12-04|19:00|Personal"]}
+{"samples":["timed|2026-12-01|08:45|Personal","timed|2026-12-01|08:45|Personal"],"ref":"timed|2026-12-01|08:45|Personal","input":"dentist tues 8:45am"}
+{"samples":["timed|2026-12-05|14:00|CS2680","timed|2026-12-05|14:00|CS2680"],"input":"rewatch cs2680 lecture sat 2pm","ref":"timed|2026-12-05|14:00|CS2680"}
+{"ref":"timed|2026-11-30|09:00|Recruiting","samples":["timed|2026-11-30|09:00|Recruiting","timed|2026-11-30|09:00|Recruiting"],"input":"tmrw 9am recruiter call"}
+{"ref":"timed|2026-11-29|20:00|Personal","samples":["timed|2026-11-29|20:00|Personal","timed|2026-11-29|20:00|Personal"],"input":"call mom tn"}
+{"samples":["date_only|2026-12-02|-|Personal","date_only|2026-12-02|-|Personal"],"ref":"date_only|2026-12-02|-|Personal","input":"dry cleaning pickup in 3 days"}
+{"input":"submit housing form in 2 wks","ref":"date_only|2026-12-13|-|Personal","samples":["date_only|2026-12-13|-|Personal","date_only|2026-12-13|-|Personal"]}
+{"input":"cs2680 pset due tmrw 5pm","ref":"timed|2026-11-30|17:00|CS2680","samples":["timed|2026-11-30|17:00|CS2680","timed|2026-11-30|17:00|CS2680"]}
+{"samples":["date_only|2026-11-30|-|CS2680","date_only|2026-11-30|-|CS2680"],"ref":"date_only|2026-11-30|-|Personal","input":"email prof abt extension tmrw"}
+{"ref":"timed|2026-12-01|20:00|Personal","input":"day after tmrw laundry 8pm","samples":["timed|2026-12-01|20:00|Personal","timed|2026-12-01|20:00|Personal"]}
+{"ref":"date_only|2026-12-02|-|Recruiting","samples":["date_only|2026-12-02|-|Recruiting","date_only|2026-12-02|-|Recruiting"],"input":"in 3 days send thank you email to jane street"}
+{"input":"tonight 8pm cs2680 group zoom","ref":"timed|2026-11-29|20:00|CS2680","samples":["timed|2026-11-29|20:00|CS2680","timed|2026-11-29|20:00|CS2680"]}
+{"ref":"timed|2026-12-03|23:59|CS2680","samples":["timed|2026-12-03|23:59|CS2680","timed|2026-12-03|23:59|CS2680"],"input":"this thurs 11:59pm cs2680 lab due"}
+{"samples":["timed|2026-11-29|12:42|Personal","timed|2026-11-29|12:42|Personal"],"ref":"timed|2026-11-29|12:42|Personal","input":"in 2 hrs grab lunch w sam"}
+{"samples":["timed|2026-11-30|15:00|Recruiting","timed|2026-11-30|15:00|Recruiting"],"input":"tomorrow 3pm interview prep sesh","ref":"timed|2026-11-30|15:00|Recruiting"}
+{"input":"pset 5 due friday","samples":["date_only|2026-12-04|-|CS2680","date_only|2026-12-04|-|CS2680"],"ref":"date_only|2026-12-04|-|CS2680"}
+{"samples":["date_only|2026-12-01|-|Personal","date_only|2026-12-01|-|Personal"],"ref":"date_only|2026-12-01|-|Personal","input":"rent due the 1st"}
+{"ref":"date_only|2026-12-14|-|CS2680","samples":["date_only|2026-12-14|-|CS2680","date_only|2026-12-14|-|CS2680"],"input":"cs2680 final report due dec 14"}
+{"ref":"date_only|2026-12-15|-|Recruiting","input":"apply to meta swe intern by dec 15","samples":["date_only|2026-12-15|-|Recruiting","date_only|2026-12-15|-|Recruiting"]}
+{"samples":["date_only|2026-12-03|-|Personal","date_only|2026-12-03|-|Personal"],"input":"venmo kevin for concert tix 12\/3","ref":"date_only|2026-12-03|-|Personal"}
+{"ref":"date_only|2026-12-31|-|Personal","samples":["date_only|2026-12-31|-|Personal","date_only|2026-12-31|-|Personal"],"input":"renew passport by dec 31"}
+{"input":"citadel app deadline jan 5","ref":"date_only|2027-01-05|-|CS2680","samples":["date_only|2027-01-05|-|CS2680","date_only|2027-01-05|-|CS2680"]}
+{"ref":"date_only|2026-12-23|-|Personal","input":"gift for dad by the 23rd","samples":["date_only|2026-12-23|-|Personal","timed|2026-12-23|17:00|Personal"]}
+{"input":"2 weeks of rent still owed to landlord","ref":"ongoing|-|-|Personal","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"]}
+{"samples":["ongoing|-|-|CS2680","ongoing|-|-|CS2680"],"input":"need to ask ta about regrade policy","ref":"ongoing|-|-|CS2680"}
+{"samples":["ongoing|-|-|CS2680","ongoing|-|-|CS2680"],"ref":"ongoing|-|-|CS2680","input":"ideas for 2680 final proj: agent for lab notebooks"}
+{"input":"2026 goals: read more, sleep before 2","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"ref":"ongoing|-|-|Personal"}
+{"input":"look into quant internships summer 27","samples":["ongoing|-|-|Recruiting","ongoing|-|-|Recruiting"],"ref":"ongoing|-|-|Recruiting"}
+{"samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"input":"keep an eye out for cheap flights to sf","ref":"ongoing|-|-|Personal"}
+{"ref":"ongoing|-|-|Recruiting","samples":["ongoing|-|-|Recruiting","ongoing|-|-|Recruiting"],"input":"3 things to fix on resume: bullets, gpa, skills"}
+{"ref":"ongoing|-|-|Personal","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"input":"remember dentist said floss more"}
+{"samples":["date_only|2026-12-01|-|CS2680","ongoing|-|-|CS2680"],"input":"tue\/thu section notes: backprop derivation still unclear","ref":"ongoing|-|-|CS2680"}
+{"ref":"ongoing|-|-|Personal","samples":["date_only|-|-|Personal","ongoing|-|-|Personal"],"input":"mom said call grandma sometime"}
+{"samples":["timed|-|15:00|Personal","timed|-|15:00|Personal"],"input":"meet at 3","ref":"timed|-|15:00|Personal"}
+{"samples":["date_only|2026-12-08|-|Personal","date_only|2026-12-08|-|Personal"],"input":"next tues dinner w\/ parents","ref":"date_only|2026-12-08|-|Personal"}
+{"samples":["timed|2026-12-11|14:00|Recruiting","timed|2026-12-11|14:00|Recruiting"],"input":"next fri coffee w\/ recruiter 2pm","ref":"timed|2026-12-11|14:00|Recruiting"}
+{"ref":"date_only|2026-12-05|-|Personal","input":"hang out this wknd","samples":["date_only|2026-12-05|-|Personal","date_only|2026-12-05|-|Personal"]}
+{"samples":["timed|-|17:00|CS2680","timed|-|17:00|CS2680"],"input":"pset due eod","ref":"timed|-|17:00|CS2680"}
+{"ref":"date_only|-|-|Recruiting","samples":["date_only|-|-|Recruiting","date_only|-|-|Recruiting"],"input":"info session for bcg"}
+{"ref":"date_only|-|-|CS2680","input":"go to office hrs after lecture","samples":["date_only|-|-|CS2680","date_only|-|-|CS2680"]}
+{"ref":"date_only|2026-12-07|-|Recruiting","samples":["date_only|2026-12-07|-|Recruiting","date_only|2026-12-07|-|Recruiting"],"input":"end of next wk submit app"}
+{"input":"pay rent on the 1st, remind me 2 days before","ref":"date_only|2026-12-01|-|Personal","samples":["date_only|2026-12-01|-|Personal","date_only|2026-12-01|-|Personal"]}
+{"ref":"timed|2026-12-14|10:00|Personal","input":"dentist dec 14 10am for 90 min, remind me 1 hr before","samples":["timed|2026-12-14|10:00|Personal","timed|2026-12-14|10:00|Personal"]}
+{"input":"superday at jpm dec 11 9am-3pm remind me day before","ref":"timed|2026-12-11|09:00|Recruiting","samples":["timed|2026-12-11|09:00|Recruiting","timed|2026-12-11|09:00|Recruiting"]}
+{"ref":"timed|2026-12-09|23:59|CS2680","samples":["timed|2026-12-09|23:59|CS2680","timed|2026-12-09|23:59|CS2680"],"input":"cs2680 pset 6 due dec 9 11:59pm remind me 3 days n 1 day before"}
+{"input":"mock interview thurs 6pm 30 min ping me 15 min before","samples":["timed|2026-12-03|18:00|Recruiting","timed|2026-12-03|18:00|Recruiting"],"ref":"timed|2026-12-03|18:00|Recruiting"}
+{"input":"doctor appt tmrw 9am 45 min remind me 30 min before","samples":["timed|2026-11-30|09:00|Personal","timed|2026-11-30|09:00|Personal"],"ref":"timed|2026-11-30|09:00|Personal"}
+{"input":"gift exchange dec 18 6pm, remind me a week before","ref":"timed|2026-12-18|18:00|Personal","samples":["timed|2026-12-18|18:00|Personal","timed|2026-12-18|18:00|Personal"]}
+{"ref":"timed|2026-12-01|11:00|CS2680","samples":["timed|2026-12-01|11:00|CS2680","timed|2026-12-01|11:00|CS2680"],"input":"cs2680 sect every tuesday 11am"}
+{"ref":"timed|2026-12-21|23:59|CS2680","samples":["timed|2026-12-21|23:59|CS2680","timed|2026-12-21|23:59|CS2680"],"input":"cs2680 hw due the 21st 11:59pm"}
+{"input":"lunch at noon tmrw","samples":["timed|2026-11-30|12:00|Personal","timed|2026-11-30|12:00|Personal"],"ref":"timed|2026-11-30|12:00|Personal"}
+{"samples":["timed|2026-12-02|14:00|CS2680","timed|2026-12-02|14:00|CS2680"],"input":"cs2680 proj checkin 2-3:30pm wed","ref":"timed|2026-12-02|14:00|CS2680"}
+{"ref":"timed|2026-11-29|23:59|Recruiting","input":"finish recuriter form by midnight tn","samples":["timed|2026-11-29|23:59|Recruiting","timed|2026-11-29|23:59|Recruiting"]}
+{"ref":"timed|2026-12-02|16:00|Personal","input":"grab boba w\/ my ta wed 4pm","samples":["timed|2026-12-02|16:00|Personal","timed|2026-12-02|16:00|Personal"]}
+{"input":"lunch w\/ sam who works at jane st fri 12:30","samples":["timed|2026-12-04|12:30|Recruiting","timed|2026-12-04|12:30|Personal"],"ref":"timed|2026-12-04|12:30|Personal"}
+{"ref":"ongoing|-|-|Personal","input":"build portfolio site","samples":["ongoing|-|-|Personal","ongoing|-|-|Recruiting"]}
+{"input":"ask ta for rec letter for internship apps","samples":["ongoing|-|-|Recruiting","ongoing|-|-|Recruiting"],"ref":"ongoing|-|-|Recruiting"}
+{"ref":"timed|2026-12-09|15:00|CS2680","input":"present my cs2680 project at the startup fair dec 9 3pm","samples":["timed|2026-12-09|15:00|CS2680","timed|2026-12-09|15:00|CS2680"]}

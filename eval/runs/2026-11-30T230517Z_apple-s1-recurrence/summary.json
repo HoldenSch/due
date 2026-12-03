@@ -1,0 +1,37 @@
+{
+  "askPrecision" : 0.6,
+  "askRecall" : 1,
+  "byStratum" : {
+    "explicit" : [
+      16,
+      35
+    ],
+    "recurring" : [
+      24,
+      45
+    ]
+  },
+  "categoryAccuracy" : 0.8875,
+  "costPerItemUSD" : 0,
+  "dateAccuracy" : 0.9375,
+  "errors" : 0,
+  "escalationRate" : 0,
+  "finalAccuracy" : 0.5,
+  "finalCI95" : [
+    0.392972274311075,
+    0.6070277256889249
+  ],
+  "kindAccuracy" : 0.8875,
+  "label" : "apple-s1-recurrence",
+  "latencyP50" : 1.9027410745620728,
+  "latencyP95" : 2.1125530004501343,
+  "n" : 80,
+  "questionsPerItem" : 0.0625,
+  "repeatAccuracy" : 0.8974358974358975,
+  "silentErrorRate" : 0,
+  "strictAccuracy" : 0.5,
+  "timeAccuracy" : 0.9125,
+  "titleAccuracy" : 0.6923076923076923,
+  "totalCostUSD" : 0,
+  "unnecessaryAskRate" : 0.025974025974025976
+}

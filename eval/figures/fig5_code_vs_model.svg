@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 870" width="1200" height="870"><defs><pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="white"/><line x1="0" y1="0" x2="0" y2="14" stroke="#111827" stroke-width="6"/></pattern></defs><rect width="100%" height="100%" fill="white"/><text x="150" y="60" font-size="40" text-anchor="start" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">What the code around the model buys</text>
+<line x1="150" y1="620.0" x2="1120" y2="620.0" stroke="#D1D5DB" stroke-width="2"/>
+<text x="136" y="630.0" font-size="28" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">0%</text>
+<line x1="150" y1="495.0" x2="1120" y2="495.0" stroke="#D1D5DB" stroke-width="2"/>
+<text x="136" y="505.0" font-size="28" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">25%</text>
+<line x1="150" y1="370.0" x2="1120" y2="370.0" stroke="#D1D5DB" stroke-width="2"/>
+<text x="136" y="380.0" font-size="28" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">50%</text>
+<line x1="150" y1="245.0" x2="1120" y2="245.0" stroke="#D1D5DB" stroke-width="2"/>
+<text x="136" y="255.0" font-size="28" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">75%</text>
+<line x1="150" y1="120.0" x2="1120" y2="120.0" stroke="#D1D5DB" stroke-width="2"/>
+<text x="136" y="130.0" font-size="28" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">100%</text>
+<line x1="150" y1="620" x2="1120" y2="620" stroke="#111827" stroke-width="3"/>
+<line x1="150" y1="120" x2="150" y2="620" stroke="#111827" stroke-width="3"/>
+<text x="635.0" y="720" font-size="30" text-anchor="middle" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif"></text>
+<text transform="translate(34,370.0) rotate(-90)" font-size="30" text-anchor="middle" fill="#111827" font-family="Helvetica, Arial, sans-serif">Entries correct, percent</text>
+<rect x="170.25" y="236.88311688311688" width="62" height="383.1168831168831" fill="url(#hatch)" stroke="#111827" stroke-width="3"/>
+<text x="201.25" y="226.88311688311688" font-size="24" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">77</text>
+<rect x="240.25" y="184.93506493506493" width="62" height="435.06493506493507" fill="#6B7280" stroke="#111827" stroke-width="3"/>
+<text x="271.25" y="174.93506493506493" font-size="24" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">87</text>
+<rect x="310.25" y="132.98701298701292" width="62" height="487.0129870129871" fill="#111827" stroke="#111827" stroke-width="3"/>
+<text x="341.25" y="122.98701298701292" font-size="24" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">97</text>
+<text x="271.25" y="660" font-size="26" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">Dev (77)</text>
+<rect x="412.75" y="241.6216216216216" width="62" height="378.3783783783784" fill="url(#hatch)" stroke="#111827" stroke-width="3"/>
+<text x="443.75" y="231.6216216216216" font-size="24" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">76</text>
+<rect x="482.75" y="147.02702702702703" width="62" height="472.97297297297297" fill="#6B7280" stroke="#111827" stroke-width="3"/>
+<text x="513.75" y="137.02702702702703" font-size="24" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">95</text>
+<rect x="552.75" y="120.0" width="62" height="500.0" fill="#111827" stroke="#111827" stroke-width="3"/>
+<text x="583.75" y="110.0" font-size="24" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">100</text>
+<text x="513.75" y="660" font-size="26" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">Hard (37)</text>
+<rect x="655.25" y="203.33333333333326" width="62" height="416.66666666666674" fill="url(#hatch)" stroke="#111827" stroke-width="3"/>
+<text x="686.25" y="193.33333333333326" font-size="24" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">83</text>
+<rect x="725.25" y="203.33333333333326" width="62" height="416.66666666666674" fill="#6B7280" stroke="#111827" stroke-width="3"/>
+<text x="756.25" y="193.33333333333326" font-size="24" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">83</text>
+<rect x="795.25" y="128.33333333333337" width="62" height="491.66666666666663" fill="#111827" stroke="#111827" stroke-width="3"/>
+<text x="826.25" y="118.33333333333337" font-size="24" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">98</text>
+<text x="756.25" y="660" font-size="26" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">Holdout (60)</text>
+<rect x="897.75" y="248.57142857142856" width="62" height="371.42857142857144" fill="url(#hatch)" stroke="#111827" stroke-width="3"/>
+<text x="928.75" y="238.57142857142856" font-size="24" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">74</text>
+<rect x="967.75" y="205.71428571428567" width="62" height="414.28571428571433" fill="#6B7280" stroke="#111827" stroke-width="3"/>
+<text x="998.75" y="195.71428571428567" font-size="24" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">83</text>
+<rect x="1037.75" y="155.71428571428572" width="62" height="464.2857142857143" fill="#111827" stroke="#111827" stroke-width="3"/>
+<text x="1068.75" y="145.71428571428572" font-size="24" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">93</text>
+<text x="998.75" y="660" font-size="26" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">Holdout 2 (70)</text>
+<rect x="150" y="700" width="30" height="30" fill="url(#hatch)" stroke="#111827" stroke-width="3"/>
+<text x="194" y="726" font-size="26" text-anchor="start" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">model only</text>
+<rect x="480" y="700" width="30" height="30" fill="#6B7280" stroke="#111827" stroke-width="3"/>
+<text x="524" y="726" font-size="26" text-anchor="start" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">code, no asking</text>
+<rect x="810" y="700" width="30" height="30" fill="#111827" stroke="#111827" stroke-width="3"/>
+<text x="854" y="726" font-size="26" text-anchor="start" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">code + asking</text>
+<text x="150" y="800" font-size="22" text-anchor="start" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">Same standard model in all three arms. Test sets were written by an assistant,</text>
+<text x="150" y="830" font-size="22" text-anchor="start" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">and the code arms were tuned on them, so the right-hand bars are optimistic.</text></svg>

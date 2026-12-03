@@ -1,0 +1,60 @@
+{"ref":"timed|2026-12-03|14:00|Personal","input":"Thursday, December 3, 2026 2:00 PM - 3:00 PM (UTC-05:00) Eastern Time (US & Canada)","samples":["timed|2026-12-03|14:00|Personal","timed|2026-12-03|14:00|Personal"]}
+{"samples":["timed|2026-12-01|10:30|Personal","timed|2026-12-01|10:30|Personal"],"ref":"timed|2026-12-01|10:30|Personal","input":"Zoom meeting: Project sync | Tue Dec 1 · 10:30am – 11:00am"}
+{"input":"Your appointment is confirmed for Wednesday, Dec 2 at 9:15 AM EST","ref":"timed|2026-12-02|09:15|Personal","samples":["timed|2026-12-02|09:15|Personal","timed|2026-12-02|09:15|Personal"]}
+{"samples":["timed|2026-12-19|06:05|Personal","timed|2026-12-19|06:05|Personal"],"input":"Flight AA 1234 departs Dec 19, 2026 6:05 AM, arrives 9:12 AM","ref":"timed|2026-12-19|06:05|Personal"}
+{"ref":"timed|2026-12-06|11:00|Personal","input":"Checkout 11:00 AM Dec 6","samples":["timed|2026-12-06|11:00|Personal","timed|2026-12-06|11:00|Personal"]}
+{"ref":"timed|2026-12-08|14:30|Recruiting","input":"Calendar hold: Onsite loop w\/ Brightwave 2026-12-08T14:30","samples":["timed|2026-12-08|14:30|Recruiting","timed|2026-12-08|14:30|Recruiting"]}
+{"samples":["timed|2026-11-30|14:00|Personal","timed|2026-11-30|14:00|Personal"],"input":"Package arriving Mon, Nov 30 between 2 PM and 6 PM","ref":"timed|2026-11-30|14:00|Personal"}
+{"input":"Webinar: Intro to Kubernetes, Dec 9 at 1pm ET","ref":"timed|2026-12-09|13:00|CS2680","samples":["timed|2026-12-09|13:00|CS2680","timed|2026-12-09|13:00|CS2680"]}
+{"ref":"timed|2026-11-30|13:00|CS2680","input":"CS2680 Lab: Mon Nov 30 1:00 PM - 2:30 PM","samples":["timed|2026-11-30|13:00|CS2680","timed|2026-11-30|13:00|CS2680"]}
+{"input":"Teams: Weekly 1:1 w\/ manager - Fri Dec 4, 11:00 AM - 11:30 AM","ref":"timed|2026-12-04|11:00|Personal","samples":["timed|2026-12-04|11:00|Personal","timed|2026-12-04|11:00|Personal"]}
+{"input":"Your table at Osteria Luna is reserved for Saturday, Dec 5, 2026 at 7:30 PM for 4 guests","samples":["timed|2026-12-05|19:30|Personal","timed|2026-12-05|19:30|Personal"],"ref":"timed|2026-12-05|19:30|Personal"}
+{"input":"Recruiter screen with Dana from Meridian - Tue, Dec 1 at 4:00 PM EST (30 min)","samples":["timed|2026-12-01|16:00|Recruiting","timed|2026-12-01|16:00|Recruiting"],"ref":"timed|2026-12-01|16:00|Recruiting"}
+{"ref":"timed|2026-12-10|08:45|Personal","samples":["timed|2026-12-10|08:45|Personal","timed|2026-12-10|08:45|Personal"],"input":"Dentist reminder: cleaning on 12\/10 at 8:45 AM"}
+{"input":"Offer letter must be signed by Dec 9, 2026 12:00 PM","samples":["timed|2026-12-09|12:00|Recruiting","timed|2026-12-09|12:00|Recruiting"],"ref":"timed|2026-12-09|12:00|Recruiting"}
+{"input":"CS2680 final project demo sign-up closes Dec 14 11:59 PM","ref":"timed|2026-12-14|23:59|CS2680","samples":["timed|2026-12-14|23:59|CS2680","timed|2026-12-14|23:59|CS2680"]}
+{"input":"Workshop runs 9 AM - 12:30 PM on Dec 10","samples":["timed|2026-12-10|09:00|Personal","timed|2026-12-10|09:00|Personal"],"ref":"timed|2026-12-10|09:00|Personal"}
+{"ref":"timed|2026-12-03|16:00|CS2680","samples":["timed|2026-12-03|16:00|CS2680","timed|2026-12-03|16:00|CS2680"],"input":"Office hours moved to Thurs 4–5 PM"}
+{"input":"Reminder: Yoga class Sat Dec 5 at 9:00 AM - arrive 10 min early","ref":"timed|2026-12-05|09:00|Personal","samples":["timed|2026-12-05|09:00|Personal","timed|2026-12-05|09:00|Personal"]}
+{"samples":["timed|2026-12-07|11:00|Recruiting","timed|2026-12-07|11:00|Recruiting"],"ref":"timed|2026-12-07|11:00|Recruiting","input":"Interview confirmed: Dec 7, 2026 at 11:00 AM ET with the Hollis & Pike recruiting team"}
+{"ref":"timed|2026-12-11|13:00|Personal","samples":["timed|2026-12-11|13:00|Personal","timed|2026-12-11|13:00|Personal"],"input":"Join: Q4 all-hands, Friday Dec 11 @ 1:00pm EST"}
+{"ref":"date_only|2026-12-02|-|Personal","input":"Your trial ends in 3 days","samples":["date_only|2026-12-02|-|Personal","date_only|2026-12-02|-|Personal"]}
+{"ref":"timed|2026-11-29|12:42|Personal","samples":["timed|2026-11-29|12:42|Personal","timed|2026-11-29|12:42|Personal"],"input":"Webinar starts in 2 hours"}
+{"ref":"timed|2026-11-30|09:30|Personal","input":"Slack reminder: Standup starts at 9:30 AM tomorrow","samples":["timed|2026-11-30|09:30|Personal","timed|2026-11-30|09:30|CS2680"]}
+{"input":"Subject: Re: Re: lunch tmrw?","ref":"date_only|2026-11-30|-|Personal","samples":["date_only|2026-11-30|-|Personal","date_only|2026-11-30|-|Personal"]}
+{"input":"Your prescription will be ready for pickup in 2 days","ref":"date_only|2026-12-01|-|Personal","samples":["date_only|2026-12-01|-|Personal","date_only|2026-12-01|-|Personal"]}
+{"input":"Zoom starting in 15 minutes: Design review","ref":"timed|2026-11-29|10:57|Personal","samples":["timed|2026-11-29|10:57|Personal","timed|2026-11-29|10:57|Personal"]}
+{"input":"Recruiter prep call in 1 hour","ref":"timed|2026-11-29|11:42|Recruiting","samples":["timed|2026-11-29|11:42|Recruiting","timed|2026-11-29|11:42|Recruiting"]}
+{"samples":["timed|2026-12-01|08:00|Personal","timed|2026-12-01|08:00|Personal"],"input":"Car service scheduled the day after tomorrow at 8 AM","ref":"timed|2026-12-01|08:00|Personal"}
+{"ref":"date_only|2026-12-15|-|Personal","input":"Reminder: invoice #4821 due 12\/15\/2026","samples":["date_only|2026-12-15|-|Personal","date_only|2026-12-15|-|Personal"]}
+{"input":"RSVP by Friday, December 4","ref":"date_only|2026-12-04|-|Personal","samples":["date_only|2026-12-04|-|Personal","date_only|2026-12-04|-|Personal"]}
+{"samples":["date_only|2026-12-12|-|Personal","date_only|2026-12-12|-|Personal"],"input":"Registration closes Dec 12","ref":"date_only|2026-12-12|-|Personal"}
+{"samples":["date_only|2026-12-07|-|CS2680","date_only|2026-12-07|-|CS2680"],"input":"CS2680 Assignment 4 peer reviews due Dec 7","ref":"date_only|2026-12-07|-|CS2680"}
+{"ref":"date_only|2026-12-10|-|Recruiting","samples":["date_only|2026-12-10|-|Personal","date_only|2026-12-10|-|Recruiting"],"input":"Heads up: your offer expires Dec 10"}
+{"input":"Application deadline: December 15, 2026 - Summer SWE internships","ref":"date_only|2026-12-15|-|Recruiting","samples":["date_only|2026-12-15|-|Recruiting","date_only|2026-12-15|-|Recruiting"]}
+{"samples":["date_only|2026-12-24|-|Personal","date_only|2026-12-24|-|Personal"],"input":"Return window ends Dec 24","ref":"date_only|2026-12-24|-|Personal"}
+{"ref":"date_only|2026-12-18|-|Personal","input":"Library: 1 item due 12\/18","samples":["date_only|2026-12-18|-|Personal","date_only|2026-12-18|-|Personal"]}
+{"input":"Reminder: bring ID to the appointment","ref":"date_only|-|-|Personal","samples":["date_only|-|-|Personal","date_only|-|-|Personal"]}
+{"input":"FYI parking permit renewal sometime this semester, no rush","ref":"ongoing|-|-|Personal","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"]}
+{"samples":["ongoing|-|-|Recruiting","ongoing|-|-|Recruiting"],"ref":"ongoing|-|-|Recruiting","input":"Recruiter said to send updated resume whenever ready"}
+{"samples":["ongoing|-|-|CS2680","ongoing|-|-|CS2680"],"input":"Note from TA: review the lecture notes on distributed consensus before section","ref":"ongoing|-|-|CS2680"}
+{"ref":"ongoing|-|-|Personal","input":"Reminder: bring a signed copy of the lease","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"]}
+{"input":"Don't forget to update emergency contact in the HR portal","ref":"ongoing|-|-|Personal","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"]}
+{"ref":"timed|-|19:00|Personal","input":"Doors open 7 PM \/ Show 8 PM","samples":["timed|-|19:00|Personal","timed|-|19:00|Personal"]}
+{"ref":"timed|2026-12-11|15:00|Personal","input":"Team retro moved to next Fri 3 PM","samples":["timed|2026-12-11|15:00|Personal","timed|2026-12-11|15:00|Personal"]}
+{"samples":["timed|-|23:59|CS2680","timed|-|23:59|CS2680"],"input":"CS2680 Lab 6 submission closes at 11:59 PM","ref":"timed|-|23:59|CS2680"}
+{"input":"Subject: Offer call - let's find a time this week","ref":"date_only|-|-|Recruiting","samples":["date_only|-|-|Recruiting","date_only|-|-|Recruiting"]}
+{"input":"Dr. Patel's office: see you the 4th at 10, arrive 15 min early","samples":["timed|2026-12-04|10:00|Personal","timed|2026-12-04|10:00|Personal"],"ref":"timed|2026-12-04|10:00|Personal"}
+{"ref":"date_only|2026-11-30|-|Personal","input":"Please remit payment by end of month","samples":["date_only|2026-11-30|-|Personal","date_only|2026-11-30|-|Personal"]}
+{"input":"Dec 3 – Dec 5 conference","ref":"date_only|2026-12-03|-|Personal","samples":["date_only|2026-12-03|-|Personal","date_only|2026-12-03|-|Personal"]}
+{"input":"Q4 planning: week of Dec 7","ref":"date_only|2026-12-07|-|Personal","samples":["date_only|2026-12-07|-|Personal","date_only|2026-12-07|-|Personal"]}
+{"samples":["timed|-|09:00|Personal","timed|2026-12-05|09:00|CS2680"],"ref":"timed|-|09:00|CS2680","input":"Hackathon Sat Dec 5 9am to Sun Dec 6 9am"}
+{"samples":["date_only|2026-12-14|-|CS2680","date_only|2026-12-14|-|CS2680"],"input":"Final exams Dec 14 - Dec 18","ref":"date_only|2026-12-14|-|CS2680"}
+{"samples":["timed|2026-12-01|14:00|CS2680","timed|2026-12-01|14:00|CS2680"],"input":"Office hours Tue 2-3:30pm","ref":"timed|2026-12-01|14:00|CS2680"}
+{"input":"Book club Wed 7–8:30 PM","samples":["timed|2026-12-02|19:00|Personal","timed|2026-12-02|19:00|Personal"],"ref":"timed|2026-12-02|19:00|Personal"}
+{"input":"Deadline extended to Dec 11 5:00 PM PT","samples":["timed|2026-12-11|17:00|CS2680","timed|2026-12-11|17:00|Personal"],"ref":"timed|2026-12-11|17:00|Personal"}
+{"ref":"timed|2026-12-03|14:00|Personal","samples":["timed|2026-12-03|14:00|Personal","timed|2026-12-03|14:00|Personal"],"input":"Update: the review moved from Tue Dec 1 to Thu Dec 3 at 2 PM"}
+{"samples":["timed|2026-12-09|10:30|Recruiting","timed|2026-12-09|10:30|Recruiting"],"input":"Rescheduled: Interview w\/ Orbital Labs now Wed Dec 9 at 10:30 AM (was Dec 8 2:00 PM)","ref":"timed|2026-12-09|10:30|Recruiting"}
+{"input":"CS2680 project proposal due date pushed back from Dec 4 to Dec 8","ref":"date_only|2026-12-08|-|CS2680","samples":["date_only|2026-12-08|-|CS2680","date_only|2026-12-08|-|CS2680"]}
+{"input":"Correction: our meeting is at 3:30 PM, not 3:00 PM, on Dec 2","ref":"timed|2026-12-02|15:30|Personal","samples":["timed|2026-12-02|15:30|Personal","timed|2026-12-02|15:30|Personal"]}
+{"input":"Cancelled: Dec 3 sync. New time Dec 4 at 1 PM","ref":"timed|2026-12-03|13:00|Personal","samples":["timed|2026-12-04|13:00|CS2680","timed|2026-12-04|13:00|Personal"]}

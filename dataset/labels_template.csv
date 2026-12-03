@@ -1,0 +1,4 @@
+input,stratum,kind,category,date,time,duration_min,reminders_min,should_ask,ask_reason,answer_if_asked
+EXAMPLE dentist dec 12 3:30pm,explicit,timed,Personal,2026-12-12,15:30,60,default,0,,
+EXAMPLE problem set due 11:59pm,missing_date,timed,CS2680,,23:59,,default,1,no date,Friday Dec 4
+EXAMPLE remember to ask prof about letter,ongoing,ongoing,Recruiting,,,,,0,,

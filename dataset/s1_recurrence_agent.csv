@@ -1,0 +1,81 @@
+input,stratum,kind,category,date,time,duration_min,reminders_min,should_ask,ask_reason,answer_if_asked,repeat,title
+gym every tuesday 6pm,recurring,timed,Personal,2026-12-01,18:00,,default,0,,,weekly,Gym
+take vitamins every day,recurring,date_only,Personal,2026-11-29,,,default,0,,,daily,Take vitamins
+meds 8am daily,recurring,timed,Personal,2026-11-30,08:00,,default,0,,,daily,Meds
+check email every weekday mornin,recurring,date_only,Personal,2026-11-30,,,default,0,,,weekdays,Check email
+cs2680 office hrs tue/thu 4pm,recurring,timed,CS2680,2026-12-01,16:00,,default,0,,,tue-thu,Office hours
+MWF lecture 10am cs2680,recurring,timed,CS2680,2026-11-30,10:00,,default,0,,,mon-wed-fri,Lecture
+pay rent on the 1st every month,recurring,date_only,Personal,2026-12-01,,,default,0,,,monthly,Pay rent
+water plants every sunday,recurring,date_only,Personal,2026-11-29,,,default,0,,,weekly,Water plants
+laundry every other saturday,recurring,date_only,Personal,2026-12-05,,,default,0,,,biweekly,Laundry
+biweekly 1:1 w/ ta thurs 11am,recurring,timed,CS2680,2026-12-03,11:00,,default,0,,,biweekly,1:1 with TA
+fortnightly pset grp mtg wed 7pm,recurring,timed,CS2680,2026-12-02,19:00,,default,0,,,biweekly,Pset group meeting
+haircut every 3 weeks,recurring,date_only,Personal,2026-12-05,,,default,1,no start date,this saturday,every-3-weeks,Haircut
+first monday of the month budget review,recurring,date_only,Personal,2026-12-07,,,default,0,,,monthly-first-monday,Budget review
+last friday of every month send invoices,recurring,date_only,Personal,2026-12-25,,,default,0,,,monthly-last-friday,Send invoices
+mom's birthday every march 3,recurring,date_only,Personal,2027-03-03,,,default,0,,,yearly,Mom's birthday
+every tuesday until dec 15 office hrs 3pm,recurring,timed,CS2680,2026-12-01,15:00,,default,0,,,weekly-until-2026-12-15,Office hours
+run twice a week,recurring,date_only,Personal,2026-11-29,,,default,0,,,twice-weekly,Run
+each morning stretch 10 min,recurring,date_only,Personal,2026-11-30,,,default,0,,,daily,Stretch
+every sunday night meal prep,recurring,date_only,Personal,2026-11-29,,,default,0,,,weekly,Meal prep
+call grandma every sun 5pm,recurring,timed,Personal,2026-11-29,17:00,,default,0,,,weekly,Call grandma
+mon-fri walk dog at noon,recurring,timed,Personal,2026-11-30,12:00,,default,0,,,weekdays,Walk dog
+weekly team call for cs2680 project,recurring,timed,CS2680,2026-12-01,14:00,,default,1,no day or time,tuesdays 2pm,weekly,Team call
+pay credit card every month,recurring,date_only,Personal,2026-12-15,,,default,1,no day of month,the 15th,monthly,Pay credit card
+handoff notes every night 7pm,recurring,timed,Personal,2026-11-29,19:00,,default,0,,,daily,Handoff notes
+12hr shift mon wed fri 7a,recurring,timed,Personal,2026-11-30,07:00,720,default,0,,,mon-wed-fri,Shift
+submit timesheet every other fri 5pm,recurring,timed,Personal,2026-12-04,17:00,,default,0,,,biweekly,Submit timesheet
+pick up kids mon & wed 3:15,recurring,timed,Personal,2026-11-30,15:15,,default,0,,,mon-wed,Pick up kids
+soccer practice tues thurs 5:30pm,recurring,timed,Personal,2026-12-01,17:30,,default,0,,,tue-thu,Soccer practice
+trash out every thursday nite,recurring,date_only,Personal,2026-12-03,,,default,0,,,weekly,Trash out
+send invoice 1st of each month,recurring,date_only,Personal,2026-12-01,,,default,0,,,monthly,Send invoice
+email recruiters every monday,recurring,date_only,Recruiting,2026-11-30,,,default,0,,,weekly,Email recruiters
+apply to 3 jobs every weekday,recurring,date_only,Recruiting,2026-11-30,,,default,0,,,weekdays,Apply to jobs
+leetcode daily 8pm,recurring,timed,Recruiting,2026-11-29,20:00,,default,0,,,daily,Leetcode
+mock interview every sat 11am,recurring,timed,Recruiting,2026-12-05,11:00,,default,0,,,weekly,Mock interview
+check linkedin mon wed fri,recurring,date_only,Recruiting,2026-11-30,,,default,0,,,mon-wed-fri,Check LinkedIn
+review cs2680 notes every fri,recurring,date_only,CS2680,2026-12-04,,,default,0,,,weekly,Review notes
+cs2680 section every wed 4pm for 50 min,recurring,timed,CS2680,2026-12-02,16:00,50,default,0,,,weekly,CS2680 section
+renew registration every june 12,recurring,date_only,Personal,2027-06-12,,,default,0,,,yearly,Renew registration
+dad's bday every oct 21,recurring,date_only,Personal,2027-10-21,,,default,0,,,yearly,Dad's birthday
+feed fish daily,recurring,date_only,Personal,2026-11-29,,,default,0,,,daily,Feed fish
+"pay rent every month on the 1st, remind me 3 days before",recurring,date_only,Personal,2026-12-01,,,4320,0,,,monthly,Pay rent
+last day of every month submit hours,recurring,date_only,Personal,2026-11-30,,,default,0,,,monthly-last-day,Submit hours
+2nd tuesday of every month book club 7pm,recurring,timed,Personal,2026-12-08,19:00,,default,0,,,monthly-second-tuesday,Book club
+take antibiotics 9am every day until the 10th,recurring,timed,Personal,2026-11-30,09:00,,default,0,,,daily-until-2026-12-10,Take antibiotics
+biweekly paycheck budgeting fri,recurring,date_only,Personal,2026-12-04,,,default,0,,,biweekly,Paycheck budgeting
+the weekly report is due friday,explicit,date_only,Personal,2026-12-04,,,default,0,,,none,Weekly report
+"tuesdays are my busy day, finish pset tuesday",explicit,date_only,CS2680,2026-12-01,,,default,0,,,none,Finish pset
+"every time I see the dentist I forget, dentist thu 3pm",explicit,timed,Personal,2026-12-03,15:00,,default,0,,,none,Dentist
+daily planner refill,explicit,ongoing,Personal,,,,default,0,,,none,Refill planner
+buy a weekly pill organizer,explicit,ongoing,Personal,,,,default,0,,,none,Buy pill organizer
+monthly budget spreadsheet due dec 5,explicit,date_only,Personal,2026-12-05,,,default,0,,,none,Monthly budget spreadsheet
+annual review mtg dec 9 2pm,explicit,timed,Personal,2026-12-09,14:00,,default,0,,,none,Annual review
+email prof about the weekly quiz fri,explicit,date_only,CS2680,2026-12-04,,,default,0,,,none,Email prof
+"every other week is brutal, just do lab 4 by wed",explicit,date_only,CS2680,2026-12-02,,,default,0,,,none,Lab 4
+daily standup notes to send tmrw 9am,explicit,timed,Personal,2026-11-30,09:00,,default,0,,,none,Send standup notes
+"weekends are for sleeping, book flight home sat",explicit,date_only,Personal,2026-12-05,,,default,0,,,none,Book flight home
+pick up the monthly pass at the station thursday,explicit,date_only,Personal,2026-12-03,,,default,0,,,none,Pick up monthly pass
+"return library books, due every 3 weeks lol, due dec 14",explicit,date_only,Personal,2026-12-14,,,default,0,,,none,Return library books
+weekly sync notes - write them up tonight,explicit,date_only,Personal,2026-11-29,,,default,0,,,none,Write sync notes
+annual physical dr kim jan 6 10am,explicit,timed,Personal,2027-01-06,10:00,,default,0,,,none,Annual physical
+"every question on the midterm review sheet, finish by monday",explicit,date_only,CS2680,2026-11-30,,,default,0,,,none,Midterm review sheet
+biweekly newsletter draft due thursday 5pm,explicit,timed,Personal,2026-12-03,17:00,,default,0,,,none,Newsletter draft
+"mon-fri hrs at the cafe went fine, send invoice friday",explicit,date_only,Personal,2026-12-04,,,default,0,,,none,Send invoice
+daily double at the arcade w/ sam sat 2pm,explicit,timed,Personal,2026-12-05,14:00,,default,0,,,none,Arcade
+"thank you email to acme recruiter, they said weekly updates, send tmrw",explicit,date_only,Recruiting,2026-11-30,,,default,0,,,none,Thank-you email
+everyday carry bag - order new one,explicit,ongoing,Personal,,,,default,0,,,none,Order new bag
+weekly wrap up slides for sec 3 due weds noon,explicit,timed,CS2680,2026-12-02,12:00,,default,0,,,none,Wrap-up slides
+"call insurance, tried twice already, tmrw 2pm",explicit,timed,Personal,2026-11-30,14:00,,default,0,,,none,Call insurance
+"every semester i forget, drop form due dec 11",explicit,date_only,Personal,2026-12-11,,,default,0,,,none,Submit drop form
+renew parking permit by first monday of jan,explicit,date_only,Personal,2027-01-04,,,default,0,,,none,Renew parking permit
+haircut dec 10 11am,explicit,timed,Personal,2026-12-10,11:00,,default,0,,,none,Haircut
+pick up package tmrw,explicit,date_only,Personal,2026-11-30,,,default,0,,,none,Pick up package
+cs2680 project proposal due dec 7 11:59pm,explicit,timed,CS2680,2026-12-07,23:59,,default,0,,,none,Project proposal
+grocery run sat 10am,explicit,timed,Personal,2026-12-05,10:00,,default,0,,,none,Groceries
+career fair thurs 1-4pm,explicit,timed,Recruiting,2026-12-03,13:00,180,default,0,,,none,Career fair
+buy xmas gifts,explicit,ongoing,Personal,,,,default,0,,,none,Buy gifts
+call mom tonight 8pm,explicit,timed,Personal,2026-11-29,20:00,,default,0,,,none,Call mom
+return amazon package by dec 3,explicit,date_only,Personal,2026-12-03,,,default,0,,,none,Return package
+resume review w/ career center wed 10am 30 min,explicit,timed,Recruiting,2026-12-02,10:00,30,default,0,,,none,Resume review
+vet appt for luna dec 14 9:15am,explicit,timed,Personal,2026-12-14,09:15,,default,0,,,none,Vet appointment

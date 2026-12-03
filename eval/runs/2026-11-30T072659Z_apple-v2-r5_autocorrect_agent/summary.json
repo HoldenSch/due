@@ -1,0 +1,63 @@
+{
+  "askPrecision" : 0.8888888888888888,
+  "askRecall" : 1,
+  "byStratum" : {
+    "ambiguous_phrase" : [
+      4,
+      4
+    ],
+    "category_tricky" : [
+      5,
+      6
+    ],
+    "date_only" : [
+      8,
+      8
+    ],
+    "explicit" : [
+      14,
+      14
+    ],
+    "explicit_reminder" : [
+      2,
+      4
+    ],
+    "missing_date" : [
+      3,
+      4
+    ],
+    "ongoing" : [
+      3,
+      6
+    ],
+    "relative_day" : [
+      7,
+      7
+    ],
+    "weekday" : [
+      7,
+      7
+    ]
+  },
+  "categoryAccuracy" : 0.9,
+  "costPerItemUSD" : 0,
+  "dateAccuracy" : 0.9833333333333333,
+  "errors" : 0,
+  "escalationRate" : 0,
+  "finalAccuracy" : 0.8833333333333333,
+  "finalCI95" : [
+    0.7782097940014185,
+    0.9423235259654994
+  ],
+  "kindAccuracy" : 0.9833333333333333,
+  "label" : "apple-v2-r5_autocorrect_agent",
+  "latencyP50" : 1.9449440240859985,
+  "latencyP95" : 2.086263060569763,
+  "n" : 60,
+  "questionsPerItem" : 0.15,
+  "silentErrorRate" : 0,
+  "strictAccuracy" : 0.8833333333333333,
+  "timeAccuracy" : 0.9833333333333333,
+  "totalCostUSD" : 0,
+  "unnecessaryAskRate" : 0.019230769230769232
+}

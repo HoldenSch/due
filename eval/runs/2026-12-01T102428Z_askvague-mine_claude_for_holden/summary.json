@@ -1,0 +1,63 @@
+{
+  "askPrecision" : 1,
+  "askRecall" : 0.8666666666666667,
+  "byStratum" : {
+    "ambiguous_phrase" : [
+      9,
+      14
+    ],
+    "category_tricky" : [
+      6,
+      6
+    ],
+    "date_only" : [
+      16,
+      16
+    ],
+    "explicit" : [
+      20,
+      20
+    ],
+    "explicit_reminder" : [
+      11,
+      12
+    ],
+    "messy" : [
+      11,
+      12
+    ],
+    "ongoing" : [
+      14,
+      16
+    ],
+    "relative_day" : [
+      11,
+      11
+    ],
+    "weekday" : [
+      7,
+      7
+    ]
+  },
+  "categoryAccuracy" : 0.9385964912280702,
+  "costPerItemUSD" : 4.224259649122808e-05,
+  "dateAccuracy" : 1,
+  "errors" : 0,
+  "escalationRate" : 0.008771929824561403,
+  "finalAccuracy" : 0.9210526315789473,
+  "finalCI95" : [
+    0.8567410271260312,
+    0.957911862855096
+  ],
+  "kindAccuracy" : 1,
+  "label" : "askvague-mine_claude_for_holden",
+  "latencyP50" : 0.5348809957504272,
+  "latencyP95" : 0.7364330291748047,
+  "n" : 114,
+  "questionsPerItem" : 0.11403508771929824,
+  "silentErrorRate" : 0.008771929824561403,
+  "strictAccuracy" : 0.9122807017543859,
+  "timeAccuracy" : 0.9912280701754386,
+  "totalCostUSD" : 0.0048156560000000015,
+  "unnecessaryAskRate" : 0
+}

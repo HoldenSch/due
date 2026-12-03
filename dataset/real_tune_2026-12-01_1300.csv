@@ -1,0 +1,11 @@
+input,stratum,kind,category,date,time,duration_min,reminders_min,should_ask,ask_reason,answer_if_asked,repeat,title
+apply for jobs tmrw,tune,date_only,Recruiting,2026-12-02,,,default,0,,,,
+send out a reminder email for product lab tmrw morning when I wake up,tune,timed,Personal/CS2680,2026-12-02,09:00,,default,0,,,,
+Hit legs at the gym today at 3:30pm,tune,timed,Personal,2026-12-01,15:30,,default,0,,,,
+Call grandpa sometime tmrw,tune,date_only,Personal,2026-12-02,,,default,0,,,,
+respond to meowther tn,tune,timed,Personal,2026-12-01,20:00,,default,0,,,,
+get key to room for product lab meeting monday night at 9pm,tune,timed,Personal/CS2680,2026-12-07,21:00,,default,0,,,,
+buy new soap on amazon,tune,ongoing,Personal,,,,default,0,,,,
+"haircut tmrw. remind me 1 hour, and 30 minutes before it",tune,date_only,Personal,2026-12-02,,,60 30,0,,,,
+Fill out Google team questionnaire,tune,ongoing,Recruiting,,,,default,0,,,,
+cancel claude on Feb 29th next year,tune,date_only,Personal,2027-02-28,,,default,1,,feb 28,,

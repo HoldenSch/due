@@ -1,0 +1,62 @@
+{
+  "askRecall" : 0,
+  "byStratum" : {
+    "ambiguous_phrase" : [
+      2,
+      4
+    ],
+    "date_only" : [
+      7,
+      7
+    ],
+    "explicit" : [
+      15,
+      19
+    ],
+    "explicit_reminder" : [
+      2,
+      2
+    ],
+    "messy" : [
+      2,
+      6
+    ],
+    "missing_date" : [
+      0,
+      4
+    ],
+    "ongoing" : [
+      8,
+      8
+    ],
+    "relative_day" : [
+      7,
+      8
+    ],
+    "weekday" : [
+      2,
+      2
+    ]
+  },
+  "categoryAccuracy" : 1,
+  "costPerItemUSD" : 3.0169333333333336e-05,
+  "dateAccuracy" : 0.8,
+  "errors" : 0,
+  "escalationRate" : 0,
+  "finalAccuracy" : 0.75,
+  "finalCI95" : [
+    0.627676890545152,
+    0.8422361442158816
+  ],
+  "kindAccuracy" : 0.95,
+  "label" : "direct-r4_travel_agent",
+  "latencyP50" : 0.5262809991836548,
+  "latencyP95" : 0.717195987701416,
+  "n" : 60,
+  "questionsPerItem" : 0,
+  "silentErrorRate" : 0.13333333333333333,
+  "strictAccuracy" : 0.7166666666666667,
+  "timeAccuracy" : 0.9666666666666667,
+  "totalCostUSD" : 0.0018101600000000001,
+  "unnecessaryAskRate" : 0
+}

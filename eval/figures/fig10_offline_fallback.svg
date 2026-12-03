@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 870" width="1200" height="870"><defs><pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="white"/><line x1="0" y1="0" x2="0" y2="14" stroke="#111827" stroke-width="6"/></pattern></defs><rect width="100%" height="100%" fill="white"/><text x="150" y="60" font-size="40" text-anchor="start" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">Cloud model versus the offline fallback</text>
+<line x1="150" y1="620.0" x2="1120" y2="620.0" stroke="#D1D5DB" stroke-width="2"/>
+<text x="136" y="630.0" font-size="28" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">0%</text>
+<line x1="150" y1="495.0" x2="1120" y2="495.0" stroke="#D1D5DB" stroke-width="2"/>
+<text x="136" y="505.0" font-size="28" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">25%</text>
+<line x1="150" y1="370.0" x2="1120" y2="370.0" stroke="#D1D5DB" stroke-width="2"/>
+<text x="136" y="380.0" font-size="28" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">50%</text>
+<line x1="150" y1="245.0" x2="1120" y2="245.0" stroke="#D1D5DB" stroke-width="2"/>
+<text x="136" y="255.0" font-size="28" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">75%</text>
+<line x1="150" y1="120.0" x2="1120" y2="120.0" stroke="#D1D5DB" stroke-width="2"/>
+<text x="136" y="130.0" font-size="28" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">100%</text>
+<line x1="150" y1="620" x2="1120" y2="620" stroke="#111827" stroke-width="3"/>
+<line x1="150" y1="120" x2="150" y2="620" stroke="#111827" stroke-width="3"/>
+<text x="635.0" y="720" font-size="30" text-anchor="middle" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif"></text>
+<text transform="translate(34,370.0) rotate(-90)" font-size="30" text-anchor="middle" fill="#111827" font-family="Helvetica, Arial, sans-serif">Entries correct, percent</text>
+<rect x="167.625" y="139.4805194805195" width="40" height="480.5194805194805" fill="#111827" stroke="#111827" stroke-width="3"/>
+<text x="187.625" y="131.4805194805195" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">96</text>
+<rect x="213.625" y="269.35064935064935" width="40" height="350.64935064935065" fill="url(#hatch)" stroke="#111827" stroke-width="3"/>
+<text x="233.625" y="261.35064935064935" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">70</text>
+<text x="210.625" y="656" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">Dev</text>
+<rect x="288.875" y="148.5714285714286" width="40" height="471.4285714285714" fill="#111827" stroke="#111827" stroke-width="3"/>
+<text x="308.875" y="140.5714285714286" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">94</text>
+<rect x="334.875" y="270.0" width="40" height="350.0" fill="url(#hatch)" stroke="#111827" stroke-width="3"/>
+<text x="354.875" y="262.0" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">70</text>
+<text x="331.875" y="656" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">Holdout 2</text>
+<rect x="410.125" y="127.14285714285705" width="40" height="492.85714285714295" fill="#111827" stroke="#111827" stroke-width="3"/>
+<text x="430.125" y="119.14285714285705" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">99</text>
+<rect x="456.125" y="198.5714285714285" width="40" height="421.4285714285715" fill="url(#hatch)" stroke="#111827" stroke-width="3"/>
+<text x="476.125" y="190.5714285714285" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">84</text>
+<text x="453.125" y="656" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">Holdout 4</text>
+<rect x="531.375" y="136.66666666666669" width="40" height="483.3333333333333" fill="#111827" stroke="#111827" stroke-width="3"/>
+<text x="551.375" y="128.66666666666669" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">97</text>
+<rect x="577.375" y="253.33333333333337" width="40" height="366.66666666666663" fill="url(#hatch)" stroke="#111827" stroke-width="3"/>
+<text x="597.375" y="245.33333333333337" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">73</text>
+<text x="574.375" y="656" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">Voice</text>
+<rect x="652.625" y="178.33333333333337" width="40" height="441.66666666666663" fill="#111827" stroke="#111827" stroke-width="3"/>
+<text x="672.625" y="170.33333333333337" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">88</text>
+<rect x="698.625" y="245.0" width="40" height="375.0" fill="url(#hatch)" stroke="#111827" stroke-width="3"/>
+<text x="718.625" y="237.0" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">75</text>
+<text x="695.625" y="656" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">Day-first</text>
+<rect x="773.875" y="170.0" width="40" height="450.0" fill="#111827" stroke="#111827" stroke-width="3"/>
+<text x="793.875" y="162.0" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">90</text>
+<rect x="819.875" y="211.66666666666663" width="40" height="408.33333333333337" fill="url(#hatch)" stroke="#111827" stroke-width="3"/>
+<text x="839.875" y="203.66666666666663" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">82</text>
+<text x="816.875" y="656" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">Engineer</text>
+<rect x="895.125" y="128.33333333333337" width="40" height="491.66666666666663" fill="#111827" stroke="#111827" stroke-width="3"/>
+<text x="915.125" y="120.33333333333337" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">98</text>
+<rect x="941.125" y="211.66666666666663" width="40" height="408.33333333333337" fill="url(#hatch)" stroke="#111827" stroke-width="3"/>
+<text x="961.125" y="203.66666666666663" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">82</text>
+<text x="938.125" y="656" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">Teacher</text>
+<rect x="1016.375" y="170.0" width="40" height="450.0" fill="#111827" stroke="#111827" stroke-width="3"/>
+<text x="1036.375" y="162.0" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">90</text>
+<rect x="1062.375" y="311.66666666666663" width="40" height="308.33333333333337" fill="url(#hatch)" stroke="#111827" stroke-width="3"/>
+<text x="1082.375" y="303.66666666666663" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">62</text>
+<text x="1059.375" y="656" font-size="20" text-anchor="middle" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">ESL</text>
+<text x="150" y="800" font-size="22" text-anchor="start" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">Solid: cloud model (standard). Hatched: Apple's on-device model alone.</text>
+<text x="150" y="830" font-size="22" text-anchor="start" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">Same resolver, rules and scoring. On-device is used when the cloud cannot answer and costs nothing.</text>
+<text x="150" y="860" font-size="22" text-anchor="start" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">Sets were written by assistants, not people.</text></svg>

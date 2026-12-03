@@ -1,0 +1,60 @@
+{"samples":["timed|2026-12-19|18:40|Personal","timed|2026-12-19|18:40|Personal"],"ref":"timed|2026-12-19|18:40|Personal","input":"UA 482 EWR→LHR dep 6:40pm Dec 19"}
+{"samples":["timed|2026-12-27|11:00|Personal","timed|2026-12-27|11:00|Personal"],"input":"Hotel check-out Dec 27 11am","ref":"timed|2026-12-27|11:00|Personal"}
+{"samples":["timed|2026-12-30|11:15|Personal","timed|2026-12-30|11:15|Personal"],"input":"Train to York Wed 30 Dec 11:15","ref":"timed|2026-12-30|11:15|Personal"}
+{"samples":["timed|2027-01-02|07:13|Personal","timed|2027-01-02|07:13|Personal"],"ref":"timed|2027-01-02|07:13|Personal","input":"Eurostar 2 Jan 7:13 GMT"}
+{"samples":["timed|2027-01-03|11:05|Personal","timed|2027-01-03|11:05|Personal"],"input":"return flight Jan 3 11:05 AM","ref":"timed|2027-01-03|11:05|Personal"}
+{"ref":"timed|2026-12-22|20:00|Personal","input":"dinner reservation Dec 22 8pm for 4","samples":["timed|2026-12-22|20:00|Personal","timed|2026-12-22|20:00|Personal"]}
+{"samples":["timed|2026-12-19|04:30|Personal","timed|2026-12-19|04:30|Personal"],"ref":"timed|2026-12-19|04:30|Personal","input":"airport shuttle 4:30am dec 19"}
+{"samples":["timed|2026-12-01|10:00|Personal","timed|2026-12-01|10:00|Personal"],"ref":"timed|2026-12-01|10:00|Personal","input":"visa appointment tues 10am"}
+{"ref":"timed|2026-12-23|09:00|Personal","samples":["timed|2026-12-23|09:00|Personal","timed|2026-12-23|09:00|Personal"],"input":"tour starts 9:00 sharp Dec 23"}
+{"input":"LHR T5 pickup 0915 dec 20","ref":"timed|2026-12-20|09:15|Personal","samples":["timed|2026-12-20|09:15|Personal","timed|2026-12-20|09:15|Personal"]}
+{"samples":["timed|2026-12-25|13:00|Personal","timed|2026-12-25|13:00|Personal"],"input":"Thames cruise Dec 25 1pm","ref":"timed|2026-12-25|13:00|Personal"}
+{"input":"arr LHR 6:55am GMT Dec 20","ref":"timed|2026-12-20|06:55|Personal","samples":["timed|2026-12-20|06:55|Personal","timed|2026-12-20|06:55|Personal"]}
+{"input":"Sat Dec 26 Oxford day trip coach 08:30","ref":"timed|2026-12-26|08:30|Personal","samples":["timed|2026-12-26|08:30|Personal","timed|2026-12-26|08:30|Personal"]}
+{"input":"West End show 24 Dec 7:30pm","samples":["timed|2026-12-24|19:30|Personal","timed|2026-12-24|19:30|Personal"],"ref":"timed|2026-12-24|19:30|Personal"}
+{"ref":"timed|2026-11-29|19:00|Personal","samples":["timed|2026-11-29|19:00|Personal","timed|2026-11-29|19:00|Personal"],"input":"pick up euros tonight 7pm"}
+{"input":"call bank about travel notice tmrw","ref":"date_only|2026-11-30|-|Personal","samples":["date_only|2026-11-30|-|Personal","date_only|2026-11-30|-|Personal"]}
+{"samples":["date_only|2026-12-01|-|Personal","date_only|2026-12-01|-|Personal"],"input":"get travel insurance quote in 2 days","ref":"date_only|2026-12-01|-|Personal"}
+{"input":"renew passport photo in 10 days","samples":["date_only|2026-12-09|-|Personal","date_only|2026-12-09|-|Personal"],"ref":"date_only|2026-12-09|-|Personal"}
+{"ref":"timed|2026-12-01|14:00|Personal","input":"call hotel day after tmrw 2pm","samples":["timed|2026-12-01|14:00|Personal","timed|2026-12-01|14:00|Personal"]}
+{"input":"send itinerary to mom a week from today","ref":"date_only|2026-12-06|-|Personal","samples":["date_only|2026-12-06|-|Personal","date_only|2026-12-06|-|Personal"]}
+{"input":"confirm tour booking 2 weeks from now","ref":"date_only|2026-12-13|-|Personal","samples":["date_only|2026-12-13|-|Personal","date_only|2026-12-13|-|Personal"]}
+{"ref":"timed|2026-11-29|11:42|Personal","input":"check flight status in an hour","samples":["timed|2026-11-29|11:42|Personal","timed|2026-11-29|11:42|Personal"]}
+{"ref":"date_only|2026-12-10|-|Personal","samples":["date_only|2026-12-10|-|Personal","date_only|2026-12-10|-|Personal"],"input":"book museum tickets by dec 10"}
+{"samples":["date_only|2026-12-17|-|Personal","date_only|2026-12-17|-|Personal"],"input":"pack by dec 17","ref":"date_only|2026-12-17|-|Personal"}
+{"ref":"date_only|2026-12-04|-|Personal","samples":["date_only|2026-12-04|-|Personal","date_only|2026-12-04|-|Personal"],"input":"buy oyster card by fri"}
+{"input":"mail visa documents by Tues Dec 8","ref":"date_only|2026-12-08|-|Personal","samples":["date_only|2026-12-08|-|Personal","date_only|2026-12-08|-|Personal"]}
+{"ref":"date_only|2026-12-13|-|Personal","input":"hotel balance due Dec 13","samples":["date_only|2026-12-13|-|Personal","date_only|2026-12-13|-|Personal"]}
+{"ref":"date_only|2026-12-05|-|Personal","samples":["date_only|2026-12-05|-|Personal","date_only|2026-12-05|-|Personal"],"input":"submit ESTA by 5 dec"}
+{"ref":"date_only|2026-12-14|-|Personal","samples":["date_only|2026-12-14|-|Personal","date_only|2026-12-14|-|Personal"],"input":"Edinburgh castle tickets due 14 Dec"}
+{"ref":"date_only|2026-12-02|-|Personal","input":"airbnb free cancellation ends dec 2","samples":["date_only|2026-12-02|-|Personal","date_only|2026-12-02|-|Personal"]}
+{"ref":"ongoing|-|-|Personal","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"input":"look up SIM options"}
+{"input":"download offline maps","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"ref":"ongoing|-|-|Personal"}
+{"input":"ask about travel insurance","ref":"ongoing|-|-|Personal","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"]}
+{"input":"passport expires may 2027 - renew before trip","samples":["date_only|-|-|Personal","ongoing|-|-|Personal"],"ref":"ongoing|-|-|Personal"}
+{"ref":"ongoing|-|-|Personal","input":"check if my card has foreign transaction fees","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"]}
+{"ref":"ongoing|-|-|Personal","input":"idea: day trip to Bath or Oxford?","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"]}
+{"samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"ref":"ongoing|-|-|Personal","input":"tipping norms in uk?"}
+{"input":"packing: adapter, rain jacket, warm layers","ref":"ongoing|-|-|Personal","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"]}
+{"ref":"ongoing|-|-|Personal","samples":["date_only|-|-|Personal","date_only|-|-|Personal"],"input":"pack a week before the trip"}
+{"ref":"ongoing|-|-|Personal","input":"check in online 24h before flight","samples":["date_only|-|-|Personal","ongoing|-|-|Personal"]}
+{"samples":["timed|2026-12-05|15:00|Personal","timed|2026-12-05|15:00|Personal"],"input":"taxi to airport 3pm sat","ref":"timed|2026-12-05|15:00|Personal"}
+{"samples":["timed|-|14:00|Personal","timed|-|14:00|Personal"],"ref":"timed|-|14:00|Personal","input":"museum tickets 2pm"}
+{"ref":"timed|2026-12-11|11:00|Personal","samples":["timed|2026-12-11|11:00|Personal","timed|2026-12-11|11:00|Personal"],"input":"passport photo appt next fri 11am"}
+{"samples":["timed|-|08:15|Personal","timed|-|08:15|Personal"],"input":"train to Bath 8:15","ref":"timed|-|08:15|Personal"}
+{"ref":"timed|2026-12-31|18:00|Personal","samples":["timed|2026-12-31|18:00|Personal","timed|2026-12-31|18:00|Personal"],"input":"Dec 31 flight to Rome dep 6"}
+{"samples":["date_only|2026-12-02|-|Personal","date_only|2026-12-02|-|Personal"],"input":"see tower of london wed or thu","ref":"date_only|2026-12-02|-|Personal"}
+{"samples":["timed|2026-12-28|14:10|Personal","timed|2026-12-28|14:10|Personal"],"ref":"timed|2026-12-28|14:10|Personal","input":"BA 1478 LHR→EDI dep 14:10 arr 15:35 Dec 28"}
+{"input":"Delta 2231 BOS→JFK dep 7:15am arr 8:20am Dec 18","ref":"timed|2026-12-18|07:15|Personal","samples":["timed|2026-12-18|07:15|Personal","timed|2026-12-18|07:15|Personal"]}
+{"input":"LNER KGX→EDB dep 0915 arr 1348 mon 21 Dec","ref":"timed|2026-12-21|09:15|Personal","samples":["timed|2026-12-21|09:15|Personal","timed|2026-12-21|09:15|Personal"]}
+{"ref":"timed|2026-12-29|08:55|Personal","samples":["timed|2026-12-29|08:55|Personal","timed|2026-12-29|08:55|Personal"],"input":"ferry Holyhead→Dublin dep 08:55 arr 12:10 Dec 29"}
+{"ref":"timed|2026-12-22|10:00|Personal","input":"walking tour 10-11:30am dec 22","samples":["timed|2026-12-22|10:00|Personal","timed|2026-12-22|10:00|Personal"]}
+{"input":"Natural History Museum 1–3:30pm Dec 24","ref":"timed|2026-12-24|13:00|Personal","samples":["timed|2026-12-24|13:00|Personal","timed|2026-12-24|13:00|Personal"]}
+{"ref":"timed|2026-12-09|14:00|Personal","samples":["timed|2026-12-09|14:00|Personal","timed|2026-12-09|14:00|Personal"],"input":"passport renewal appt Dec 9 2pm, remind me the day before"}
+{"samples":["date_only|2026-12-11|-|Personal","date_only|2026-12-11|-|Personal"],"input":"pay airbnb deposit by dec 11 - ping me 3 days before","ref":"date_only|2026-12-11|-|Personal"}
+{"input":"layover 3h","ref":"date_only|-|-|Personal","samples":["date_only|-|-|Personal","date_only|-|-|Personal"]}
+{"samples":["ongoing|-|-|Personal","date_only|-|-|Personal"],"input":"doors close 40 min before departure","ref":"ongoing|-|-|Personal"}
+{"ref":"ongoing|-|-|Personal","input":"arrive airport 3 hrs early","samples":["date_only|-|-|Personal","ongoing|-|-|Personal"]}
+{"ref":"date_only|2026-12-15|-|Personal","input":"currency exchange before dec 15","samples":["date_only|2026-12-15|-|Personal","date_only|2026-12-15|-|Personal"]}
+{"samples":["timed|2026-12-20|15:00|Personal","timed|2026-12-20|15:00|Personal"],"input":"Hotel check-in Dec 20 after 3pm \/ check-out Dec 27 11am","ref":"timed|2026-12-20|15:00|Personal"}
+{"ref":"timed|-|16:00|Personal","samples":["timed|-|16:00|Personal","timed|-|16:00|Personal"],"input":"Airbnb key pickup 4pm on arrival"}

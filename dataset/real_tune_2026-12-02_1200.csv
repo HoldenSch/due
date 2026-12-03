@@ -1,0 +1,21 @@
+input,stratum,kind,category,date,time,duration_min,reminders_min,should_ask,ask_reason,answer_if_asked,repeat,title
+Dinner with Charlie today from 745-945,tune,timed,Personal,2026-12-02,19:45,120,default,0,,,,Dinner with Charlie
+Do amazon return. Remind me by 12/14 in the morning,tune,timed,Personal,2026-12-14,09:00,,default,0,,,,
+look into buying new MacBook on 12/20,tune,date_only,Personal,2026-12-20,,,default,0,,,,
+Text mother to meet at her at her place tonight at 9pm,tune,timed,Personal,2026-12-02,21:00,,default,0,,,,
+CS2680 print poster by end of day Friday,tune,timed,CS2680,2026-12-04,23:59,,default,0,,,,
+Book derm appointment by tmrw,tune,date_only,Personal,2026-12-03,,,default,0,,,,
+Book physical appointmnet by tmrw,tune,date_only,Personal,2026-12-03,,,default,0,,,,
+Science and Cooking PSET due every tuesdsay at noon until mid december,tune,timed,Personal/CS2680,2026-12-08,12:00,,default,0,,,weekly,
+Pick classes toady,tune,date_only,Personal,2026-12-02,,,default,0,,,,
+Remind people to buy party ticket today at 4:55pm,tune,timed,Personal,2026-12-02,16:55,,default,0,,,,
+Book pickleball by tonight,tune,timed,Personal,2026-12-02,20:00,,default,0,,,,
+Book at haircut by tmrw,tune,date_only,Personal,2026-12-03,,,default,0,,,,
+fill out Google team match questionnaire by 12/20,tune,date_only,Recruiting,2026-12-20,,,default,0,,,,
+Charge fitbit tn at 9pm,tune,timed,Personal,2026-12-02,21:00,,default,0,,,,
+Derm appointmnet 12/27 from 9-10pm at kasier honolulu,tune,timed,Personal,2026-12-27,09:00,60,default,0,,,,
+Dinner with Oonk parents 1/3 at 6pm,tune,timed,Personal,2027-01-03,18:00,,default,0,,,,Dinner with Oonk parents
+Show charlie crimson article tn at 6pm,tune,timed,Personal,2026-12-02,18:00,,default,0,,,,
+Followup on product lab merch hours hoodies,tune,ongoing,Personal/CS2680,,,,default,0,,,,
+Justin Grad part 10pm - 1 am on Friday,tune,timed,Personal,2026-12-04,22:00,180,default,0,,,,
+Record video for justin by 11:50pm on Thursday,tune,timed,Personal,2026-12-03,23:50,,default,0,,,,

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 870" width="1200" height="870"><defs><pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="white"/><line x1="0" y1="0" x2="0" y2="14" stroke="#111827" stroke-width="6"/></pattern></defs><rect width="100%" height="100%" fill="white"/><text x="150" y="60" font-size="40" text-anchor="start" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">Corrections memory: edits needed per item</text>
+<line x1="150" y1="620.0" x2="1000" y2="620.0" stroke="#D1D5DB" stroke-width="2"/>
+<text x="136" y="630.0" font-size="28" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">0.0</text>
+<line x1="150" y1="453.33333333333337" x2="1000" y2="453.33333333333337" stroke="#D1D5DB" stroke-width="2"/>
+<text x="136" y="463.33333333333337" font-size="28" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">0.5</text>
+<line x1="150" y1="286.6666666666667" x2="1000" y2="286.6666666666667" stroke="#D1D5DB" stroke-width="2"/>
+<text x="136" y="296.6666666666667" font-size="28" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">1.0</text>
+<line x1="150" y1="120.0" x2="1000" y2="120.0" stroke="#D1D5DB" stroke-width="2"/>
+<text x="136" y="130.0" font-size="28" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">1.5</text>
+<line x1="150" y1="620" x2="1000" y2="620" stroke="#111827" stroke-width="3"/>
+<line x1="150" y1="120" x2="150" y2="620" stroke="#111827" stroke-width="3"/>
+<text x="575.0" y="720" font-size="30" text-anchor="middle" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">Items entered (blocks of 10)</text>
+<text transform="translate(34,370.0) rotate(-90)" font-size="30" text-anchor="middle" fill="#111827" font-family="Helvetica, Arial, sans-serif">Corrections per item</text>
+<text x="256.25" y="668" font-size="26" text-anchor="middle" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">1-10</text>
+<text x="468.75" y="668" font-size="26" text-anchor="middle" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">11-20</text>
+<text x="681.25" y="668" font-size="26" text-anchor="middle" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">21-30</text>
+<text x="893.75" y="668" font-size="26" text-anchor="middle" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">31-40</text>
+<path d="M256.2,220.0 L468.8,386.7 L681.2,320.0 L893.8,353.3" fill="none" stroke="#6B7280" stroke-width="7" stroke-dasharray="14 10"/>
+<rect x="245.25" y="209.00000000000006" width="22" height="22" fill="white" stroke="#6B7280" stroke-width="5"/>
+<rect x="457.75" y="375.6666666666667" width="22" height="22" fill="white" stroke="#6B7280" stroke-width="5"/>
+<rect x="670.25" y="309.0" width="22" height="22" fill="white" stroke="#6B7280" stroke-width="5"/>
+<rect x="882.75" y="342.3333333333333" width="22" height="22" fill="white" stroke="#6B7280" stroke-width="5"/>
+<text x="917.75" y="363.3333333333333" font-size="32" text-anchor="start" font-weight="700" fill="#6B7280" font-family="Helvetica, Arial, sans-serif">memory off</text>
+<path d="M256.2,420.0 L468.8,620.0 L681.2,620.0 L893.8,620.0" fill="none" stroke="#0369A1" stroke-width="7"/>
+<circle cx="256.25" cy="420.0" r="12" fill="#0369A1"/>
+<circle cx="468.75" cy="620.0" r="12" fill="#0369A1"/>
+<circle cx="681.25" cy="620.0" r="12" fill="#0369A1"/>
+<circle cx="893.75" cy="620.0" r="12" fill="#0369A1"/>
+<text x="917.75" y="598.0" font-size="32" text-anchor="start" font-weight="700" fill="#0369A1" font-family="Helvetica, Arial, sans-serif">memory on</text>
+<text x="150" y="800" font-size="22" text-anchor="start" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">A simulated user with hidden preferences (study groups are Personal, interviews get 2-day reminders).</text>
+<text x="150" y="830" font-size="22" text-anchor="start" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">One simulated user, not human data.</text></svg>

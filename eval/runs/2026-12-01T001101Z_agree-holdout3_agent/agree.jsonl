@@ -1,0 +1,70 @@
+{"samples":["timed|2026-12-14|09:15|Personal","timed|2026-12-14|09:15|Personal"],"ref":"timed|2026-12-14|09:15|Personal","input":"Physiotherapy session at the Longwood clinic on 12\/14 at 9:15 AM"}
+{"input":"Submit the final project proposal for CS2680 on 14 Dec at 17:30","ref":"timed|2026-12-14|17:30|CS2680","samples":["timed|2026-12-14|17:30|CS2680","timed|2026-12-14|17:30|CS2680"]}
+{"input":"Career fair at the Science Center on December 3rd, 2026 from 10:00 to 13:00","ref":"timed|2026-12-03|10:00|Recruiting","samples":["timed|2026-12-03|10:00|Recruiting","timed|2026-12-03|10:00|Recruiting"]}
+{"input":"Interview with the Stripe recruiter, 2026-12-09 at 13:30","ref":"timed|2026-12-09|13:30|Recruiting","samples":["timed|2026-12-09|13:30|Recruiting","timed|2026-12-09|13:30|Recruiting"]}
+{"ref":"timed|2026-12-02|14:30|CS2680","samples":["timed|2026-12-02|14:30|CS2680","timed|2026-12-02|14:30|CS2680"],"input":"The CS2680 guest lecture is on Dec. 2 at 2:30 pm in Science Center B"}
+{"ref":"timed|2026-12-05|19:00|Personal","input":"Dinner with my parents at the Italian restaurant on 5 December at 7 in the evening","samples":["timed|2026-12-05|19:00|Personal","timed|2026-12-05|19:00|Personal"]}
+{"input":"My flight to Chicago departs on December 20th at 6:45 am","ref":"timed|2026-12-20|06:45|Personal","samples":["timed|2026-12-20|06:45|Personal","timed|2026-12-20|06:45|Personal"]}
+{"ref":"timed|2026-12-07|15:00|Recruiting","input":"Resume review appointment with Career Services on 12\/7 at 3:00 pm","samples":["timed|2026-12-07|15:00|Recruiting","timed|2026-12-07|15:00|Recruiting"]}
+{"input":"On Friday, December 4, at quarter to five in the afternoon, I should pick up my laptop from the repair shop","ref":"timed|2026-12-04|16:45|Personal","samples":["timed|2026-12-04|16:45|Personal","timed|2026-12-04|16:45|Personal"]}
+{"samples":["timed|2026-12-01|09:00|CS2680","timed|2026-12-01|09:00|CS2680"],"input":"TA training session on 2026-12-01 at 09:00","ref":"timed|2026-12-01|09:00|CS2680"}
+{"ref":"timed|2026-12-06|10:30|Personal","samples":["timed|2026-12-06|10:30|Personal","timed|2026-12-06|10:30|Personal"],"input":"Coffee with my cousin at Tatte on December 6th at 10:30am"}
+{"ref":"timed|2026-12-10|18:00|Recruiting","samples":["timed|2026-12-10|18:00|Recruiting","timed|2026-12-10|18:00|Recruiting"],"input":"Networking event hosted by the alumni association on 12\/10 at 18:00 at the Faculty Club"}
+{"samples":["timed|2026-12-15|10:00|CS2680","timed|2026-12-15|10:00|CS2680"],"input":"Final project presentation for CS2680 on Dec 15 at 10 am","ref":"timed|2026-12-15|10:00|CS2680"}
+{"input":"Doctor's appointment on 11\/30 at 8:30","ref":"timed|2026-11-30|08:30|Personal","samples":["timed|2026-11-30|08:30|Personal","timed|2026-11-30|08:30|Personal"]}
+{"ref":"date_only|2026-12-04|-|Personal","input":"Please remind me to return the library books on coming Friday","samples":["date_only|2026-12-04|-|Personal","date_only|2026-12-04|-|Personal"]}
+{"input":"I have to hand in my reference letter request form in 10 days","ref":"date_only|2026-12-09|-|Recruiting","samples":["date_only|2026-12-09|-|Recruiting","date_only|2026-12-09|-|Recruiting"]}
+{"samples":["timed|2026-12-01|11:00|Personal","timed|2026-12-01|11:00|Personal"],"input":"The day after tomorrow at 11 in the morning I need to drop off the visa documents at the international office","ref":"timed|2026-12-01|11:00|Personal"}
+{"ref":"timed|2026-11-30|08:30|Recruiting","input":"Tomorrow morning at 8:30 I have a call with the recruiter from Bloomberg","samples":["timed|2026-11-30|08:30|Recruiting","timed|2026-11-30|08:30|Recruiting"]}
+{"samples":["timed|2026-12-01|18:00|CS2680","timed|2026-12-01|18:00|CS2680"],"ref":"timed|2026-12-01|18:00|CS2680","input":"In two days at 6 pm I will meet the CS2680 study group at Lamont library"}
+{"samples":["timed|2026-11-29|21:00|Personal","timed|2026-11-29|21:00|Personal"],"input":"Tonight at 9 o'clock I will call my family in Seoul","ref":"timed|2026-11-29|21:00|Personal"}
+{"input":"In three weeks I must renew my residence permit","ref":"date_only|2026-12-20|-|Personal","samples":["date_only|2026-12-20|-|Personal","date_only|2026-12-20|-|Personal"]}
+{"samples":["timed|2026-12-02|10:00|CS2680","timed|2026-12-02|10:00|CS2680"],"input":"On coming Wednesday at 10 o'clock in morning, please schedule the TA meeting for CS2680","ref":"timed|2026-12-02|10:00|CS2680"}
+{"input":"A week from tomorrow at 2:15 pm I have a mock interview with the career center","ref":"timed|2026-12-07|14:15|Recruiting","samples":["timed|2026-12-07|14:15|Recruiting","timed|2026-12-07|14:15|Recruiting"]}
+{"ref":"date_only|2026-12-01|-|Recruiting","input":"The day after tomorrow I should email Professor Chen to ask for a recommendation letter","samples":["date_only|2026-12-01|-|Recruiting","date_only|2026-12-01|-|Recruiting"]}
+{"input":"Two weeks from today at 16:00 I need to attend the department holiday party","ref":"timed|2026-12-13|16:00|Personal","samples":["timed|2026-12-13|16:00|Personal","timed|2026-12-13|16:00|Personal"]}
+{"samples":["timed|2026-12-05|12:00|Personal","timed|2026-12-05|12:00|Personal"],"input":"This coming Saturday at noon I will go to the farmers' market near Davis Square","ref":"timed|2026-12-05|12:00|Personal"}
+{"samples":["date_only|2026-12-04|-|Personal","date_only|2026-12-04|-|Personal"],"input":"The literature review for my thesis seminar is due by Friday","ref":"date_only|2026-12-04|-|Personal"}
+{"samples":["date_only|2026-12-11|-|CS2680","date_only|2026-12-11|-|CS2680"],"input":"Submit CS2680 Assignment 4 no later than December 11th","ref":"date_only|2026-12-11|-|CS2680"}
+{"input":"The application for the summer research internship at MIT Lincoln Lab is due 12\/18","samples":["date_only|2026-12-18|-|Recruiting","date_only|2026-12-18|-|Recruiting"],"ref":"date_only|2026-12-18|-|Recruiting"}
+{"input":"The electricity bill must be paid by the 7th of December","ref":"date_only|2026-12-07|-|Personal","samples":["date_only|2026-12-07|-|Personal","date_only|2026-12-07|-|Personal"]}
+{"input":"Peer review of the CS2680 project reports is due on Wednesday","ref":"date_only|2026-12-02|-|CS2680","samples":["date_only|2026-12-02|-|CS2680","date_only|2026-12-02|-|CS2680"]}
+{"input":"Please upload my transcript to the Goldman Sachs application portal by 20 December","samples":["date_only|2026-12-20|-|Recruiting","date_only|2026-12-20|-|Recruiting"],"ref":"date_only|2026-12-20|-|Recruiting"}
+{"samples":["date_only|2026-11-30|-|Personal","date_only|2026-11-30|-|Personal"],"ref":"date_only|2026-11-30|-|Personal","input":"Return the borrowed camera to the media lab by Monday"}
+{"input":"Grades for the CS2680 homework 3 submissions need to be posted by Dec 9th","ref":"date_only|2026-12-09|-|CS2680","samples":["date_only|2026-12-09|-|CS2680","date_only|2026-12-09|-|CS2680"]}
+{"ref":"ongoing|-|-|CS2680","input":"Chapter 5 outline, 3 sections left","samples":["ongoing|-|-|CS2680","ongoing|-|-|CS2680"]}
+{"ref":"ongoing|-|-|Personal","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"input":"Read 2 papers a week for the thesis literature review"}
+{"ref":"ongoing|-|-|CS2680","samples":["ongoing|-|-|CS2680","ongoing|-|-|CS2680"],"input":"Idea for the CS2680 project: compare caching strategies across 4 different model sizes"}
+{"input":"Remember to ask Prof. Alvarez whether she could write a recommendation letter for my PhD applications","ref":"ongoing|-|-|Recruiting","samples":["ongoing|-|-|Recruiting","ongoing|-|-|Recruiting"]}
+{"input":"Things to bring to the career fair: 20 printed resumes, a notebook, and the portfolio link","ref":"ongoing|-|-|Recruiting","samples":["ongoing|-|-|Recruiting","ongoing|-|-|Recruiting"]}
+{"ref":"ongoing|-|-|CS2680","samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"input":"Look into whether the 2nd floor study rooms in Lamont can be booked in advance"}
+{"ref":"ongoing|-|-|CS2680","samples":["ongoing|-|-|CS2680","ongoing|-|-|CS2680"],"input":"Keep an eye on the CS2680 Piazza for announcements about the Monday extension policy"}
+{"ref":"ongoing|-|-|Personal","samples":["timed|2026-11-29|11:00|Personal","ongoing|-|-|Personal"],"input":"Try to sleep before 11 and walk 30 minutes every day"}
+{"ref":"ongoing|-|-|Recruiting","samples":["ongoing|-|-|Recruiting","ongoing|-|-|Recruiting"],"input":"Update my LinkedIn profile with the 2 new projects from this semester"}
+{"samples":["ongoing|-|-|Personal","ongoing|-|-|Personal"],"input":"Gift ideas for my sister's birthday: scarf, books, tea set","ref":"ongoing|-|-|Personal"}
+{"input":"Meet with Prof. Alvarez in Pierce 213 on Thursday at 4 to go over the thesis outline","ref":"timed|2026-12-03|16:00|Personal","samples":["timed|2026-12-03|16:00|Personal","timed|2026-12-03|16:00|Personal"]}
+{"ref":"timed|2026-12-07|15:00|CS2680","samples":["timed|2026-12-07|15:00|CS2680","timed|2026-12-07|15:00|CS2680"],"input":"Please book the TA office hours for CS2680 next Monday at 3 pm"}
+{"input":"Submit the signed offer letter to Fidelity on the day after next Monday","ref":"date_only|2026-12-07|-|Personal","samples":["date_only|2026-12-07|-|Recruiting","date_only|2026-12-07|-|Personal"]}
+{"input":"Let's plan a hiking trip this weekend with my labmates","ref":"date_only|2026-12-05|-|Personal","samples":["date_only|2026-12-05|-|Personal","date_only|2026-12-05|-|Personal"]}
+{"ref":"date_only|-|-|CS2680","input":"I need to finish the CS2680 project report before the end of this month","samples":["date_only|-|-|CS2680","date_only|-|-|CS2680"]}
+{"samples":["date_only|-|-|Recruiting","date_only|-|-|Recruiting"],"ref":"date_only|-|-|Recruiting","input":"Schedule an informational interview with an alum from Bain"}
+{"input":"Birthday dinner for my roommate, still need to pick a day","samples":["date_only|-|-|Personal","date_only|-|-|Personal"],"ref":"date_only|-|-|Personal"}
+{"ref":"date_only|2026-12-07|-|Recruiting","samples":["date_only|2026-12-07|-|Recruiting","date_only|2026-12-07|-|Recruiting"],"input":"Call the recruiter back sometime next week"}
+{"samples":["timed|2026-12-02|14:00|CS2680","timed|2026-12-02|14:00|CS2680"],"ref":"timed|2026-12-02|14:00|CS2680","input":"Team meeting with my CS2680 project group on Dec 2 from 2 to 3:30, please remind me an hour before"}
+{"ref":"timed|2026-12-10|15:00|Recruiting","input":"Remind me 2 days before and 1 hour before the mock interview with McKinsey on Dec 10 at 3 pm","samples":["timed|2026-12-10|15:00|Recruiting","timed|2026-12-10|15:00|Recruiting"]}
+{"samples":["timed|2026-12-09|18:00|CS2680","timed|2026-12-09|18:00|CS2680"],"ref":"timed|2026-12-09|18:00|CS2680","input":"I will host a review session for the CS2680 final on Wednesday, Dec 9 at 6 pm for 90 minutes"}
+{"input":"Grad school info session by the career center on 12\/3 from 11:00 to 12:15","samples":["timed|2026-12-03|11:00|Recruiting","timed|2026-12-03|11:00|Recruiting"],"ref":"timed|2026-12-03|11:00|Recruiting"}
+{"input":"Please notify me 30 minutes before my Zoom interview with Datadog on Tuesday at 14:00, it should last 45 minutes","ref":"timed|2026-12-01|14:00|Recruiting","samples":["timed|2026-12-01|14:00|Recruiting","timed|2026-12-01|14:00|Recruiting"]}
+{"samples":["date_only|2027-01-15|-|Recruiting","date_only|2027-01-15|-|Recruiting"],"input":"Remind me 3 days before the application deadline of January 15 for the Meta internship","ref":"date_only|2027-01-15|-|Recruiting"}
+{"samples":["timed|2026-12-03|09:30|CS2680","timed|2026-12-03|09:30|CS2680"],"input":"I will run the CS2680 lab section for 50 minutes on Thursday at 9:30 am, notify me at 8:45","ref":"timed|2026-12-03|09:30|CS2680"}
+{"samples":["timed|2026-12-17|08:00|Personal","timed|2026-12-17|08:00|Personal"],"input":"Dental cleaning on Dec 17 at 8 am, about 40 minutes, remind me the evening before at 8 pm","ref":"timed|2026-12-17|08:00|Personal"}
+{"input":"Every other Wednesday at 3 pm I run the grading session for CS2680, starting this Wednesday","ref":"timed|2026-12-02|15:00|CS2680","samples":["timed|2026-12-02|15:00|CS2680","timed|2026-12-02|15:00|CS2680"]}
+{"ref":"date_only|2026-12-03|-|Personal","samples":["date_only|2026-12-03|-|Personal","date_only|2026-12-03|-|Personal"],"input":"On the 3rd of every month I have to pay the storage unit"}
+{"samples":["timed|2026-12-02|12:00|Personal","timed|2026-12-02|12:00|Personal"],"input":"Lunch with my advisor at noon on Wednesday","ref":"timed|2026-12-02|12:00|Personal"}
+{"ref":"timed|2026-12-10|23:59|Recruiting","input":"The scholarship portal closes at 12 midnight on Dec 10","samples":["timed|2026-12-10|23:59|Recruiting","timed|2026-12-10|23:59|Personal"]}
+{"ref":"timed|2026-12-03|09:30|CS2680","input":"Weekly sync with the CS2680 TA coordinator on Thursday at half past 9 in the morning","samples":["timed|2026-12-03|09:30|CS2680","timed|2026-12-03|09:30|CS2680"]}
+{"ref":"timed|2026-12-03|10:00|Recruiting","samples":["timed|2026-12-03|10:00|Recruiting","timed|2026-12-03|10:00|Recruiting"],"input":"Have coffee with the CS2680 professor to talk about internship opportunities on Thursday at 10 am"}
+{"samples":["date_only|2026-12-02|-|CS2680","date_only|2026-12-02|-|Recruiting"],"input":"Write the recommendation request email to Prof. Alvarez, who also teaches CS2680, by Wednesday","ref":"date_only|2026-12-02|-|Recruiting"}
+{"ref":"timed|2026-12-09|17:00|CS2680","samples":["timed|2026-12-09|17:00|CS2680","timed|2026-12-09|17:00|CS2680"],"input":"Attend the tech talk on Dec 9 at 5 pm by a Google engineer, hosted by the CS2680 course staff"}
+{"input":"Lunch with the alum from my old company on Friday at 12:30 to catch up","ref":"timed|2026-12-04|12:30|Recruiting","samples":["timed|2026-12-04|12:30|Recruiting","timed|2026-12-04|12:30|Recruiting"]}
+{"input":"Prepare a demo of my CS2680 project to show at the hiring event on December 11th at 4 pm","ref":"timed|2026-12-11|16:00|Recruiting","samples":["timed|2026-12-11|16:00|CS2680","timed|2026-12-11|16:00|Recruiting"]}

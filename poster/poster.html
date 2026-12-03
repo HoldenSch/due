@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Due: type a sentence, get a calendar entry</title>
+<style>
+  /* 36 x 24 inch landscape. Change the next line (and nothing else) for another board size. */
+  @page { size: 36in 24in; margin: 0; }
+  /* Palette and shapes copied from the app's Theme.swift */
+  :root {
+    --bg: #F6F7F9; --card: #ffffff; --line: #E6E8EE; --ink: #111827; --muted: #6B7280; --faint: #A0A6B2;
+    --accent: #73BFFF; --ok: #22C98A; --hot: #F0457A;
+    --blue: #29A8F3; --violet: #7059F0; --amber: #F2A23A; --green: #22B07D; --pink: #E5558A;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif; height: 2304px; overflow: hidden; }
+  .poster { width: 3456px; height: 2304px; padding: 48px 80px 40px; display: grid; grid-template-rows: auto 1fr auto; gap: 28px; overflow: hidden; }
+  .mono { font-family: "SF Mono", Menlo, Consolas, monospace; }
+
+  .eyebrow { font-size: 26px; font-weight: 700; letter-spacing: 5px; text-transform: uppercase; color: var(--faint); }
+  header { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 60px; }
+  h1 { font-size: 118px; line-height: 1; letter-spacing: -4px; margin: 10px 0 0; font-weight: 800; }
+  h1 span { color: var(--violet); }
+  .tag { font-size: 36px; color: var(--muted); margin-top: 14px; line-height: 1.28; max-width: 2500px; }
+  .tag b { color: var(--ink); }
+  .legend { display: flex; gap: 14px; margin-top: 16px; flex-wrap: wrap; }
+  .chip { font-size: 25px; font-weight: 700; padding: 6px 20px; border-radius: 999px; display: inline-flex; align-items: center; gap: 10px; }
+  .chip i { width: 14px; height: 14px; border-radius: 50%; display: inline-block; }
+  .chip.v { background: #ECE9FE; color: #4A35C9; } .chip.v i { background: var(--violet); }
+  .chip.b { background: #DDF1FE; color: #0D6AA8; } .chip.b i { background: var(--blue); }
+  .chip.a { background: #FDEFD9; color: #9A5A0A; } .chip.a i { background: var(--amber); }
+  .who { text-align: right; font-size: 30px; line-height: 1.4; color: var(--muted); }
+  .who b { display: inline-block; background: var(--ink); color: #fff; font-size: 38px; padding: 8px 28px; border-radius: 999px; margin-bottom: 8px; }
+
+  main { display: grid; grid-template-columns: 0.93fr 1.32fr 0.95fr; gap: 28px; min-height: 0; }
+  .col { display: flex; flex-direction: column; gap: 22px; min-height: 0; }
+  .card { background: var(--card); border: 2px solid var(--line); border-radius: 40px; padding: 26px 34px 26px; box-shadow: 0 6px 24px rgba(17,24,39,0.05); }
+  .label { font-size: 23px; font-weight: 700; letter-spacing: 4px; text-transform: uppercase; color: var(--faint); margin: 0 0 6px; }
+  h2 { font-size: 52px; margin: 0 0 10px; letter-spacing: -1.6px; line-height: 1.05; font-weight: 800; }
+  p, li { font-size: 28px; line-height: 1.27; margin: 0 0 8px; }
+  ul { margin: 4px 0 0; padding-left: 34px; }
+  li { margin-bottom: 6px; }
+  .small { font-size: 24px; color: var(--muted); line-height: 1.28; }
+  b { font-weight: 700; }
+  .lead { font-size: 29px; }
+
+  /* rows like the app's ItemRow: colored bar + trailing value */
+  .row { display: grid; grid-template-columns: 12px 1fr auto; gap: 18px; align-items: center; background: #fff; border: 2px solid var(--line); border-radius: 26px; padding: 12px 22px 12px 14px; margin-bottom: 9px; }
+  .row .bar { align-self: stretch; border-radius: 8px; min-height: 52px; }
+  .row .t { font-size: 27px; font-weight: 700; line-height: 1.15; }
+  .row .d { font-size: 23px; color: var(--muted); line-height: 1.22; margin-top: 3px; }
+  .row .v { font-size: 25px; font-weight: 800; text-align: right; line-height: 1.12; white-space: nowrap; }
+  .row.bad .v { color: var(--hot); } .row.good .v { color: var(--green); }
+  .row.good { background: #EAF9F2; border-color: #BDEBD6; }
+  .row.bad { background: #FFF1F5; border-color: #F7CBD9; }
+
+  /* tinted cards like NextUpCard */
+  .tint { border-radius: 30px; padding: 14px 22px 14px 28px; border: 2px solid; position: relative; margin: 0; }
+  .tint::before { content: ""; position: absolute; left: 0; top: 18px; bottom: 18px; width: 10px; border-radius: 6px; }
+  .tint.v { background: linear-gradient(135deg, #F0EEFF, #fff 70%); border-color: #D9D3FB; } .tint.v::before { background: var(--violet); }
+  .tint.b { background: linear-gradient(135deg, #E6F5FF, #fff 70%); border-color: #BFE3FA; } .tint.b::before { background: var(--blue); }
+  .tint.a { background: linear-gradient(135deg, #FFF3E0, #fff 70%); border-color: #F6D9AE; } .tint.a::before { background: var(--amber); }
+  .tint.k { background: linear-gradient(135deg, #EEF0F4, #fff 70%); border-color: var(--line); } .tint.k::before { background: var(--ink); }
+  .tint h4 { margin: 0 0 4px; font-size: 29px; font-weight: 800; }
+  .tint p, .tint li { font-size: 24px; line-height: 1.25; margin: 0 0 4px; }
+  .arrow { text-align: center; font-size: 28px; line-height: 0.9; color: var(--faint); margin: 3px 0; }
+
+  .code { border: 2px solid var(--line); border-radius: 18px; overflow: hidden; background: #fff; margin: 4px 0 8px; }
+  .code-h { display: flex; align-items: center; gap: 8px; background: #F1F3F7; padding: 6px 14px; border-bottom: 2px solid var(--line); }
+  .code-h i { width: 12px; height: 12px; border-radius: 50%; background: #D5D9E2; display: inline-block; }
+  .code-h span { margin-left: 8px; font-size: 18px; letter-spacing: 3px; text-transform: uppercase; color: var(--faint); font-weight: 700; }
+  pre { margin: 0; font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 21px; line-height: 1.4; padding: 10px 16px; white-space: pre; color: #374151; }
+  pre .hl { background: #E8E4FE; color: #4A35C9; font-weight: 700; border-radius: 6px; padding: 0 5px; }
+  .step { font-size: 19px; font-weight: 700; color: var(--muted); letter-spacing: 0; margin-left: 10px; text-transform: none; }
+  .conn { display: flex; justify-content: center; position: relative; height: 34px; align-items: center; }
+  .conn::before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 3px; background: var(--line); }
+  .conn span { position: relative; background: #fff; border: 2px solid var(--line); border-radius: 999px; padding: 1px 16px; font-size: 18px; font-weight: 700; color: var(--muted); letter-spacing: 1px; text-transform: uppercase; }
+  /* ladder */
+  .ladder .row { padding: 14px 24px 14px 14px; margin-bottom: 11px; }
+  .ladder .bar { min-height: 78px; }
+  .ladder .t { font-size: 31px; }
+  .ladder .d { font-size: 24px; }
+  .ladder .v { font-size: 40px; letter-spacing: -1px; }
+  .ladder .v small { display: block; font-size: 21px; font-weight: 600; color: var(--muted); letter-spacing: 0; margin-top: 2px; }
+  .ladder .v .from { color: var(--faint); font-weight: 700; }
+  .ev { display: inline-block; font-size: 19px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 1px 12px; border-radius: 999px; margin-right: 8px; vertical-align: 2px; background: #E4F7EE; color: #12794F; }
+  .ev.rep { background: #E6F5FF; color: #0D6AA8; }
+  .ev.sim { background: transparent; color: #9A5A0A; border: 2px dashed var(--amber); }
+  .sub { font-size: 22px; color: var(--muted); margin-top: 4px; line-height: 1.3; }
+  .sub b { color: var(--ink); }
+  .neg { color: var(--hot); font-weight: 700; }
+
+  /* tables */
+  table { border-collapse: collapse; width: 100%; }
+  td, th { font-size: 24px; padding: 5px 8px; text-align: left; border-bottom: 2px solid var(--line); line-height: 1.18; vertical-align: top; }
+  th { color: var(--faint); font-weight: 700; font-size: 20px; letter-spacing: 2px; text-transform: uppercase; }
+  td.r, th.r { text-align: right; }
+  .bad { color: var(--hot); font-weight: 700; } .good { color: var(--green); font-weight: 700; }
+  .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 6px 0 8px; }
+  .tile { border-radius: 26px; padding: 10px 20px 12px; border: 2px solid; }
+  .tile.v { background: linear-gradient(135deg, #F0EEFF, #fff 80%); border-color: #D9D3FB; }
+  .tile.b { background: linear-gradient(135deg, #E6F5FF, #fff 80%); border-color: #BFE3FA; }
+  .tile .n { font-size: 66px; font-weight: 800; letter-spacing: -2px; line-height: 1; }
+  .tile .l { font-size: 22px; color: var(--muted); margin-top: 4px; line-height: 1.22; }
+  .bars { display: grid; grid-template-columns: 250px 1fr 70px; align-items: center; gap: 8px 12px; font-size: 24px; font-weight: 600; margin-top: 4px; }
+  .bars .t { height: 28px; border-radius: 14px; }
+  .bars small { font-weight: 400; color: var(--muted); font-size: 19px; display: block; line-height: 1.1; }
+
+  .hero { display: grid; grid-template-columns: 210px 1fr 170px; align-items: center; gap: 2px 14px; }
+  .hero .h-l { font-size: 30px; font-weight: 700; line-height: 1.05; }
+  .hero .h-l small { display: block; font-size: 20px; font-weight: 500; color: var(--muted); margin-top: 2px; }
+  .hero .h-b { height: 64px; background: var(--bg); border-radius: 32px; overflow: hidden; }
+  .hero .h-b div { height: 100%; border-radius: 32px; }
+  .hero .h-n { font-size: 60px; font-weight: 800; letter-spacing: -2px; text-align: right; line-height: 1; }
+  .hero .h-c { grid-column: 2 / 4; font-size: 23px; color: var(--muted); margin: 0 0 14px; }
+  .hero .h-c b { color: var(--ink); }
+  .td { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 14px; }
+  .td div { font-size: 22px; line-height: 1.25; color: var(--muted); }
+  .td b { color: var(--ink); font-size: 23px; }
+  .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .shots img { width: 100%; height: 350px; object-fit: cover; object-position: top; display: block; border-radius: 26px; border: 2px solid var(--line); }
+  .shots div { font-size: 23px; font-weight: 700; margin-top: 8px; line-height: 1.2; text-align: center; }
+  .shots small { display: block; font-size: 20px; font-weight: 400; color: var(--muted); }
+
+  .dock { display: grid; grid-template-columns: 1.1fr 1fr 0.9fr; gap: 40px; background: var(--ink); color: #fff; border-radius: 48px; padding: 20px 44px 18px; }
+  .dock h3 { margin: 0 0 4px; font-size: 22px; letter-spacing: 4px; text-transform: uppercase; color: var(--accent); }
+  .dock li, .dock p { font-size: 24px; line-height: 1.24; margin-bottom: 3px; color: #E5E7EB; }
+  .dock ul { padding-left: 28px; margin: 0; }
+  .dock b { color: #fff; }
+</style>
+</head>
+<body>
+<div class="poster">
+
+<header>
+  <div>
+    <div class="eyebrow">CS2680 · Agent Systems · Product track · Harvard · Fall 2026</div>
+    <h1>Due: type a sentence, <span>get a calendar entry</span></h1>
+    <div class="tag">One small LLM call extracts the words; a <b>deterministic layer</b> (plain Swift, no model calls) does the date math and decides when to ask. This poster is about <b>what each design choice bought</b> in accuracy, cost and latency, and what I tried that did not help.</div>
+    <div class="legend">
+      <span class="chip v"><i></i>LLM extracts the words</span>
+      <span class="chip b"><i></i>Deterministic layer: no model calls</span>
+      <span class="chip a"><i></i>Expert model: fallback only</span>
+    </div>
+  </div>
+  <div class="who"><b>Holden Schermer</b><br>github.com/HoldenSch/cs2680-assignments · project/</div>
+</header>
+
+<main>
+<!-- ================= COLUMN A ================= -->
+<div class="col">
+  <div class="card">
+    <div class="label">The gap</div>
+    <h2>No tool gets a sentence into <em style="font-style:normal;color:var(--hot)">Google Calendar</em> right</h2>
+    <p class="mono" style="font-size:24px;background:var(--bg);border:2px solid var(--line);border-radius:18px;padding:10px 16px;margin:2px 0 10px">cs2680 midterm 12/14 at 9am in the science center. remind me 1 day before</p>
+    <div class="row bad"><div class="bar" style="background:var(--hot)"></div><div><div class="t">Google Calendar quick-add</div><div class="d">Google's own text box. All-day event on <b>Dec 2 (today)</b>; whole sentence is the title.</div></div><div class="v">8%</div></div>
+    <div class="row bad"><div class="bar" style="background:var(--amber)"></div><div><div class="t" style="color:#B86E0A">Todoist: the closest competitor</div><div class="d">Parses a documented list of date phrases, makes a Todoist task, never asks. Here: due <b>"yesterday"</b>, reminder lost.</div></div><div class="v" style="color:var(--amber)">65%</div></div>
+    <div class="row good"><div class="bar" style="background:var(--ok)"></div><div><div class="t">Due</div><div class="d"><b>Event · Mon Dec 14 9 AM · CS2680 · remind 1 day before</b>. Asks when a sentence is ambiguous.</div></div><div class="v">91%</div></div>
+    <p class="small" style="margin:6px 0 0">Share of 78 test sentences scheduled right (date, time, kind, reminder). Neither competitor ever asked a question.</p>
+  </div>
+
+  <div class="card" style="flex:1">
+    <div class="label">The design</div>
+    <h2>Split the job</h2>
+    <div class="tint v"><h4>1 · LLM extracts <span class="step">strict JSON schema</span></h4>
+      <div class="code"><div class="code-h"><i></i><i></i><i></i><span>model output</span></div>
+<pre>{
+  "title": "CS2680 midterm",  "category": "CS2680",
+  "kind": "timed",  "event": true,
+  <span class="hl">"date_phrase": "12/14"</span>,  <span class="hl">"time_phrase": "9am"</span>,
+  "reminders_min": [1440],  "ambiguous": false
+}</pre></div>
+      <p>The model <b>copies the words</b> about the date and time. It never computes a date.</p></div>
+    <div class="conn"><span>JSON</span></div>
+    <div class="tint b"><h4>2 · Deterministic layer <span class="step">plain Swift, no model calls</span></h4>
+      <p><b>Resolver:</b> phrase + fixed <i>now</i> + time zone → <span class="mono" style="font-size:21px">2026-12-14T09:00-05:00</span> (15,000-case oracle, 220 unit tests). <b>Ask rules:</b> bare hour, "this or next" weekday, "eod", past time → one question, else save. <b>Cascade guard:</b> bad JSON or a failed check → retry once on expert.</p></div>
+    <div class="conn"><span>event or question</span></div>
+    <div class="tint k"><h4>3 · Act and remember</h4>
+      <p>EventKit writes to Google Calendar. A correction repeated 3× becomes a suggested rule; never applied silently.</p></div>
+
+  </div>
+
+</div>
+
+<!-- ================= COLUMN B ================= -->
+<div class="col">
+  <div class="card ladder">
+    <div class="label">Optimizing the agent</div>
+    <h2>What each change <em style="font-style:normal;color:var(--violet)">bought</em></h2>
+
+    <div class="row"><div class="bar" style="background:var(--blue)"></div>
+      <div><div class="t">1 · Deterministic layer does the date math</div>
+        <div class="d">1,398 sentences: 354 rows fixed, 21 broken.</div>
+        <div class="sub">Rows lost if one rule is off (replay, full system 1,321): spoken numbers <span class="neg">−72</span> · bare-hour ask rule <span class="neg">−28</span> · slang <span class="neg">−27</span> · typo repair <span class="neg">−15</span></div></div>
+      <div class="v"><span class="from">69.6%</span> → 93.4%<small>$0.00003 → $0.00006</small></div></div>
+
+    <div class="row"><div class="bar" style="background:var(--amber)"></div>
+      <div><div class="t">2 · Route: standard first, expert on failure</div>
+        <div class="d">Expert for every entry scores 93.2% vs 93.4% (McNemar p = 0.76). The 32 escalated rows (2.2%) are <b>38% of spend</b> and 43% of the slowest 5%; 23 of 32 right.</div></div>
+      <div class="v"><span class="from">$0.00095</span> → $0.00006<small>17× cheaper, same accuracy</small></div></div>
+
+    <div class="row"><div class="bar" style="background:var(--green)"></div>
+      <div><div class="t">3 · Prompt layout for the prefix cache</div>
+        <div class="d">Static rules first, <b>date line last</b>: 96.4% of input cached. Date first: 1.3%. Random id first: 0%.</div></div>
+      <div class="v"><span class="from">$0.000094</span> → $0.000029<small>3.2× per call</small></div></div>
+
+    <div class="row"><div class="bar" style="background:var(--pink)"></div>
+      <div><div class="t">4 · Ask by rule, not by model confidence</div>
+        <div class="d">Never ask: 86.8% right, <b>136 silent errors</b>. Ask by rule: 93.4%, 25 silent, 10 needless questions. Ask more: 89.7%, 12 silent, 77 needless.</div></div>
+      <div class="v"><span class="from">136</span> → 25<small>silent wrong entries</small></div></div>
+
+    <div class="row"><div class="bar" style="background:var(--violet)"></div>
+      <div><div class="t">5 · Parse while typing</div>
+        <div class="d">Simulated typing: call after a 0.8 s pause; keep the result only if the final text is identical. (Trimming output tokens would save only ~0.05 s.)</div></div>
+      <div class="v"><span class="from">0.72 s</span> → 0.03 s<small>wait after Enter (1.5 s pause, 1.0 calls)</small></div></div>
+
+    <div class="row"><div class="bar" style="background:var(--ink)"></div>
+      <div><div class="t">6 · Learn from corrections</div>
+        <div class="d">Three simulated users (40 entries each): right-first-time with memory on vs off.</div></div>
+      <div class="v"><span class="from">18 · 13 · 14</span> → 37 · 33 · 25<small>of 40</small></div></div>
+  </div>
+
+  <div class="card">
+    <div class="label">What "standard" and "expert" actually are (course API)</div>
+    <table>
+      <tr><th></th><th>standard</th><th>expert</th></tr>
+      <tr><td>Model family*</td><td>Qwen (self-reported)</td><td>DeepSeek "V3" (self-reported)</td></tr>
+      <tr><td>Type</td><td>reasoning model, text + image in</td><td>chat model, text only</td></tr>
+      <tr><td>Context window</td><td>262k tokens</td><td>1M tokens</td></tr>
+      <tr><td>$ per M tokens: in · cached · out</td><td>0.08 · 0.004 · 0.28</td><td>2 · 0.10 · 10</td></tr>
+      <tr><td>Role in Due</td><td><b>first call on 97.8% of entries</b></td><td><b>fallback on 2.2%</b></td></tr>
+    </table>
+    <p class="small" style="margin:6px 0 0">*/v1/models lists only aliases; families are what each model says about itself, unverified. <i>starter</i> was unusable.</p>
+  </div>
+
+
+  <div class="card" style="flex:1">
+    <div class="label">Tried and dropped</div>
+    <div class="td">
+      <div><b>Prompt-injection guard</b><br>36/40 off vs 35/40 on</div>
+      <div><b>Escalate on disagreement</b><br>same accuracy, 37× cost</div>
+      <div><b>Typical-length table</b><br>83% of events are 60 min</div>
+      <div><b>"Coming Monday" rule</b><br>broke 7 sentences</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ================= COLUMN C ================= -->
+<div class="col">
+  <div class="card">
+    <div class="label">The app</div>
+    <div class="shots">
+      <div><img src="img/crop_ask.png"><div>Ambiguous: ask once<small>"call mom at 7": AM or PM?</small></div></div>
+      <div><img src="img/crop_saved.png"><div>Clear: save, show what was understood<small>title, category, time, reminder, Undo</small></div></div>
+    </div>
+    <p class="small" style="margin:8px 0 0">SwiftUI, iPhone and Mac (global hotkey). Sample data.</p>
+  </div>
+
+  <div class="card">
+    <div class="label">Main result · 1,398 sentences, one request at a time</div>
+    <div class="hero">
+      <div class="h-l">LLM alone<small>no deterministic layer</small></div><div class="h-b"><div style="width:69.6%;background:#C9CEDA"></div></div><div class="h-n" style="color:var(--faint)">69.6%</div>
+      <div class="h-c">$0.00003 · 0.51 s p50 · 0.63 s p95</div>
+      <div class="h-l"><b>Due</b><small>standard + layer</small></div><div class="h-b"><div style="width:93.4%;background:var(--violet)"></div></div><div class="h-n" style="color:var(--violet)">93.4%</div>
+      <div class="h-c"><b>$0.00006 · 0.56 s p50 · 1.32 s p95</b></div>
+      <div class="h-l">Expert + layer<small>strongest model</small></div><div class="h-b"><div style="width:93.2%;background:var(--amber)"></div></div><div class="h-n" style="color:var(--amber)">93.2%</div>
+      <div class="h-c">$0.00095 · 0.59 s p50 · 1.24 s p95 <span class="bad">(17× cost)</span></div>
+    </div>
+    <div class="label" style="margin:10px 0 6px">Time to enter one item, median of 78 sentences (est.)</div>
+    <div class="hero">
+      <div class="h-l">By hand<small>Google Calendar form</small></div><div class="h-b"><div style="width:100%;background:#C9CEDA"></div></div><div class="h-n" style="color:var(--faint);font-size:56px">17.8 s</div>
+      <div class="h-l"><b>Due</b><small>type, Enter, parse</small></div><div class="h-b"><div style="width:71%;background:var(--violet)"></div></div><div class="h-n" style="color:var(--violet);font-size:56px">12.7 s</div>
+    </div>
+    <p class="small" style="margin:6px 0 0">Due is faster on 69 of 78 sentences. Per-step times (typing, pointing, thinking) are summed over each sentence's real steps; <span class="mono" style="font-size:20px">eval/competitor/klm_manual.py</span>.</p>
+  </div>
+
+  <div class="card" style="flex:1">
+    <div class="label">Evaluation</div>
+    <h2>On <em style="font-style:normal;color:var(--violet)">my own</em> entries</h2>
+    <p class="small" style="margin:0 0 4px">60 real entries, answers written <b>before</b> any output; 39 for tuning, <b>21 sealed</b>, run once.</p>
+    <div class="tiles">
+      <div class="tile v"><div class="n" style="color:var(--violet)">21/21</div><div class="l">dates and times right on unseen entries</div></div>
+      <div class="tile b"><div class="n" style="color:var(--blue)">19/21</div><div class="l">fully right (Wilson 95% CI 71–97%)</div></div>
+    </div>
+    <p class="small" style="margin:0 0 4px">Same 78 sentences, schedule right:</p>
+    <div class="bars">
+      <div>Due</div><div><div class="t" style="width:91%;background:var(--violet)"></div></div><div>91%</div>
+      <div>Todoist</div><div><div class="t" style="width:65%;background:var(--amber)"></div></div><div>65%</div>
+      <div>Google Calendar</div><div><div class="t" style="width:8%;background:var(--hot)"></div></div><div>8%</div>
+    </div>
+    <p class="small" style="margin:8px 0 0">Repeat runs: 93.4 / 92.8 / 93.4% (sd 0.27); gaps under ~1 point are noise.</p>
+  </div>
+
+</div>
+</main>
+
+<div class="dock">
+  <div>
+    <h3>Accurate</h3>
+    <p><b>93.4%</b> of 1,398 sentences fully right, up from 69.6% for the model alone; <b>21/21</b> dates and times right on unseen real entries.</p>
+  </div>
+  <div>
+    <h3>Cheap and fast</h3>
+    <p><b>$0.00006</b> and 0.56 s per entry, 17× cheaper than the strongest model at the same accuracy; an estimated <b>5 s faster</b> than the calendar form.</p>
+  </div>
+  <div>
+    <h3>Open and reproducible</h3>
+    <p>Every number traces to <b>eval/EVIDENCE.md</b> (220 tests). Method, limitations and AI use: see the blog post.</p>
+  </div>
+</div>
+
+</div>
+</body>
+</html>

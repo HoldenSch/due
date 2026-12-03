@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 870" width="1200" height="870"><defs><pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="white"/><line x1="0" y1="0" x2="0" y2="14" stroke="#111827" stroke-width="6"/></pattern></defs><rect width="100%" height="100%" fill="white"/><text x="150" y="60" font-size="40" text-anchor="start" font-weight="700" fill="#111827" font-family="Helvetica, Arial, sans-serif">Accuracy against cost, 77 labeled inputs</text>
+<line x1="150" y1="620.0" x2="1120" y2="620.0" stroke="#D1D5DB" stroke-width="2"/>
+<text x="136" y="630.0" font-size="28" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">0%</text>
+<line x1="150" y1="495.0" x2="1120" y2="495.0" stroke="#D1D5DB" stroke-width="2"/>
+<text x="136" y="505.0" font-size="28" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">25%</text>
+<line x1="150" y1="370.0" x2="1120" y2="370.0" stroke="#D1D5DB" stroke-width="2"/>
+<text x="136" y="380.0" font-size="28" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">50%</text>
+<line x1="150" y1="245.0" x2="1120" y2="245.0" stroke="#D1D5DB" stroke-width="2"/>
+<text x="136" y="255.0" font-size="28" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">75%</text>
+<line x1="150" y1="120.0" x2="1120" y2="120.0" stroke="#D1D5DB" stroke-width="2"/>
+<text x="136" y="130.0" font-size="28" text-anchor="end" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">100%</text>
+<line x1="150" y1="620" x2="1120" y2="620" stroke="#111827" stroke-width="3"/>
+<line x1="150" y1="120" x2="150" y2="620" stroke="#111827" stroke-width="3"/>
+<text x="635.0" y="720" font-size="30" text-anchor="middle" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">Cost per 1,000 parses, US dollars (log scale)</text>
+<text transform="translate(34,370.0) rotate(-90)" font-size="30" text-anchor="middle" fill="#111827" font-family="Helvetica, Arial, sans-serif">Correct entries, percent</text>
+<line x1="465.49977394851544" y1="620" x2="465.49977394851544" y2="632" stroke="#111827" stroke-width="3"/>
+<text x="465.49977394851544" y="668" font-size="26" text-anchor="middle" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">$0.01</text>
+<line x1="707.9997739485154" y1="620" x2="707.9997739485154" y2="632" stroke="#111827" stroke-width="3"/>
+<text x="707.9997739485154" y="668" font-size="26" text-anchor="middle" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">$0.10</text>
+<line x1="950.4997739485154" y1="620" x2="950.4997739485154" y2="632" stroke="#111827" stroke-width="3"/>
+<text x="950.4997739485154" y="668" font-size="26" text-anchor="middle" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">$1</text>
+<text x="154.0" y="668" font-size="26" text-anchor="start" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">free</text>
+<rect x="349.93118516285153" y="550.0519480519481" width="36" height="36" fill="#111827"/>
+<text x="367.93118516285153" y="538.0519480519481" font-size="30" text-anchor="middle" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">starter 10%</text>
+<circle cx="578.2347600113762" cy="132.98701298701297" r="20" fill="#0369A1"/>
+<text x="578.2347600113762" y="98.98701298701297" font-size="30" text-anchor="middle" font-weight="700" fill="#0369A1" font-family="Helvetica, Arial, sans-serif">standard 97%</text>
+<polygon points="960.301486236813,108.98701298701297 938.301486236813,150.98701298701297 982.301486236813,150.98701298701297" fill="#111827"/>
+<text x="934.301486236813" y="184.98701298701297" font-size="30" text-anchor="end" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">expert 97%</text>
+<polygon points="150.0,232.36363636363637 174.0,256.3636363636364 150.0,280.3636363636364 126.0,256.3636363636364" fill="white" stroke="#111827" stroke-width="5"/>
+<text x="180.0" y="308.3636363636364" font-size="30" text-anchor="start" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">on-device (Apple) 73%</text>
+<path d="M272.7557737673716,218.88311688311688 L308.7557737673716,254.88311688311688 M308.7557737673716,218.88311688311688 L272.7557737673716,254.88311688311688" stroke="#111827" stroke-width="7"/>
+<text x="320.7557737673716" y="214.88311688311688" font-size="30" text-anchor="start" font-weight="400" fill="#111827" font-family="Helvetica, Arial, sans-serif">on-device, then standard 77%</text>
+<text x="150" y="800" font-size="22" text-anchor="start" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">Same prompt and code around every model. Scored per dataset/SPEC.md.</text>
+<text x="150" y="830" font-size="22" text-anchor="start" font-weight="400" fill="#4B5563" font-family="Helvetica, Arial, sans-serif">Inputs and labels were written by the developer and tuned against: an upper bound.</text></svg>
