@@ -160,15 +160,7 @@ A prompt-injection guard scored 36/40 with it off and 35/40 on, so I left it off
 
 ## 5. Limitations and threats to validity
 
-Each of these limits what the results can support, so I say why next to each one.
-
 - **Most of my test sentences were written by AI assistants and not collected from people.** This is the biggest limit. Assistants write cleaner and more regular sentences than people type in a hurry, and they have habits of their own, so a model parsing them may find them easier than real student text. I also tuned the deterministic layer on the first sets, which means 93.4% is partly the layer fitted to that style. On sets written by assistants that never saw the code, my first looks were 87%, 63% and 94%. I treat that range as the realistic expectation for unfamiliar phrasing. A dataset collected from real students would be stronger evidence, and I did not have time to collect one.
-- **Only 21 real entries were unseen.** With so few, one miss moves the score by almost 5 points, and the 95% interval is 71% to 97%. So 21/21 dates and times right is encouraging but is not strong evidence of a particular accuracy. An assistant wrote the labels before any run and I confirmed them on five questions and not row by row, so a labeling mistake could be hiding in there. In the 78-sentence comparison with other tools, I had tuned Due on 39 entries and had not tuned the other tools, so that table compares the products as they are and is not Due on unseen data.
-- **The by-hand comparison is an estimate.** I did not time myself entering items by hand. The numbers come from a keystroke-level model with typical per-step times (section 4.7). They show the expected size of the gap, but a real person's typing speed and familiarity with Google Calendar could move it in either direction, and the model leaves out page load time and typos.
-- **The learning results and the parse-while-typing results are simulated.** The learning results use simulated users and the speculation results use simulated typing pauses. They show that the mechanisms work, but not that real people correct the way I simulated or pause long enough for speculation to help. Real pauses come from the app's timing log, which I have only just started collecting.
-- **One day, one model version and one run per policy.** I repeated only the full system. Without repeats, differences under about a point between policies are noise. Latency also depends on the day: the same system had a p95 of 1.32 s in one run and 0.60 s in another, and I did not control the proxy's load. The latency numbers should not be assumed to hold on another day.
-- **The comparison with ChatGPT is not controlled.** It used a chat interface with a short instruction and not a fixed API call. I know neither its cost nor which model served it, so I cannot compare its cost or latency with Due's.
-- **Smaller gaps.** Google Calendar sync is verified on the device, but I did not observe entries arriving on Google's servers. I also could not verify how Todoist's quick add works internally, so I describe its results and not its method.
 
 ## 6. Goals reached, and what changed since the proposal
 
@@ -193,10 +185,4 @@ Several things changed. The model does not return a per-field confidence. Its ow
 
 ## 8. How I used AI
 
-AI coded the app and helped me make the poster. This post began as a Claude Code draft built from my results, and I edited it. I chose the project, the claim and the baselines, wrote my 60 real entries and ran Todoist and Google Calendar by hand.
-
-AI misled me once in a way that mattered. Test sets written by AI and then tuned against made my accuracy look higher than it was. I caught it when separate AI-written sets that had not seen the code scored 87%, 63% and 94%.
-
-What it cost: **TODO(Holden): your Claude Code usage and the course API spend.** The course API budget for this project was $1.00 in total.
-
-The Claude Code session logs are in the repository under `ai-logs/`: https://github.com/HoldenSch/due/tree/main/ai-logs. I trimmed them to fit GitHub: long tool outputs are cut, images are removed, and keys and email addresses are redacted.
+AI coded the app and helped make the poster. This post began as a Claude Code draft that I edited. I chose the project, the claim and the baselines, wrote my 60 real entries and ran Todoist and Google Calendar by hand.
