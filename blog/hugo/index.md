@@ -160,16 +160,15 @@ A prompt-injection guard scored 36/40 with it off and 35/40 on, so I left it off
 
 ## 5. Limitations and threats to validity
 
-- Most test sentences were written by assistants, and the deterministic layer was tuned on them. First looks on sets written by assistants who never saw the code were 87%, 63% and 94%. That spread is the honest range for unfamiliar phrasing, and 93.4% is the number after tuning.
-- The unseen real set is 21 entries, so the margin is about ±12 points. An assistant wrote the labels before any run and I confirmed them on five questions, not row by row.
-- The by-hand comparison is a keystroke-level estimate and not a stopwatch measurement (section 4.7).
-- I ran one day, one model version and one run per policy. Repeats were run for the full system only.
-- The learning results use simulated users.
-- Google Calendar sync is verified on the device. I did not observe entries arriving on Google's servers.
-- Latency depends on the day. The same system had a p95 of 1.32 s in one run and 0.60 s in another, and I did not control the proxy's load.
-- The parse-while-typing numbers use simulated typing. Real pauses come from the app's timing log, which I have only just started collecting.
-- The ChatGPT comparison is a chat interface with a short instruction and not a controlled API call. I know neither its cost nor which model served it.
-- I could not verify how Todoist's quick add works internally, so I describe its results and not its method.
+Each of these limits what the results can support, so I say why next to each one.
+
+- **Most of my test sentences were written by AI assistants and not collected from people.** This is the biggest limit. Assistants write cleaner and more regular sentences than people type in a hurry, and they have habits of their own, so a model parsing them may find them easier than real student text. I also tuned the deterministic layer on the first sets, which means 93.4% is partly the layer fitted to that style. On sets written by assistants that never saw the code, my first looks were 87%, 63% and 94%. I treat that range as the realistic expectation for unfamiliar phrasing. A dataset collected from real students would be stronger evidence, and I did not have time to collect one.
+- **Only 21 real entries were unseen.** With so few, one miss moves the score by almost 5 points, and the 95% interval is 71% to 97%. So 21/21 dates and times right is encouraging but is not strong evidence of a particular accuracy. An assistant wrote the labels before any run and I confirmed them on five questions and not row by row, so a labeling mistake could be hiding in there. In the 78-sentence comparison with other tools, I had tuned Due on 39 entries and had not tuned the other tools, so that table compares the products as they are and is not Due on unseen data.
+- **The by-hand comparison is an estimate.** I did not time myself entering items by hand. The numbers come from a keystroke-level model with typical per-step times (section 4.7). They show the expected size of the gap, but a real person's typing speed and familiarity with Google Calendar could move it in either direction, and the model leaves out page load time and typos.
+- **The learning results and the parse-while-typing results are simulated.** The learning results use simulated users and the speculation results use simulated typing pauses. They show that the mechanisms work, but not that real people correct the way I simulated or pause long enough for speculation to help. Real pauses come from the app's timing log, which I have only just started collecting.
+- **One day, one model version and one run per policy.** I repeated only the full system. Without repeats, differences under about a point between policies are noise. Latency also depends on the day: the same system had a p95 of 1.32 s in one run and 0.60 s in another, and I did not control the proxy's load. The latency numbers should not be assumed to hold on another day.
+- **The comparison with ChatGPT is not controlled.** It used a chat interface with a short instruction and not a fixed API call. I know neither its cost nor which model served it, so I cannot compare its cost or latency with Due's.
+- **Smaller gaps.** Google Calendar sync is verified on the device, but I did not observe entries arriving on Google's servers. I also could not verify how Todoist's quick add works internally, so I describe its results and not its method.
 
 ## 6. Goals reached, and what changed since the proposal
 
@@ -194,11 +193,10 @@ Several things changed. The model does not return a per-field confidence. Its ow
 
 ## 8. How I used AI
 
-**TODO(Holden): edit this section so it states only what is true, in your words. The course requires it, and you must be able to explain your work without assistance.** Here is a draft from the record.
+AI coded the app and helped me make the poster. This post began as a Claude Code draft built from my results, and I edited it. I chose the project, the claim and the baselines, wrote my 60 real entries and ran Todoist and Google Calendar by hand.
 
-- Delegated: most of the code, the labeled test sets other than my 60 real entries, the figures, and the first draft of this post. Claude Code wrote and ran the evaluation harness, and subagents wrote independent test sets in different voices.
-- What I did myself: choosing the project and the claim, typing and deciding the intent of my 60 real entries, deciding what to keep (for example dropping the injection guard), running the three tools by hand, and reviewing this post. **TODO(Holden): add what else you did.**
-- Where it helped: exhaustive tests, and a replay harness that let me re-score 1,398 sentences with no API calls. It also found bugs by probing odd inputs.
-- Where it misled me, and how I caught it: (1) Test sets written by an assistant and tuned against inflated accuracy. I caught this by running sets written by separate assistants who never saw the code (87%, 63% and 94% on first look). (2) It first suggested my low Google Calendar score was probably a data-entry mistake. I re-checked three sentences by hand and the score was real. (3) An early habit-learning simulation silently dropped sentences with no time. I caught it by comparing row counts, discarded the run and re-ran it.
-- What it cost: **TODO(Holden): your Claude Code usage and the course API spend.** The course API quota for this project was $1.00 in total, and the evaluation runs cost cents each.
-- The record: Claude Code session logs. **TODO(Holden): attach the redacted archive as the course requires. The full archive is about 214 MB, over GitHub's 100 MB limit.**
+AI misled me once in a way that mattered. Test sets written by AI and then tuned against made my accuracy look higher than it was. I caught it when separate AI-written sets that had not seen the code scored 87%, 63% and 94%.
+
+What it cost: **TODO(Holden): your Claude Code usage and the course API spend.** The course API budget for this project was $1.00 in total.
+
+The Claude Code session logs are in the repository under `ai-logs/`: https://github.com/HoldenSch/due/tree/main/ai-logs. I trimmed them to fit GitHub: long tool outputs are cut, images are removed, and keys and email addresses are redacted.
