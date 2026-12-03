@@ -36,6 +36,7 @@
   .col { display: flex; flex-direction: column; gap: 22px; min-height: 0; }
   .card { background: var(--card); border: 2px solid var(--line); border-radius: 40px; padding: 26px 34px 26px; box-shadow: 0 6px 24px rgba(17,24,39,0.05); }
   .label { font-size: 23px; font-weight: 700; letter-spacing: 4px; text-transform: uppercase; color: var(--faint); margin: 0 0 6px; }
+  .rub { float: right; font-size: 19px; letter-spacing: 1px; text-transform: none; font-weight: 800; color: #fff; background: var(--ink); border-radius: 999px; padding: 3px 16px; margin-top: -4px; }
   h2 { font-size: 52px; margin: 0 0 10px; letter-spacing: -1.6px; line-height: 1.05; font-weight: 800; }
   p, li { font-size: 28px; line-height: 1.27; margin: 0 0 8px; }
   ul { margin: 4px 0 0; padding-left: 34px; }
@@ -122,9 +123,9 @@
   .shots div { font-size: 23px; font-weight: 700; margin-top: 8px; line-height: 1.2; text-align: center; }
   .shots small { display: block; font-size: 20px; font-weight: 400; color: var(--muted); }
 
-  .dock { display: grid; grid-template-columns: 1.1fr 1fr 0.9fr; gap: 40px; background: var(--ink); color: #fff; border-radius: 48px; padding: 20px 44px 18px; }
-  .dock h3 { margin: 0 0 4px; font-size: 22px; letter-spacing: 4px; text-transform: uppercase; color: var(--accent); }
-  .dock li, .dock p { font-size: 24px; line-height: 1.24; margin-bottom: 3px; color: #E5E7EB; }
+  .dock { display: grid; grid-template-columns: repeat(4, 1fr); gap: 36px; background: var(--ink); color: #fff; border-radius: 48px; padding: 20px 44px 18px; }
+  .dock h3 { margin: 0 0 4px; font-size: 21px; letter-spacing: 3px; text-transform: uppercase; color: var(--accent); }
+  .dock li, .dock p { font-size: 22px; line-height: 1.24; margin-bottom: 3px; color: #E5E7EB; }
   .dock ul { padding-left: 28px; margin: 0; }
   .dock b { color: #fff; }
 </style>
@@ -150,7 +151,7 @@
 <!-- ================= COLUMN A ================= -->
 <div class="col">
   <div class="card">
-    <div class="label">The gap</div>
+    <div class="label">The gap<span class="rub">1 · Problem and motivation</span></div>
     <h2>No tool gets a sentence into <em style="font-style:normal;color:var(--hot)">Google Calendar</em> right</h2>
     <p class="mono" style="font-size:24px;background:var(--bg);border:2px solid var(--line);border-radius:18px;padding:10px 16px;margin:2px 0 10px">cs2680 midterm 12/14 at 9am in the science center. remind me 1 day before</p>
     <div class="row bad"><div class="bar" style="background:var(--hot)"></div><div><div class="t">Google Calendar quick-add</div><div class="d">Google's own text box. All-day event on <b>Dec 2 (today)</b>; whole sentence is the title.</div></div><div class="v">8%</div></div>
@@ -160,7 +161,7 @@
   </div>
 
   <div class="card" style="flex:1">
-    <div class="label">The design</div>
+    <div class="label">The design<span class="rub">2 · Technical execution</span></div>
     <h2>Split the job</h2>
     <div class="tint v"><h4>1 · LLM extracts <span class="step">strict JSON schema</span></h4>
       <div class="code"><div class="code-h"><i></i><i></i><i></i><span>model output</span></div>
@@ -185,7 +186,7 @@
 <!-- ================= COLUMN B ================= -->
 <div class="col">
   <div class="card ladder">
-    <div class="label">Optimizing the agent</div>
+    <div class="label">Optimizing the agent<span class="rub">3 · Evaluation</span></div>
     <h2>What each change <em style="font-style:normal;color:var(--violet)">bought</em></h2>
 
     <div class="row"><div class="bar" style="background:var(--blue)"></div>
@@ -221,7 +222,7 @@
   </div>
 
   <div class="card">
-    <div class="label">What "standard" and "expert" actually are (course API)</div>
+    <div class="label">What "standard" and "expert" actually are (course API)<span class="rub">2 · Technical execution</span></div>
     <table>
       <tr><th></th><th>standard</th><th>expert</th></tr>
       <tr><td>Model family*</td><td>Qwen (self-reported)</td><td>DeepSeek "V3" (self-reported)</td></tr>
@@ -235,7 +236,7 @@
 
 
   <div class="card" style="flex:1">
-    <div class="label">Tried and dropped</div>
+    <div class="label">Tried and dropped<span class="rub">4 · Reporting</span></div>
     <div class="td">
       <div><b>Prompt-injection guard</b><br>36/40 off vs 35/40 on</div>
       <div><b>Escalate on disagreement</b><br>same accuracy, 37× cost</div>
@@ -249,7 +250,7 @@
 <!-- ================= COLUMN C ================= -->
 <div class="col">
   <div class="card">
-    <div class="label">The app</div>
+    <div class="label">The app<span class="rub">2 · Technical execution</span></div>
     <div class="shots">
       <div><img src="img/crop_ask.png"><div>Ambiguous: ask once<small>"call mom at 7": AM or PM?</small></div></div>
       <div><img src="img/crop_saved.png"><div>Clear: save, show what was understood<small>title, category, time, reminder, Undo</small></div></div>
@@ -258,7 +259,7 @@
   </div>
 
   <div class="card">
-    <div class="label">Main result · 1,398 sentences, one request at a time</div>
+    <div class="label">Main result · 1,398 sentences, sequential<span class="rub">3 · Evaluation</span></div>
     <div class="hero">
       <div class="h-l">LLM alone<small>no deterministic layer</small></div><div class="h-b"><div style="width:69.6%;background:#C9CEDA"></div></div><div class="h-n" style="color:var(--faint)">69.6%</div>
       <div class="h-c">$0.00003 · 0.51 s p50 · 0.63 s p95</div>
@@ -276,7 +277,7 @@
   </div>
 
   <div class="card" style="flex:1">
-    <div class="label">Evaluation</div>
+    <div class="label">Evaluation<span class="rub">3 · Evaluation</span></div>
     <h2>On <em style="font-style:normal;color:var(--violet)">my own</em> entries</h2>
     <p class="small" style="margin:0 0 4px">60 real entries, answers written <b>before</b> any output; 39 for tuning, <b>21 sealed</b>, run once.</p>
     <div class="tiles">
@@ -296,18 +297,10 @@
 </main>
 
 <div class="dock">
-  <div>
-    <h3>Accurate</h3>
-    <p><b>93.4%</b> of 1,398 sentences fully right, up from 69.6% for the model alone; <b>21/21</b> dates and times right on unseen real entries.</p>
-  </div>
-  <div>
-    <h3>Cheap and fast</h3>
-    <p><b>$0.00006</b> and 0.56 s per entry, 17× cheaper than the strongest model at the same accuracy; an estimated <b>5 s faster</b> than the calendar form.</p>
-  </div>
-  <div>
-    <h3>Open and reproducible</h3>
-    <p>Every number traces to <b>eval/EVIDENCE.md</b> (220 tests). Method, limitations and AI use: see the blog post.</p>
-  </div>
+  <div><h3>1 · Problem and motivation</h3><p>A testable gap: no tool takes a sentence to a correct Google Calendar event. Google 8%, Todoist 65%, neither ever asks.</p></div>
+  <div><h3>2 · Technical execution</h3><p>Working iPhone and Mac app writing to Google Calendar; Swift package with 220 tests and a 15,000-case date oracle.</p></div>
+  <div><h3>3 · Evaluation</h3><p>Baselines: Google, Todoist, model alone, expert, by hand (est.). 1,398 sentences, 3 repeats (sd 0.27), McNemar tests, ablations, 21 sealed real entries.</p></div>
+  <div><h3>4 · Reporting</h3><p>Every number traces to <b>eval/EVIDENCE.md</b>. Dropped ideas shown above. Scope: 21 unseen real entries, by-hand time estimated, two rows simulated.</p></div>
 </div>
 
 </div>
