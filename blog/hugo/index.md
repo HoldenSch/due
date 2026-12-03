@@ -71,7 +71,7 @@ Runs were live against the course API from one user, sequentially or two request
 
 Adding the layer took accuracy from 69.6% to 93.4%. It fixed 354 sentences and broke 21 (exact McNemar, p ≈ 3.5e-79). Three repeats of the full system gave 93.4%, 92.8% and 93.4% (standard deviation 0.27 points), and 91.6% of sentences were right in all three.
 
-Switching off one rule at a time, with the full system at 1,321 rows right, showed where the layer earns its keep. Spoken numbers like "quarter past eight" cost 72 rows when removed, the ask rule for a bare hour cost 28, slang like "tmrw" and "tn" cost 27, and typo repair on date words cost 15.
+Switching off one rule at a time, with the full system at 1,319 rows right, showed where the layer earns its keep. Spoken numbers like "quarter past eight" cost 68 rows when removed, the ask rule for a bare hour cost 26, slang like "tmrw" and "tn" cost 19, and typo repair on date words cost 9.
 
 ### 4.2 A bigger model is not worth it here
 

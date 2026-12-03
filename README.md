@@ -7,8 +7,8 @@ Due/        SwiftUI app (macOS 14+, iOS 17+), Swift package DueCore, CLIs due-pa
 dataset/    labeled-set spec and template, model-written test sets, split.py (dev/test split for your own labels)
 eval/       evaluation notes with every measured number and caveat, per-run results, poster figures (figures.py)
 probe/      early probes of the course proxy and Apple's on-device model
-blog/       blog post source
-poster/     poster source (HTML), figures
+reports/    model-choice research notes
+HANDOFF.md  checklist of what remains
 ```
 
 ## How the agent works
@@ -28,7 +28,7 @@ swift run due-eval --gold ../dataset/dev_claude.csv --label my-run --model stand
 ## Reproduce the main results
 Hardware, software versions and the fixed clock are in `eval/ENVIRONMENT.md`. Every number in the poster and blog is listed with its source file in `eval/EVIDENCE.md`.
 
-| result | command (from `project/`) | needs API |
+| result | command (from the repository root) | needs API |
 |---|---|---|
 | tests, calendar oracle | `cd Due && swift test` | no |
 | all 22 sets re-scored on saved model outputs (1,319/1,398), per-component ablation | `eval/tools/replay_all.sh <label>`, `eval/tools/ablate_all.sh` | no |
@@ -36,6 +36,7 @@ Hardware, software versions and the fixed clock are in `eval/ENVIRONMENT.md`. Ev
 | ask-policy frontier (`eval/OVERNIGHT.md`) | `python3 eval/tools/overnight_summary.py` | no |
 | 60 real entries: labels, tune and sealed test | `python3 eval/tools/import_real_items.py dataset/real_items_labeled.xlsx` (labels frozen in commit 7a311fa; sealed runs in `eval/runs/*SEALED-TEST*`) | scoring only |
 | Todoist, Google Calendar and ChatGPT on 78 sentences | `python3 eval/tools/score_competitor.py eval/competitor/results_2026-12-02/<tool>.json [--observed]`; Due the same day: `eval/tools/run_due_for_date.sh 2026-12-02T12:00` | Due run only |
+| time to enter an item, by hand vs Due (a keystroke-level estimate, not a stopwatch measurement) | `python3 eval/competitor/klm_manual.py` (reads `eval/competitor/gold_2026-12-02.csv`) | no |
 | figures | poster charts are inline SVG in `poster/poster.html` (numbers from the files above); blog figures: `python3 eval/tools/blog_figures.py`; the older figure set: `python3 eval/figures.py` | no |
 
 Raw per-row results behind every figure: `eval/runs/*/results.jsonl` (live and replay runs), `eval/competitor/results_2026-12-02/` (tool outputs and `SCORES.md`).
