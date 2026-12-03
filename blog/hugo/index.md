@@ -4,8 +4,7 @@ date: 2026-12-08
 authors: ["Holden Schermer"]
 summary: "Due turns one typed sentence into a calendar entry and asks only when it is unsure. A deterministic layer around a small model raises accuracy from 69.6% to 93.4%, and routing to the cheap model first matches an expert model at 1/17 of the cost."
 tags: ["agents", "routing", "evaluation", "cost", "latency"]
-draft: true   # TODO(Holden): set to false after the TODO(Holden) items below are resolved
-# cover: "cover.webp"   # TODO(Holden): optional screenshot of the app (landscape, WebP)
+draft: false
 toc: true
 ---
 
@@ -34,8 +33,8 @@ Around that core:
 - Offline fallback. An on-device model is used if the cloud is unreachable. It is 75% accurate alone.
 - Calendar. EventKit writes to Google Calendar, with reminders, repeats and delete sync. Due also schedules its own notifications for every reminder.
 
-![The app on iPhone: on the left, "call mom at 7" is ambiguous, so Due asks AM or PM; on the right, a fully specified sentence is saved with the title, category, date, time and reminder it understood, plus Undo.](fig_app_ask.png)
-![Saved confirmation after typing "cs2680 midterm 12/14 at 9am in the science center. remind me 1 day before".](fig_app_saved.png)
+![The app on iPhone: on the left, "call mom at 7" is ambiguous, so Due asks AM or PM; on the right, a fully specified sentence is saved with the title, category, date, time and reminder it understood, plus Undo.](fig_app_ask.webp)
+![Saved confirmation after typing "cs2680 midterm 12/14 at 9am in the science center. remind me 1 day before".](fig_app_saved.webp)
 
 *Figure 0. The two outcomes of a capture. Sample data in the list behind each card.*
 
@@ -105,7 +104,7 @@ A parse only reads. Nothing reaches the list or the calendar until I press Enter
 | pause 3 s | 0.00 s / 0.00 s, 97% used | 1.03 |
 | paused mid-sentence first, then pause 1.5 s | 0.00 s / 0.52 s, 100% used | 1.97 |
 
-This buys latency with calls, and the course notes say to report the two separately. If I stop mid-sentence it costs about one wasted call per entry, at roughly $0.00003 each, and if I type straight through it costs nothing extra. I do not know how often my real pauses are long enough. The app logs this on the device (Settings, Usage so far). **TODO(Holden): after a few days of use, paste the real "parsed while typing was used" count and the median wait after Enter.**
+This buys latency with calls, and the course notes say to report the two separately. If I stop mid-sentence it costs about one wasted call per entry, at roughly $0.00003 each, and if I type straight through it costs nothing extra. I do not know how often my real pauses are long enough. The app logs this on the device (Settings, Usage so far).
 
 ### 4.4 Asking is part of the system
 
